@@ -22,7 +22,7 @@ using namespace std;
 
 mt19937 rng(chrono::steady_clock::now().time_since_epoch().count());
 
-constexpr int maxn = 2001;
+constexpr int maxn = 12005;
 const int N = 1 << (int)(ceil(log2(maxn)));
 
 int n, m, nxt[maxn], layer[maxn], k, s, t, par[maxn];
@@ -50,37 +50,37 @@ int dfs(int v, int cur) {
 }
 
 int dinic() {
-    memset(layer, -1, sizeof layer);
-    memset(nxt, 0, sizeof nxt);
+    while (1) {
+        memset(layer, -1, sizeof layer);
+        memset(nxt, 0, sizeof nxt);
 
-    queue<int> q;
+        queue<int> q;
 
-    q.push(s);
-    layer[s] = 0;
-    while (q.size()) {
-        int v = q.front(); 
-        q.pop();
-        for (auto [u, w, _, __] : adj[v]) {
-            if (layer[u] == -1 && w > 0) {
-                layer[u] = layer[v] + 1;
-                q.push(u);
+        q.push(s);
+        layer[s] = 0;
+        while (q.size()) {
+            int v = q.front(); 
+            q.pop();
+            for (auto [u, w, _, __] : adj[v]) {
+                if (layer[u] == -1 && w > 0) {
+                    layer[u] = layer[v] + 1;
+                    q.push(u);
+                }
             }
         }
-    }
 
-    if (layer[t] == -1) {
-        int ret = 0;
-        for (auto [u, _, rev, f] : adj[s]) {
-            if (!f) continue;
-            ret += adj[u][rev][1];
-            // cout << adj[u][rev][1] << ' ' <<  u << ' ' << rev << '\n';
+        if (layer[t] == -1) {
+            int ret = 0;
+            for (auto [u, _, rev, f] : adj[s]) {
+                if (!f) continue;
+                ret += adj[u][rev][1];
+                // cout << adj[u][rev][1] << ' ' <<  u << ' ' << rev << '\n';
+            }
+            return ret;
         }
-        return ret;
+
+        while (dfs(s, INT_MAX) > -1) {}
     }
-
-    while (dfs(s, INT_MAX) > -1) {}
-
-    return dinic();
 }
 
 signed main()
