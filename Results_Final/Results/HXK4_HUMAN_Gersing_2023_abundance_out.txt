@@ -1,0 +1,31 @@
+[1/5] start HXK4_HUMAN_Gersing_2023_abundance  structure=C:\Users\alshe\projects\helloworld\SRSI\Results_Final\cache\proteingym_af2\ProteinGym_AF2_structures\HXK4_HUMAN.pdb
+tier=fallback structure_source=proteingym-af2 site_source=uniprot-fallback ligand=-
+[2/5] graph built: 465 nodes
+chain=A
+[3/5] contacts: 465 nodes 1866 edges, calling C:\Users\alshe\projects\helloworld\SRSI\mincut.exe
+[4/5] min-cut returned
+burial atoms: protein (3642 of 3642 heavy atoms on chain)
+nodes=465 edges=1866 scored=365
+spearman rho=-0.501 p=1.34e-24
+min-cut == degree for 90.4% of scored residues
+[5/5] scoring panel
+
+--- heuristic panel (n=365, 92 damaging) ---
+'better' = which direction of rho means the heuristic is working (signed, not magnitude).
+auroc reads the opposite way: 'smaller' rho -> auroc above 0.500; 'bigger' rho -> below.
+floors are per-heuristic 95th pct of 1000 permutations; * and + mark exceedance.
+one partial column per control in CONTROLS; a heuristic is n/a in its own column.
+
+heuristic         better     rho    auroc  a-floor  partial|degree    floor  partial|burial    floor
+min-cut          smaller  -0.501   0.801+    0.064         -0.184*    0.101         -0.098     0.105
+degree           smaller  -0.481   0.794+    0.070             n/a      n/a         -0.070     0.105
+wcn              smaller  -0.436   0.791+    0.069         -0.130*    0.110         +0.108*    0.101
+burial(atoms)    smaller  -0.522   0.831+    0.069         -0.240*    0.106             n/a      n/a
+dist-to-site      bigger  +0.274   0.307+    0.072         +0.047     0.104         -0.066     0.107
+hops-to-site      bigger  +0.258   0.331+    0.063         +0.030     0.108         -0.063     0.103
+betweenness      smaller  -0.340   0.719+    0.067         +0.108*    0.104         +0.043     0.102
+closeness        smaller  -0.352   0.731+    0.068         -0.086     0.106         +0.015     0.105
+pagerank         smaller  -0.398   0.746+    0.072         +0.251*    0.102         -0.016     0.101
+RANDOM(1 seed)       n/a  +0.110   0.463     0.071         +0.104     0.105         +0.091     0.102
+0.7867836183051928
+[done]

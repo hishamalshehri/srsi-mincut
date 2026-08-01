@@ -1,0 +1,33 @@
+[1/5] start AMFR_HUMAN_Tsuboyama_2023_4G3O  structure=C:\Users\alshe\projects\helloworld\SRSI\Results_Final\cache\proteingym_af2\ProteinGym_AF2_structures\AMFR_HUMAN.pdb
+tier=fallback structure_source=proteingym-af2 site_source=exploratory-structural-centroid ligand=-
+[2/5] graph built: 47 nodes
+chain=A
+[3/5] contacts: 47 nodes 161 edges, calling C:\Users\alshe\projects\helloworld\SRSI\mincut.exe
+[4/5] min-cut returned
+burial atoms: protein (387 of 387 heavy atoms on chain)
+nodes=47 edges=161 scored=35
+spearman rho=-0.289 p=0.0925
+min-cut == degree for 88.6% of scored residues
+[5/5] scoring panel
+
+--- heuristic panel (n=35, 9 damaging) ---
+'better' = which direction of rho means the heuristic is working (signed, not magnitude).
+auroc reads the opposite way: 'smaller' rho -> auroc above 0.500; 'bigger' rho -> below.
+floors are per-heuristic 95th pct of 1000 permutations; * and + mark exceedance.
+one partial column per control in CONTROLS; a heuristic is n/a in its own column.
+
+heuristic         better     rho    auroc  a-floor  partial|degree    floor  partial|burial    floor
+min-cut          smaller  -0.289   0.679     0.229         +0.143     0.323         +0.267     0.337
+degree           smaller  -0.306   0.699     0.212             n/a      n/a         +0.221     0.332
+wcn              smaller  -0.453   0.731+    0.209         -0.377*    0.336         -0.184     0.335
+burial(atoms)    smaller  -0.421   0.724+    0.218         -0.369*    0.352             n/a      n/a
+dist-to-site      bigger  +0.393   0.312     0.226         +0.268     0.324         +0.144     0.346
+
+CHECK: dist-to-site is at chance. Either the active site is wrong (check the ligand line above) or this protein has no site-proximal sensitivity. Do not interpret the panel until this is resolved.
+hops-to-site      bigger  +0.336   0.327     0.173         +0.220     0.325         +0.153     0.333
+betweenness      smaller  -0.289   0.697     0.214         +0.028     0.331         +0.163     0.349
+closeness        smaller  -0.429   0.712     0.212         -0.373*    0.357         -0.131     0.337
+pagerank         smaller  -0.236   0.679     0.222         +0.459*    0.320         +0.304     0.332
+RANDOM(1 seed)       n/a  -0.200   0.590     0.214         -0.172     0.335         -0.163     0.357
+0.838872693362871
+[done]

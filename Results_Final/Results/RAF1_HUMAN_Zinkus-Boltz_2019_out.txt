@@ -1,0 +1,31 @@
+[1/5] start RAF1_HUMAN_Zinkus-Boltz_2019  structure=C:\Users\alshe\projects\helloworld\SRSI\Results_Final\cache\proteingym_af2\ProteinGym_AF2_structures\RAF1_HUMAN.pdb
+tier=fallback structure_source=proteingym-af2 site_source=uniprot-fallback ligand=-
+[2/5] graph built: 648 nodes
+chain=A
+[3/5] contacts: 648 nodes 1685 edges, calling C:\Users\alshe\projects\helloworld\SRSI\mincut.exe
+[4/5] min-cut returned
+burial atoms: protein (5130 of 5130 heavy atoms on chain)
+nodes=648 edges=1685 scored=39
+spearman rho=-0.504 p=0.00108
+min-cut == degree for 38.5% of scored residues
+[5/5] scoring panel
+
+--- heuristic panel (n=39, 10 damaging) ---
+'better' = which direction of rho means the heuristic is working (signed, not magnitude).
+auroc reads the opposite way: 'smaller' rho -> auroc above 0.500; 'bigger' rho -> below.
+floors are per-heuristic 95th pct of 1000 permutations; * and + mark exceedance.
+one partial column per control in CONTROLS; a heuristic is n/a in its own column.
+
+heuristic         better     rho    auroc  a-floor  partial|degree    floor  partial|burial    floor
+min-cut          smaller  -0.504   0.750+    0.193         +0.160     0.325         +0.144     0.335
+degree           smaller  -0.620   0.876+    0.205             n/a      n/a         -0.108     0.317
+wcn              smaller  -0.553   0.793+    0.203         -0.151     0.321         -0.056     0.335
+burial(atoms)    smaller  -0.634   0.883+    0.217         -0.200     0.327             n/a      n/a
+dist-to-site      bigger  +0.585   0.259+    0.221         +0.517*    0.310         +0.523*    0.331
+hops-to-site      bigger  +0.621   0.203+    0.205         +0.499*    0.330         +0.512*    0.319
+betweenness      smaller  -0.147   0.683     0.207         +0.186     0.308         +0.104     0.328
+closeness        smaller  -0.650   0.828+    0.210         -0.480*    0.328         -0.498*    0.336
+pagerank         smaller  -0.495   0.869+    0.200         +0.348*    0.309         +0.132     0.329
+RANDOM(1 seed)       n/a  -0.032   0.493     0.221         -0.004     0.312         +0.017     0.298
+0.7717713452979315
+[done]

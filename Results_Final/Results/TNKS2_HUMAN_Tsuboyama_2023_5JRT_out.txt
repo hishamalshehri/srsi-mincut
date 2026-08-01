@@ -1,0 +1,31 @@
+[1/5] start TNKS2_HUMAN_Tsuboyama_2023_5JRT  structure=C:\Users\alshe\projects\helloworld\SRSI\Results_Final\cache\proteingym_af2\ProteinGym_AF2_structures\TNKS2_HUMAN.pdb
+tier=fallback structure_source=proteingym-af2 site_source=exploratory-structural-centroid ligand=-
+[2/5] graph built: 59 nodes
+chain=A
+[3/5] contacts: 59 nodes 201 edges, calling C:\Users\alshe\projects\helloworld\SRSI\mincut.exe
+[4/5] min-cut returned
+burial atoms: protein (490 of 490 heavy atoms on chain)
+nodes=59 edges=201 scored=44
+spearman rho=-0.672 p=5.94e-07
+min-cut == degree for 100.0% of scored residues
+[5/5] scoring panel
+
+--- heuristic panel (n=44, 11 damaging) ---
+'better' = which direction of rho means the heuristic is working (signed, not magnitude).
+auroc reads the opposite way: 'smaller' rho -> auroc above 0.500; 'bigger' rho -> below.
+floors are per-heuristic 95th pct of 1000 permutations; * and + mark exceedance.
+one partial column per control in CONTROLS; a heuristic is n/a in its own column.
+
+heuristic         better     rho    auroc  a-floor  partial|degree    floor  partial|burial    floor
+min-cut          smaller  -0.672   0.877+    0.193       collinear      n/a         -0.426*    0.298
+degree           smaller  -0.672   0.877+    0.198             n/a      n/a         -0.426*    0.310
+wcn              smaller  -0.580   0.967+    0.200         -0.255     0.318         -0.024     0.318
+burial(atoms)    smaller  -0.609   0.970+    0.207         -0.248     0.312             n/a      n/a
+dist-to-site      bigger  +0.332   0.198+    0.208         -0.007     0.288         -0.051     0.306
+hops-to-site      bigger  +0.096   0.455     0.076         +0.196     0.316         +0.085     0.305
+betweenness      smaller  -0.708   0.945+    0.194         -0.316     0.321         -0.471*    0.317
+closeness        smaller  -0.634   0.923+    0.193         -0.134     0.305         -0.341*    0.296
+pagerank         smaller  -0.693   0.895+    0.189         -0.231     0.315         -0.485*    0.309
+RANDOM(1 seed)       n/a  +0.190   0.369     0.200         +0.203     0.297         +0.110     0.296
+0.5111833833306426
+[done]

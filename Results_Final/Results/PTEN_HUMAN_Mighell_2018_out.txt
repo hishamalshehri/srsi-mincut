@@ -1,0 +1,31 @@
+[1/5] start PTEN_HUMAN_Mighell_2018  structure=C:\Users\alshe\projects\helloworld\SRSI\Results_Final\cache\proteingym_af2\ProteinGym_AF2_structures\PTEN_HUMAN.pdb
+tier=fallback structure_source=proteingym-af2 site_source=uniprot-fallback ligand=-
+[2/5] graph built: 403 nodes
+chain=A
+[3/5] contacts: 403 nodes 1364 edges, calling C:\Users\alshe\projects\helloworld\SRSI\mincut.exe
+[4/5] min-cut returned
+burial atoms: protein (3323 of 3323 heavy atoms on chain)
+nodes=403 edges=1364 scored=392
+spearman rho=-0.594 p=1.03e-38
+min-cut == degree for 67.6% of scored residues
+[5/5] scoring panel
+
+--- heuristic panel (n=392, 98 damaging) ---
+'better' = which direction of rho means the heuristic is working (signed, not magnitude).
+auroc reads the opposite way: 'smaller' rho -> auroc above 0.500; 'bigger' rho -> below.
+floors are per-heuristic 95th pct of 1000 permutations; * and + mark exceedance.
+one partial column per control in CONTROLS; a heuristic is n/a in its own column.
+
+heuristic         better     rho    auroc  a-floor  partial|degree    floor  partial|burial    floor
+min-cut          smaller  -0.594   0.850+    0.064         -0.103*    0.095         -0.054     0.101
+degree           smaller  -0.588   0.851+    0.067             n/a      n/a         -0.053     0.097
+wcn              smaller  -0.581   0.870+    0.070         -0.216*    0.103         +0.048     0.103
+burial(atoms)    smaller  -0.639   0.892+    0.064         -0.312*    0.104             n/a      n/a
+dist-to-site      bigger  +0.390   0.221+    0.066         +0.154*    0.099         +0.088     0.101
+hops-to-site      bigger  +0.436   0.216+    0.066         +0.171*    0.102         +0.109*    0.102
+betweenness      smaller  -0.261   0.686+    0.065         +0.029     0.094         -0.032     0.091
+closeness        smaller  -0.475   0.789+    0.067         -0.092     0.099         +0.013     0.099
+pagerank         smaller  -0.471   0.791+    0.064         +0.067     0.097         -0.080     0.105
+RANDOM(1 seed)       n/a  -0.063   0.527     0.066         -0.015     0.099         +0.009     0.099
+0.8131363918629511
+[done]

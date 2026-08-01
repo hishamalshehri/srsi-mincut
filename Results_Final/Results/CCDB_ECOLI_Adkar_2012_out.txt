@@ -1,0 +1,31 @@
+[1/5] start CCDB_ECOLI_Adkar_2012  structure=C:\Users\alshe\projects\helloworld\SRSI\Results_Final\cache\proteingym_af2\ProteinGym_AF2_structures\CCDB_ECOLI.pdb
+tier=fallback structure_source=proteingym-af2 site_source=exploratory-structural-centroid ligand=-
+[2/5] graph built: 101 nodes
+chain=A
+[3/5] contacts: 101 nodes 342 edges, calling C:\Users\alshe\projects\helloworld\SRSI\mincut.exe
+[4/5] min-cut returned
+burial atoms: protein (821 of 821 heavy atoms on chain)
+nodes=101 edges=342 scored=90
+spearman rho=-0.422 p=3.44e-05
+min-cut == degree for 68.9% of scored residues
+[5/5] scoring panel
+
+--- heuristic panel (n=90, 23 damaging) ---
+'better' = which direction of rho means the heuristic is working (signed, not magnitude).
+auroc reads the opposite way: 'smaller' rho -> auroc above 0.500; 'bigger' rho -> below.
+floors are per-heuristic 95th pct of 1000 permutations; * and + mark exceedance.
+one partial column per control in CONTROLS; a heuristic is n/a in its own column.
+
+heuristic         better     rho    auroc  a-floor  partial|degree    floor  partial|burial    floor
+min-cut          smaller  -0.422   0.669+    0.139         -0.047     0.215         -0.209*    0.203
+degree           smaller  -0.421   0.662+    0.140             n/a      n/a         -0.208     0.216
+wcn              smaller  -0.415   0.629     0.130         -0.116     0.201         -0.209     0.214
+burial(atoms)    smaller  -0.375   0.618     0.142         +0.020     0.217             n/a      n/a
+dist-to-site      bigger  +0.419   0.334+    0.135         +0.165     0.214         +0.210     0.216
+hops-to-site      bigger  +0.472   0.260+    0.119         +0.262*    0.214         +0.316*    0.212
+betweenness      smaller  -0.355   0.618     0.139         +0.078     0.215         -0.069     0.216
+closeness        smaller  -0.400   0.649+    0.133         -0.075     0.219         -0.153     0.213
+pagerank         smaller  -0.379   0.631     0.135         +0.220*    0.200         -0.114     0.211
+RANDOM(1 seed)       n/a  +0.138   0.507     0.131         +0.061     0.220         +0.040     0.205
+0.8193790215776483
+[done]

@@ -1,0 +1,31 @@
+[1/5] start P53_HUMAN_Giacomelli_2018_Null_Etoposide  structure=C:\Users\alshe\projects\helloworld\SRSI\Results_Final\cache\proteingym_af2\ProteinGym_AF2_structures\P53_HUMAN.pdb
+tier=fallback structure_source=proteingym-af2 site_source=uniprot-fallback ligand=-
+[2/5] graph built: 393 nodes
+chain=A
+[3/5] contacts: 393 nodes 928 edges, calling C:\Users\alshe\projects\helloworld\SRSI\mincut.exe
+[4/5] min-cut returned
+burial atoms: protein (3060 of 3060 heavy atoms on chain)
+nodes=393 edges=928 scored=369
+spearman rho=-0.592 p=3.24e-36
+min-cut == degree for 49.6% of scored residues
+[5/5] scoring panel
+
+--- heuristic panel (n=369, 93 damaging) ---
+'better' = which direction of rho means the heuristic is working (signed, not magnitude).
+auroc reads the opposite way: 'smaller' rho -> auroc above 0.500; 'bigger' rho -> below.
+floors are per-heuristic 95th pct of 1000 permutations; * and + mark exceedance.
+one partial column per control in CONTROLS; a heuristic is n/a in its own column.
+
+heuristic         better     rho    auroc  a-floor  partial|degree    floor  partial|burial    floor
+min-cut          smaller  -0.592   0.850+    0.067         -0.080     0.104         -0.013     0.102
+degree           smaller  -0.622   0.877+    0.067             n/a      n/a         -0.056     0.107
+wcn              smaller  -0.676   0.876+    0.068         -0.347*    0.105         -0.230*    0.103
+burial(atoms)    smaller  -0.656   0.895+    0.065         -0.271*    0.103             n/a      n/a
+dist-to-site      bigger  +0.606   0.181+    0.070         +0.276*    0.101         +0.184*    0.105
+hops-to-site      bigger  +0.577   0.198+    0.066         +0.211*    0.111         +0.090     0.107
+betweenness      smaller  -0.261   0.673+    0.066         +0.176*    0.103         +0.097     0.109
+closeness        smaller  -0.603   0.842+    0.069         -0.172*    0.107         -0.059     0.109
+pagerank         smaller  -0.267   0.739+    0.066         +0.195*    0.105         +0.016     0.101
+RANDOM(1 seed)       n/a  -0.011   0.483     0.066         -0.015     0.104         -0.014     0.103
+0.8022507220981666
+[done]

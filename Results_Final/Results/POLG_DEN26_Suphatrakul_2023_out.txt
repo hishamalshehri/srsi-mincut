@@ -1,0 +1,33 @@
+[1/5] start POLG_DEN26_Suphatrakul_2023  structure=C:\Users\alshe\projects\helloworld\SRSI\Results_Final\cache\proteingym_af2\ProteinGym_AF2_structures\POLG_DEN26.pdb
+tier=fallback structure_source=proteingym-af2-sequence-rescue site_source=uniprot-fallback ligand=-
+[2/5] graph built: 900 nodes
+chain=A
+[3/5] contacts: 900 nodes 3544 edges, calling C:\Users\alshe\projects\helloworld\SRSI\mincut.exe
+WARNING: mincut.exe exited with code 3221225477; stderr=<empty>
+WARNING: using equivalent Python node-split min-cut fallback
+[4/5] min-cut returned
+burial atoms: protein (7253 of 7253 heavy atoms on chain)
+nodes=900 edges=3544 scored=786
+spearman rho=-0.544 p=7.16e-62
+min-cut == degree for 94.1% of scored residues
+[5/5] scoring panel
+
+--- heuristic panel (n=786, 197 damaging) ---
+'better' = which direction of rho means the heuristic is working (signed, not magnitude).
+auroc reads the opposite way: 'smaller' rho -> auroc above 0.500; 'bigger' rho -> below.
+floors are per-heuristic 95th pct of 1000 permutations; * and + mark exceedance.
+one partial column per control in CONTROLS; a heuristic is n/a in its own column.
+
+heuristic         better     rho    auroc  a-floor  partial|degree    floor  partial|burial    floor
+min-cut          smaller  -0.544   0.734+    0.046         -0.031     0.069         -0.084*    0.066
+degree           smaller  -0.544   0.731+    0.045             n/a      n/a         -0.090*    0.073
+wcn              smaller  -0.586   0.781+    0.047         -0.392*    0.071         -0.220*    0.073
+burial(atoms)    smaller  -0.606   0.765+    0.045         -0.329*    0.071             n/a      n/a
+dist-to-site      bigger  +0.171   0.442+    0.046         +0.055     0.071         +0.020     0.070
+hops-to-site      bigger  +0.146   0.460     0.046         -0.002     0.070         -0.025     0.067
+betweenness      smaller  -0.473   0.733+    0.046         -0.158*    0.067         -0.125*    0.071
+closeness        smaller  -0.424   0.740+    0.049         -0.285*    0.073         -0.163*    0.071
+pagerank         smaller  -0.494   0.700+    0.045         +0.171*    0.074         -0.076*    0.070
+RANDOM(1 seed)       n/a  -0.007   0.500     0.044         -0.033     0.068         -0.026     0.071
+0.7037162395148258
+[done]

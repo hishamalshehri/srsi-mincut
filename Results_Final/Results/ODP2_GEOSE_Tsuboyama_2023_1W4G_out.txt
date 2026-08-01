@@ -1,0 +1,33 @@
+[1/5] start ODP2_GEOSE_Tsuboyama_2023_1W4G  structure=C:\Users\alshe\projects\helloworld\SRSI\Results_Final\cache\proteingym_af2\ProteinGym_AF2_structures\ODP2_GEOSE.pdb
+tier=fallback structure_source=proteingym-af2 site_source=exploratory-structural-centroid ligand=-
+[2/5] graph built: 44 nodes
+chain=A
+[3/5] contacts: 44 nodes 135 edges, calling C:\Users\alshe\projects\helloworld\SRSI\mincut.exe
+[4/5] min-cut returned
+burial atoms: protein (346 of 346 heavy atoms on chain)
+nodes=44 edges=135 scored=31
+spearman rho=-0.616 p=0.000223
+min-cut == degree for 90.3% of scored residues
+[5/5] scoring panel
+
+--- heuristic panel (n=31, 8 damaging) ---
+'better' = which direction of rho means the heuristic is working (signed, not magnitude).
+auroc reads the opposite way: 'smaller' rho -> auroc above 0.500; 'bigger' rho -> below.
+floors are per-heuristic 95th pct of 1000 permutations; * and + mark exceedance.
+one partial column per control in CONTROLS; a heuristic is n/a in its own column.
+
+heuristic         better     rho    auroc  a-floor  partial|degree    floor  partial|burial    floor
+min-cut          smaller  -0.616   0.766+    0.239         +0.027     0.353         -0.138     0.361
+degree           smaller  -0.626   0.747+    0.220             n/a      n/a         -0.177     0.376
+wcn              smaller  -0.721   0.875+    0.234         -0.464*    0.378         -0.445*    0.377
+burial(atoms)    smaller  -0.635   0.755+    0.239         -0.222     0.356             n/a      n/a
+dist-to-site      bigger  +0.338   0.364     0.223         +0.260     0.369         +0.231     0.372
+
+CHECK: dist-to-site is at chance. Either the active site is wrong (check the ligand line above) or this protein has no site-proximal sensitivity. Do not interpret the panel until this is resolved.
+hops-to-site      bigger  +0.388   0.432     0.185         +0.272     0.379         +0.253     0.376
+betweenness      smaller  -0.611   0.755+    0.239         -0.232     0.356         -0.270     0.356
+closeness        smaller  -0.560   0.745+    0.231         +0.114     0.361         -0.054     0.376
+pagerank         smaller  -0.676   0.766+    0.239         -0.380*    0.373         -0.336     0.360
+RANDOM(1 seed)       n/a  -0.137   0.560     0.223         -0.017     0.369         -0.055     0.347
+0.8039054591227262
+[done]

@@ -1,0 +1,33 @@
+[1/5] start SPTN1_CHICK_Tsuboyama_2023_1TUD  structure=C:\Users\alshe\projects\helloworld\SRSI\Results_Final\cache\proteingym_af2\ProteinGym_AF2_structures\SPTN1_CHICK.pdb
+tier=fallback structure_source=proteingym-af2 site_source=exploratory-structural-centroid ligand=-
+[2/5] graph built: 60 nodes
+chain=A
+[3/5] contacts: 60 nodes 190 edges, calling C:\Users\alshe\projects\helloworld\SRSI\mincut.exe
+[4/5] min-cut returned
+burial atoms: protein (485 of 485 heavy atoms on chain)
+nodes=60 edges=190 scored=47
+spearman rho=-0.669 p=2.72e-07
+min-cut == degree for 91.5% of scored residues
+[5/5] scoring panel
+
+--- heuristic panel (n=47, 12 damaging) ---
+'better' = which direction of rho means the heuristic is working (signed, not magnitude).
+auroc reads the opposite way: 'smaller' rho -> auroc above 0.500; 'bigger' rho -> below.
+floors are per-heuristic 95th pct of 1000 permutations; * and + mark exceedance.
+one partial column per control in CONTROLS; a heuristic is n/a in its own column.
+
+heuristic         better     rho    auroc  a-floor  partial|degree    floor  partial|burial    floor
+min-cut          smaller  -0.669   0.817+    0.183         -0.270     0.297         -0.105     0.291
+degree           smaller  -0.644   0.806+    0.195             n/a      n/a         -0.059     0.299
+wcn              smaller  -0.706   0.845+    0.190         -0.416*    0.310         -0.089     0.269
+burial(atoms)    smaller  -0.736   0.870+    0.189         -0.467*    0.307             n/a      n/a
+dist-to-site      bigger  +0.380   0.343     0.193         +0.022     0.273         -0.293*    0.285
+
+CHECK: dist-to-site is at chance. Either the active site is wrong (check the ligand line above) or this protein has no site-proximal sensitivity. Do not interpret the panel until this is resolved.
+hops-to-site      bigger  +0.332   0.400     0.154         -0.008     0.285         -0.142     0.297
+betweenness      smaller  -0.472   0.757+    0.191         +0.187     0.281         +0.079     0.289
+closeness        smaller  -0.644   0.825+    0.194         -0.161     0.308         +0.026     0.299
+pagerank         smaller  -0.576   0.783+    0.186         +0.297     0.306         -0.003     0.302
+RANDOM(1 seed)       n/a  -0.182   0.652     0.186         -0.161     0.275         -0.173     0.300
+0.7398630805911262
+[done]

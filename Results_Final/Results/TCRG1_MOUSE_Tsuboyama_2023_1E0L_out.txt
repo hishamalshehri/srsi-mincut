@@ -1,0 +1,33 @@
+[1/5] start TCRG1_MOUSE_Tsuboyama_2023_1E0L  structure=C:\Users\alshe\projects\helloworld\SRSI\Results_Final\cache\proteingym_af2\ProteinGym_AF2_structures\TCRG1_MOUSE.pdb
+tier=fallback structure_source=proteingym-af2 site_source=exploratory-structural-centroid ligand=-
+[2/5] graph built: 37 nodes
+chain=A
+[3/5] contacts: 37 nodes 97 edges, calling C:\Users\alshe\projects\helloworld\SRSI\mincut.exe
+[4/5] min-cut returned
+burial atoms: protein (309 of 309 heavy atoms on chain)
+nodes=37 edges=97 scored=22
+spearman rho=-0.246 p=0.27
+min-cut == degree for 72.7% of scored residues
+[5/5] scoring panel
+
+--- heuristic panel (n=22, 6 damaging) ---
+'better' = which direction of rho means the heuristic is working (signed, not magnitude).
+auroc reads the opposite way: 'smaller' rho -> auroc above 0.500; 'bigger' rho -> below.
+floors are per-heuristic 95th pct of 1000 permutations; * and + mark exceedance.
+one partial column per control in CONTROLS; a heuristic is n/a in its own column.
+
+heuristic         better     rho    auroc  a-floor  partial|degree    floor  partial|burial    floor
+min-cut          smaller  -0.246   0.583     0.276         -0.132     0.397         -0.166     0.439
+degree           smaller  -0.218   0.573     0.281             n/a      n/a         -0.123     0.415
+wcn              smaller  -0.304   0.677     0.271         -0.218     0.436         -0.280     0.433
+burial(atoms)    smaller  -0.185   0.557     0.260         -0.033     0.464             n/a      n/a
+dist-to-site      bigger  +0.285   0.396     0.271         +0.188     0.416         +0.223     0.456
+
+CHECK: dist-to-site is at chance. Either the active site is wrong (check the ligand line above) or this protein has no site-proximal sensitivity. Do not interpret the panel until this is resolved.
+hops-to-site      bigger  +0.285   0.422     0.188         +0.201     0.430         +0.223     0.437
+betweenness      smaller  -0.169   0.557     0.271         +0.121     0.429         -0.061     0.435
+closeness        smaller  -0.078   0.469     0.271         +0.245     0.434         +0.221     0.431
+pagerank         smaller  -0.204   0.573     0.271         +0.093     0.439         -0.107     0.423
+RANDOM(1 seed)       n/a  +0.020   0.531     0.260         -0.010     0.430         +0.013     0.415
+0.4903911965154236
+[done]

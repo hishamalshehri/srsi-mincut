@@ -1,0 +1,35 @@
+[1/5] start NPC1_HUMAN_Erwood_2022_RPE1  structure=C:\Users\alshe\projects\helloworld\SRSI\Results_Final\cache\proteingym_af2\ProteinGym_AF2_structures\NPC1_HUMAN.pdb
+tier=fallback structure_source=proteingym-af2 site_source=uniprot-fallback ligand=-
+[2/5] graph built: 1278 nodes
+chain=A
+[3/5] contacts: 1278 nodes 4847 edges, calling C:\Users\alshe\projects\helloworld\SRSI\mincut.exe
+WARNING: mincut.exe exited with code 3221226356; stderr=<empty>
+WARNING: using equivalent Python node-split min-cut fallback
+[4/5] min-cut returned
+burial atoms: protein (9995 of 9995 heavy atoms on chain)
+nodes=1278 edges=4847 scored=12
+spearman rho=-0.515 p=0.0866
+min-cut == degree for 83.3% of scored residues
+[5/5] scoring panel
+
+--- heuristic panel (n=12, 3 damaging) ---
+'better' = which direction of rho means the heuristic is working (signed, not magnitude).
+auroc reads the opposite way: 'smaller' rho -> auroc above 0.500; 'bigger' rho -> below.
+floors are per-heuristic 95th pct of 1000 permutations; * and + mark exceedance.
+one partial column per control in CONTROLS; a heuristic is n/a in its own column.
+
+heuristic         better     rho    auroc  a-floor  partial|degree    floor  partial|burial    floor
+min-cut          smaller  -0.515   0.815     0.371         -0.383     0.528         +0.253     0.590
+degree           smaller  -0.459   0.796     0.370             n/a      n/a         +0.400     0.638
+wcn              smaller  -0.811   0.889     0.389         -0.804*    0.595         -0.665*    0.632
+burial(atoms)    smaller  -0.651   0.889     0.389         -0.622*    0.606             n/a      n/a
+dist-to-site      bigger  -0.476   0.815     0.389         -0.330     0.566         -0.031     0.659
+
+CHECK: dist-to-site is at chance. Either the active site is wrong (check the ligand line above) or this protein has no site-proximal sensitivity. Do not interpret the panel until this is resolved.
+hops-to-site      bigger  +0.160   0.370     0.333         -0.190     0.597         -0.219     0.591
+betweenness      smaller  -0.287   0.667     0.389         +0.567     0.643         +0.579     0.626
+closeness        smaller  -0.615   0.815     0.389         -0.464     0.621         -0.088     0.635
+pagerank         smaller  -0.168   0.667     0.389         +0.667*    0.618         +0.664*    0.655
+RANDOM(1 seed)       n/a  +0.112   0.667     0.389         +0.119     0.578         +0.027     0.574
+0.8311668851844914
+[done]

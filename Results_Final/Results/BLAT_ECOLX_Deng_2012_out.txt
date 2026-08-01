@@ -1,0 +1,31 @@
+[1/5] start BLAT_ECOLX_Deng_2012  structure=C:\Users\alshe\projects\helloworld\SRSI\Results_Final\cache\proteingym_af2\ProteinGym_AF2_structures\BLAT_ECOLX.pdb
+tier=fallback structure_source=proteingym-af2 site_source=uniprot-fallback ligand=-
+[2/5] graph built: 286 nodes
+chain=A
+[3/5] contacts: 286 nodes 1097 edges, calling C:\Users\alshe\projects\helloworld\SRSI\mincut.exe
+[4/5] min-cut returned
+burial atoms: protein (2212 of 2212 heavy atoms on chain)
+nodes=286 edges=1097 scored=224
+spearman rho=-0.351 p=6.92e-08
+min-cut == degree for 94.2% of scored residues
+[5/5] scoring panel
+
+--- heuristic panel (n=224, 56 damaging) ---
+'better' = which direction of rho means the heuristic is working (signed, not magnitude).
+auroc reads the opposite way: 'smaller' rho -> auroc above 0.500; 'bigger' rho -> below.
+floors are per-heuristic 95th pct of 1000 permutations; * and + mark exceedance.
+one partial column per control in CONTROLS; a heuristic is n/a in its own column.
+
+heuristic         better     rho    auroc  a-floor  partial|degree    floor  partial|burial    floor
+min-cut          smaller  -0.351   0.666+    0.084         -0.015     0.134         -0.080     0.130
+degree           smaller  -0.351   0.664+    0.088             n/a      n/a         -0.083     0.127
+wcn              smaller  -0.292   0.630+    0.091         -0.049     0.131         +0.148*    0.132
+burial(atoms)    smaller  -0.369   0.661+    0.088         -0.147*    0.127             n/a      n/a
+dist-to-site      bigger  +0.248   0.363+    0.088         +0.111     0.137         +0.043     0.136
+hops-to-site      bigger  +0.240   0.365+    0.079         +0.101     0.131         +0.050     0.133
+betweenness      smaller  -0.250   0.602+    0.088         +0.080     0.126         +0.016     0.133
+closeness        smaller  -0.148   0.564     0.087         +0.141*    0.125         +0.210*    0.132
+pagerank         smaller  -0.346   0.658+    0.081         -0.017     0.125         -0.106     0.135
+RANDOM(1 seed)       n/a  -0.035   0.526     0.085         -0.011     0.124         -0.019     0.126
+0.708545890845134
+[done]

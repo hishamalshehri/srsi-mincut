@@ -1,0 +1,33 @@
+[1/5] start CBPA2_HUMAN_Tsuboyama_2023_1O6X  structure=C:\Users\alshe\projects\helloworld\SRSI\Results_Final\cache\proteingym_af2\ProteinGym_AF2_structures\CBPA2_HUMAN.pdb
+tier=fallback structure_source=proteingym-af2 site_source=exploratory-structural-centroid ligand=-
+[2/5] graph built: 72 nodes
+chain=A
+[3/5] contacts: 72 nodes 240 edges, calling C:\Users\alshe\projects\helloworld\SRSI\mincut.exe
+[4/5] min-cut returned
+burial atoms: protein (573 of 573 heavy atoms on chain)
+nodes=72 edges=240 scored=61
+spearman rho=-0.568 p=1.8e-06
+min-cut == degree for 83.6% of scored residues
+[5/5] scoring panel
+
+--- heuristic panel (n=61, 16 damaging) ---
+'better' = which direction of rho means the heuristic is working (signed, not magnitude).
+auroc reads the opposite way: 'smaller' rho -> auroc above 0.500; 'bigger' rho -> below.
+floors are per-heuristic 95th pct of 1000 permutations; * and + mark exceedance.
+one partial column per control in CONTROLS; a heuristic is n/a in its own column.
+
+heuristic         better     rho    auroc  a-floor  partial|degree    floor  partial|burial    floor
+min-cut          smaller  -0.568   0.801+    0.163         -0.127     0.268         -0.206     0.272
+degree           smaller  -0.561   0.794+    0.169             n/a      n/a         -0.188     0.261
+wcn              smaller  -0.601   0.844+    0.163         -0.308*    0.264         -0.232     0.262
+burial(atoms)    smaller  -0.570   0.848+    0.176         -0.224     0.255             n/a      n/a
+dist-to-site      bigger  +0.214   0.469     0.165         -0.155     0.270         -0.244     0.266
+
+CHECK: dist-to-site is at chance. Either the active site is wrong (check the ligand line above) or this protein has no site-proximal sensitivity. Do not interpret the panel until this is resolved.
+hops-to-site      bigger  +0.268   0.438     0.143         -0.006     0.254         -0.052     0.260
+betweenness      smaller  -0.450   0.742+    0.172         +0.282*    0.235         +0.047     0.261
+closeness        smaller  -0.515   0.755+    0.161         -0.092     0.272         -0.112     0.257
+pagerank         smaller  -0.528   0.781+    0.163         +0.222     0.263         -0.138     0.263
+RANDOM(1 seed)       n/a  +0.079   0.475     0.165         +0.048     0.243         -0.023     0.257
+0.6923081516716629
+[done]

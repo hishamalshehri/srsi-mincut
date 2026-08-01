@@ -1,0 +1,11 @@
+[1/5] start GLPA_HUMAN_Elazar_2016  structure=C:\Users\alshe\projects\helloworld\SRSI\Results_Final\cache\proteingym_af2\ProteinGym_AF2_structures\GLPA_HUMAN.pdb
+tier=fallback structure_source=proteingym-af2 site_source=exploratory-structural-centroid ligand=-
+[2/5] graph built: 150 nodes
+chain=A
+[3/5] contacts: 150 nodes 243 edges, calling C:\Users\alshe\projects\helloworld\SRSI\mincut.exe
+[4/5] min-cut returned
+burial atoms: protein (1148 of 1148 heavy atoms on chain)
+nodes=150 edges=243 scored=8
+INSUFFICIENT_OVERLAP: only 8 scorable residues; rho/AUROC/permutation tests are not reported.
+per-residue features -> Results_Final\json\GLPA_HUMAN_Elazar_2016_residues.csv
+[done: insufficient overlap]

@@ -95,7 +95,7 @@ desktop.ini
 # Large / downloadable datasets
 # ---------------------------------------------------------------
 .DMS_ProteinGym_substitutions/
-results
+.results
 results_retry
 results_retry2
 results_retry3

@@ -1,0 +1,37 @@
+[1/5] start RL40A_YEAST_Roscoe_2013  structure=C:\Users\alshe\projects\helloworld\SRSI\Results_Final\cache\proteingym_af2\ProteinGym_AF2_structures\RL40A_YEAST.pdb
+tier=fallback structure_source=proteingym-af2 site_source=uniprot-fallback ligand=-
+[2/5] graph built: 128 nodes
+chain=A
+[3/5] contacts: 128 nodes 398 edges, calling C:\Users\alshe\projects\helloworld\SRSI\mincut.exe
+[4/5] min-cut returned
+burial atoms: protein (1018 of 1018 heavy atoms on chain)
+C:\Users\alshe\projects\helloworld\SRSI\srsi.py:1766: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  rho, pval = spearmanr([score[i] for i in keep], ty)
+nodes=128 edges=398 scored=75
+spearman rho=nan p=nan
+min-cut == degree for 6.7% of scored residues
+[5/5] scoring panel
+
+--- heuristic panel (n=75, 19 damaging) ---
+'better' = which direction of rho means the heuristic is working (signed, not magnitude).
+auroc reads the opposite way: 'smaller' rho -> auroc above 0.500; 'bigger' rho -> below.
+floors are per-heuristic 95th pct of 1000 permutations; * and + mark exceedance.
+one partial column per control in CONTROLS; a heuristic is n/a in its own column.
+
+heuristic         better     rho    auroc  a-floor  partial|degree    floor  partial|burial    floor
+C:\Users\alshe\projects\helloworld\SRSI\srsi.py:1848: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  rho_ = spearmanr(v, ty)[0]
+min-cut          smaller    +nan   0.500     0.000       collinear      n/a       collinear      n/a
+degree           smaller  -0.017   0.392     0.149             n/a      n/a         -0.010     0.229
+wcn              smaller  +0.017   0.384     0.147         +0.054     0.220         +0.094     0.235
+burial(atoms)    smaller  -0.013   0.392     0.159         +0.003     0.240             n/a      n/a
+dist-to-site      bigger  +0.554   0.195+    0.149         +0.560*    0.234         +0.556*    0.227
+hops-to-site      bigger  +0.437   0.257+    0.144         +0.437*    0.228         +0.437*    0.228
+betweenness      smaller  -0.451   0.716+    0.157         -0.512*    0.230         -0.498*    0.230
+closeness        smaller  -0.440   0.704+    0.153         -0.458*    0.230         -0.465*    0.221
+pagerank         smaller  -0.100   0.460     0.145         -0.460*    0.228         -0.169     0.224
+RANDOM(1 seed)       n/a  -0.069   0.504     0.158         -0.072     0.238         -0.069     0.229
+C:\Users\alshe\projects\helloworld\SRSI\srsi.py:1870: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  print(spearmanr([score[i] for i in keep], [bur[i] for i in keep])[0]**2)
+nan
+[done]
