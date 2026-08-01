@@ -22,7 +22,7 @@ using namespace std;
 
 mt19937 rng(chrono::steady_clock::now().time_since_epoch().count());
 
-constexpr int maxn = 12005;
+constexpr int maxn = 1000005;
 const int N = 1 << (int)(ceil(log2(maxn)));
 
 int n, m, nxt[maxn], layer[maxn], k, s, t, par[maxn];
@@ -51,8 +51,10 @@ int dfs(int v, int cur) {
 
 int dinic() {
     while (1) {
-        memset(layer, -1, sizeof layer);
-        memset(nxt, 0, sizeof nxt);
+        for (int i = 0; i <= n + n + n + 1; i++) {
+            layer[i] = -1;
+            nxt[i] = 0;
+        }
 
         queue<int> q;
 

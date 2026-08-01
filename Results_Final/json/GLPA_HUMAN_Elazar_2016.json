@@ -1,0 +1,32 @@
+{
+ "name": "GLPA_HUMAN_Elazar_2016",
+ "input_hash": "1d16373a3a53ec2e377046ef1bfe744d80b068f72e524f9de3c2342527ea9bc5",
+ "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v5",
+ "status": "insufficient_overlap",
+ "evaluable": false,
+ "n": 8,
+ "n_damaging": null,
+ "identity": null,
+ "rho": null,
+ "p": null,
+ "nodes": 150,
+ "edges": 243,
+ "offset": 0,
+ "mapping_method": "archive-sequence-rescue",
+ "mapping_identity": 1.0,
+ "mapping_warnings": [
+  "exploratory-nonbiological-source"
+ ],
+ "site": 1,
+ "analysis_tier": "fallback",
+ "structure_source": "proteingym-af2",
+ "site_source": "exploratory-structural-centroid",
+ "structure": "C:\\Users\\alshe\\projects\\helloworld\\SRSI\\Results_Final\\cache\\proteingym_af2\\ProteinGym_AF2_structures\\GLPA_HUMAN.pdb",
+ "pdb_id": null,
+ "chain": "A",
+ "ligand": null,
+ "ligand_resnum": null,
+ "lig_cutoff": 5.0,
+ "residue_features_csv": "Results_Final\\json\\GLPA_HUMAN_Elazar_2016_residues.csv",
+ "heuristics": {}
+}

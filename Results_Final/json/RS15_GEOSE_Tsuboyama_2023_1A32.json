@@ -1,0 +1,116 @@
+{
+ "name": "RS15_GEOSE_Tsuboyama_2023_1A32",
+ "input_hash": "d77307f3c4831f14d7e202ff240b924ef2bb91a0d867481c24ea844638cc6aae",
+ "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v5",
+ "n": 54,
+ "n_damaging": 14,
+ "identity": 0.7962962962962963,
+ "rho": -0.6417381756702757,
+ "p": 1.7012698092537238e-07,
+ "nodes": 63,
+ "edges": 215,
+ "offset": 0,
+ "mapping_method": "archive-sequence-rescue",
+ "mapping_identity": 1.0,
+ "mapping_warnings": [
+  "exploratory-nonbiological-source"
+ ],
+ "site": 1,
+ "analysis_tier": "fallback",
+ "structure_source": "proteingym-af2",
+ "site_source": "exploratory-structural-centroid",
+ "structure": "C:\\Users\\alshe\\projects\\helloworld\\SRSI\\Results_Final\\cache\\proteingym_af2\\ProteinGym_AF2_structures\\RS15_GEOSE.pdb",
+ "pdb_id": null,
+ "chain": "A",
+ "ligand": null,
+ "ligand_resnum": null,
+ "lig_cutoff": 5.0,
+ "heuristics": {
+  "min-cut": {
+   "rho": -0.6417381756702757,
+   "auroc": 0.84375,
+   "auroc_floor": 0.16790178571428568,
+   "partial_degree": 0.3344675287922755,
+   "floor_degree": 0.2951566605159415,
+   "partial_burial": -0.27386870931883595,
+   "floor_burial": 0.2712028470411708
+  },
+  "degree": {
+   "rho": -0.7046175915775238,
+   "auroc": 0.9232142857142858,
+   "auroc_floor": 0.16700892857142854,
+   "partial_burial": -0.43089039798797546,
+   "floor_burial": 0.2889368519936374
+  },
+  "wcn": {
+   "rho": -0.48412426148275195,
+   "auroc": 0.9035714285714286,
+   "auroc_floor": 0.17678571428571432,
+   "partial_degree": 0.09543800952105433,
+   "floor_degree": 0.25848511169310767,
+   "partial_burial": 0.12342212326444564,
+   "floor_burial": 0.2712342346965967
+  },
+  "burial(atoms)": {
+   "rho": -0.6180889557879841,
+   "auroc": 0.9428571428571428,
+   "auroc_floor": 0.16339285714285712,
+   "partial_degree": 0.023733581807633436,
+   "floor_degree": 0.2652174221514428
+  },
+  "dist-to-site": {
+   "rho": 0.2423861254049933,
+   "auroc": 0.2910714285714286,
+   "auroc_floor": 0.175,
+   "partial_degree": -0.10055759017908464,
+   "floor_degree": 0.2729134983594345,
+   "partial_burial": 0.022788885043528863,
+   "floor_burial": 0.2703615990406627
+  },
+  "hops-to-site": {
+   "rho": 0.3034017163540176,
+   "auroc": 0.25535714285714284,
+   "auroc_floor": 0.15638392857142844,
+   "partial_degree": -0.05295115638815806,
+   "floor_degree": 0.2793900453227945,
+   "partial_burial": 0.03866329296379446,
+   "floor_burial": 0.2596410786762406
+  },
+  "betweenness": {
+   "rho": -0.5992376596150181,
+   "auroc": 0.8553571428571428,
+   "auroc_floor": 0.18214285714285716,
+   "partial_degree": 0.026186482597904934,
+   "floor_degree": 0.28325029554090236,
+   "partial_burial": -0.2661960744324584,
+   "floor_burial": 0.267629955249514
+  },
+  "closeness": {
+   "rho": -0.3789915320335798,
+   "auroc": 0.7616071428571428,
+   "auroc_floor": 0.17589285714285713,
+   "partial_degree": 0.1311425985062321,
+   "floor_degree": 0.28729108433124473,
+   "partial_burial": -0.03824168971175101,
+   "floor_burial": 0.2709867383442325
+  },
+  "pagerank": {
+   "rho": -0.7197636744806555,
+   "auroc": 0.9303571428571429,
+   "auroc_floor": 0.17866071428571423,
+   "partial_degree": -0.21139452947344511,
+   "floor_degree": 0.28698235777960757,
+   "partial_burial": -0.4691726390554768,
+   "floor_burial": 0.27220536900279557
+  },
+  "RANDOM(1 seed)": {
+   "rho": 0.20320182961692393,
+   "auroc": 0.36964285714285716,
+   "auroc_floor": 0.16785714285714282,
+   "partial_degree": 0.20931232494448507,
+   "floor_degree": 0.2677236629980742,
+   "partial_burial": 0.2084046339759843,
+   "floor_burial": 0.26675625314545715
+  }
+ }
+}

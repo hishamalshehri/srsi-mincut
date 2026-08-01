@@ -1,0 +1,32 @@
+{
+ "name": "KCNH2_HUMAN_Kozek_2020",
+ "input_hash": "aaed183c6a5b2afaaa7423e7fdd41ef85b3cc2508abb462b7806215482b2472f",
+ "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v5",
+ "status": "insufficient_overlap",
+ "evaluable": false,
+ "n": 4,
+ "n_damaging": null,
+ "identity": null,
+ "rho": null,
+ "p": null,
+ "nodes": 1159,
+ "edges": 2545,
+ "offset": 0,
+ "mapping_method": "archive-sequence-rescue",
+ "mapping_identity": 1.0,
+ "mapping_warnings": [
+  "exploratory-nonbiological-source"
+ ],
+ "site": 1,
+ "analysis_tier": "fallback",
+ "structure_source": "proteingym-af2",
+ "site_source": "exploratory-structural-centroid",
+ "structure": "C:\\Users\\alshe\\projects\\helloworld\\SRSI\\Results_Final\\cache\\proteingym_af2\\ProteinGym_AF2_structures\\KCNH2_HUMAN.pdb",
+ "pdb_id": null,
+ "chain": "A",
+ "ligand": null,
+ "ligand_resnum": null,
+ "lig_cutoff": 5.0,
+ "residue_features_csv": "Results_Final\\json\\KCNH2_HUMAN_Kozek_2020_residues.csv",
+ "heuristics": {}
+}

@@ -1,0 +1,32 @@
+{
+ "name": "F7YBW8_MESOW_Ding_2023",
+ "input_hash": "3a2d45639a5bad3c0860c127d61632d43d1558197d4eb1eb1ccbdf7b93370d0a",
+ "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v5",
+ "status": "insufficient_overlap",
+ "evaluable": false,
+ "n": 7,
+ "n_damaging": null,
+ "identity": null,
+ "rho": null,
+ "p": null,
+ "nodes": 93,
+ "edges": 228,
+ "offset": 0,
+ "mapping_method": "archive-sequence-rescue",
+ "mapping_identity": 1.0,
+ "mapping_warnings": [
+  "exploratory-nonbiological-source"
+ ],
+ "site": 1,
+ "analysis_tier": "fallback",
+ "structure_source": "proteingym-af2",
+ "site_source": "exploratory-structural-centroid",
+ "structure": "C:\\Users\\alshe\\projects\\helloworld\\SRSI\\Results_Final\\cache\\proteingym_af2\\ProteinGym_AF2_structures\\F7YBW8_MESOW.pdb",
+ "pdb_id": null,
+ "chain": "A",
+ "ligand": null,
+ "ligand_resnum": null,
+ "lig_cutoff": 5.0,
+ "residue_features_csv": "Results_Final\\json\\F7YBW8_MESOW_Ding_2023_residues.csv",
+ "heuristics": {}
+}

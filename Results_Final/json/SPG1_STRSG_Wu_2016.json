@@ -1,0 +1,33 @@
+{
+ "name": "SPG1_STRSG_Wu_2016",
+ "input_hash": "0212adbd7097e9cb29785155e910677443187548ab8076accf2cbe2b5a6279f4",
+ "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v5",
+ "status": "insufficient_overlap",
+ "evaluable": false,
+ "n": 3,
+ "n_damaging": null,
+ "identity": null,
+ "rho": null,
+ "p": null,
+ "nodes": 448,
+ "edges": 1013,
+ "offset": 0,
+ "mapping_method": "archive-sequence-rescue",
+ "mapping_identity": 1.0,
+ "mapping_warnings": [
+  "assay-numbering-tie",
+  "exploratory-nonbiological-source"
+ ],
+ "site": 1,
+ "analysis_tier": "fallback",
+ "structure_source": "proteingym-af2",
+ "site_source": "exploratory-structural-centroid",
+ "structure": "C:\\Users\\alshe\\projects\\helloworld\\SRSI\\Results_Final\\cache\\proteingym_af2\\ProteinGym_AF2_structures\\SPG1_STRSG.pdb",
+ "pdb_id": null,
+ "chain": "A",
+ "ligand": null,
+ "ligand_resnum": null,
+ "lig_cutoff": 5.0,
+ "residue_features_csv": "Results_Final\\json\\SPG1_STRSG_Wu_2016_residues.csv",
+ "heuristics": {}
+}
