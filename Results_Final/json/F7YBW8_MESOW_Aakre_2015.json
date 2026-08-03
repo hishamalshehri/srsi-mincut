@@ -1,7 +1,7 @@
 {
  "name": "F7YBW8_MESOW_Aakre_2015",
- "input_hash": "b337be6208b0ed1a146cc86bd9b5615c4727368580e38e2c44a57f68bffc5138",
- "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v5",
+ "input_hash": "20acea0203664a87720276b1cd272e2a951760912c68280eb177a115003cac4e",
+ "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "status": "insufficient_overlap",
  "evaluable": false,
  "n": 2,

@@ -1,0 +1,46 @@
+[1/5] start VKOR1_HUMAN_Chiasson_2020_activity  structure=C:\Users\alshe\projects\helloworld\SRSI\Results_Final\cache\proteingym_af2\ProteinGym_AF2_structures\VKOR1_HUMAN.pdb
+tier=fallback structure_source=proteingym-af2 site_source=uniprot-fallback ligand=-
+[2/5] graph built: 163 nodes
+chain=A
+[3/5] contacts: 163 nodes 570 edges, calling C:\Users\alshe\projects\helloworld\SRSI\mincut.exe
+[4/5] min-cut returned
+burial atoms: protein (1283 of 1283 heavy atoms on chain)
+nodes=163 edges=570 scored=126
+spearman rho=-0.270 p=0.00226
+min-cut == degree for 92.1% of scored residues
+[5/5] scoring panel
+
+--- heuristic panel (n=126, 32 damaging) ---
+'better' = which direction of rho means the heuristic is working (signed, not magnitude).
+auroc reads the opposite way: 'smaller' rho -> auroc above 0.500; 'bigger' rho -> below.
+floors are per-heuristic 95th pct of 1000 permutations; * and + mark exceedance.
+one partial column per control in CONTROLS; a heuristic is n/a in its own column.
+
+heuristic         better     rho    auroc  a-floor  partial|degree    floor  partial|burial    floor partial|min-cut    floorpartial|dist-to-site    floor
+min-cut          smaller  -0.270   0.666+    0.113         -0.083     0.172         -0.006     0.173             n/a      n/a         -0.135     0.174
+degree           smaller  -0.260   0.660+    0.116             n/a      n/a         +0.014     0.177         +0.040     0.178         -0.127     0.171
+wcn              smaller  -0.337   0.725+    0.111         -0.225*    0.184         -0.173*    0.170         -0.213*    0.178         -0.175*    0.171
+burial(atoms)    smaller  -0.295   0.681+    0.117         -0.145     0.176             n/a      n/a         -0.125     0.182         -0.150     0.177
+dist-to-site      bigger  +0.345   0.289+    0.116         +0.264*    0.171         +0.238*    0.171         +0.259*    0.183             n/a      n/a
+hops-to-site      bigger  +0.299   0.307+    0.112         +0.219*    0.180         +0.195*    0.179         +0.215*    0.175         -0.057     0.169
+betweenness      smaller  -0.309   0.652+    0.121         -0.178*    0.177         -0.174     0.177         -0.171     0.180         -0.234*    0.178
+closeness        smaller  -0.292   0.669+    0.119         -0.150     0.176         -0.119     0.173         -0.133     0.176         -0.102     0.174
+pagerank         smaller  -0.254   0.646+    0.118         -0.035     0.172         -0.031     0.193         -0.031     0.182         -0.180*    0.174
+cut-deficit       bigger  -0.012   0.488     0.053         -0.002     0.183         -0.037     0.182         -0.038     0.181         -0.078     0.170
+rel-cut-deficit   bigger  -0.015   0.489     0.053         -0.009     0.176         -0.045     0.181         -0.045     0.183         -0.085     0.163
+RANDOM(1 seed)       n/a  +0.006   0.488     0.112         +0.019     0.174         +0.021     0.183         +0.021     0.172         -0.014     0.170
+
+--- head-to-head vs min-cut (each pair conditioned on the other; * = beats its own floor) ---
+heuristic              min-cut|heur    floor   heur|min-cut    floor   verdict
+degree                      -0.083     0.186        +0.040     0.170   neither
+wcn                         +0.031     0.187        -0.213*    0.186   wcn only
+burial(atoms)               -0.006     0.179        -0.125     0.174   neither
+dist-to-site                -0.135     0.183        +0.259*    0.170   dist-to-site only
+hops-to-site                -0.169     0.171        +0.215*    0.182   hops-to-site only
+betweenness                 -0.071     0.175        -0.171     0.176   neither
+closeness                   -0.067     0.177        -0.133     0.177   neither
+pagerank                    -0.098     0.183        -0.031     0.175   neither
+cut-deficit                 -0.272*    0.184        -0.038     0.167   min-cut only
+rel-cut-deficit             -0.273*    0.183        -0.045     0.162   min-cut only
+RANDOM(1 seed)              -0.270*    0.173        +0.021     0.183   min-cut only
+[done]

@@ -1,0 +1,48 @@
+[1/5] start TRPC_SACS2_Chan_2017  structure=C:\Users\alshe\projects\helloworld\SRSI\Results_Final\cache\proteingym_af2\ProteinGym_AF2_structures\TRPC_SACS2.pdb
+tier=fallback structure_source=proteingym-af2 site_source=exploratory-structural-centroid ligand=-
+[2/5] graph built: 248 nodes
+chain=A
+[3/5] contacts: 248 nodes 1002 edges, calling C:\Users\alshe\projects\helloworld\SRSI\mincut.exe
+[4/5] min-cut returned
+burial atoms: protein (2011 of 2011 heavy atoms on chain)
+nodes=248 edges=1002 scored=67
+spearman rho=-0.184 p=0.135
+min-cut == degree for 92.5% of scored residues
+[5/5] scoring panel
+
+--- heuristic panel (n=67, 17 damaging) ---
+'better' = which direction of rho means the heuristic is working (signed, not magnitude).
+auroc reads the opposite way: 'smaller' rho -> auroc above 0.500; 'bigger' rho -> below.
+floors are per-heuristic 95th pct of 1000 permutations; * and + mark exceedance.
+one partial column per control in CONTROLS; a heuristic is n/a in its own column.
+
+heuristic         better     rho    auroc  a-floor  partial|degree    floor  partial|burial    floor partial|min-cut    floorpartial|dist-to-site    floor
+min-cut          smaller  -0.184   0.500     0.156         -0.209     0.234         +0.118     0.249             n/a      n/a         -0.065     0.251
+degree           smaller  -0.161   0.489     0.151             n/a      n/a         +0.138     0.234         +0.189     0.241         -0.044     0.248
+wcn              smaller  -0.383   0.593     0.166         -0.365*    0.244         -0.166     0.242         -0.349*    0.252         -0.261*    0.234
+burial(atoms)    smaller  -0.352   0.547     0.161         -0.343*    0.241             n/a      n/a         -0.325*    0.240         -0.238*    0.233
+dist-to-site      bigger  +0.307   0.425     0.155         +0.269*    0.251         +0.159     0.238         +0.258*    0.241             n/a      n/a
+
+CHECK: dist-to-site is at chance. Either the active site is wrong (check the ligand line above) or this protein has no site-proximal sensitivity. Do not interpret the panel until this is resolved.
+hops-to-site      bigger  +0.294   0.401     0.142         +0.258*    0.241         +0.183     0.246         +0.248*    0.241         +0.113     0.242
+betweenness      smaller  -0.244   0.576     0.155         -0.198     0.241         -0.025     0.237         -0.166     0.237         -0.128     0.250
+closeness        smaller  -0.388   0.641     0.167         -0.380*    0.246         -0.202     0.244         -0.365*    0.243         -0.288*    0.245
+pagerank         smaller  -0.143   0.487     0.165         +0.057     0.241         +0.105     0.243         +0.118     0.238         -0.034     0.237
+cut-deficit       bigger  +0.133   0.450     0.069         +0.197     0.234         +0.164     0.235         +0.180     0.237         +0.135     0.244
+rel-cut-deficit   bigger  +0.133   0.450     0.069         +0.197     0.238         +0.163     0.243         +0.179     0.230         +0.134     0.235
+RANDOM(1 seed)       n/a  -0.147   0.544     0.154         -0.147     0.245         -0.150     0.256         -0.147     0.236         -0.096     0.247
+
+--- head-to-head vs min-cut (each pair conditioned on the other; * = beats its own floor) ---
+heuristic              min-cut|heur    floor   heur|min-cut    floor   verdict
+degree                      -0.209     0.246        +0.189     0.239   neither
+wcn                         +0.080     0.235        -0.349*    0.241   wcn only
+burial(atoms)               +0.118     0.239        -0.325*    0.251   burial(atoms) only
+dist-to-site                -0.065     0.244        +0.258*    0.238   dist-to-site only
+hops-to-site                -0.086     0.234        +0.248*    0.240   hops-to-site only
+betweenness                 +0.035     0.237        -0.166     0.247   neither
+closeness                   +0.119     0.240        -0.365*    0.252   closeness only
+pagerank                    -0.166     0.241        +0.118     0.245   neither
+cut-deficit                 -0.220     0.240        +0.180     0.232   neither
+rel-cut-deficit             -0.219     0.249        +0.179     0.247   neither
+RANDOM(1 seed)              -0.184     0.247        -0.147     0.240   neither
+[done]

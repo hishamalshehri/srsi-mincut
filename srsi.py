@@ -109,12 +109,23 @@ CONFIG = {
     "damaging_pct": 0.25,        # bottom fraction of DMS scores counted as damaging
     "burial_r":     10.0,        # A, sphere for atom-density burial
     "burial_atoms": "protein",   # "protein" = graph residues only; "all" = old behaviour
-    "controls":     ["degree", "burial(atoms)"],
+    "controls":     ["degree", "burial(atoms)", "wcn", "min-cut", "dist-to-site"],
     "wcn_p":        2,
-    "floor_seeds":  1000,
+    "floor_seeds":  1000,        # lower to ~300 when the panel is wide; cost is heuristics x controls
+    "random_seeds": 20,          # RANDOM sentinel draws; reported as a mean + exceedance RATE
+    "nested":       True,        # delta-R2 of adding min-cut to a model holding all CONTROLS
+    "write_residues": True,      # per-residue feature CSV on EVERY protein, not just failures
+    "betweenness_k": 0,          # 0 = exact; >0 = sampled pivots (faster on very large graphs)
+    "head_to_head": "min-cut",   # extra block: does each heuristic survive this one, and vice versa
+    "baseline_dir": "",          # ProteinGym zero_shot_substitutions_scores folder ("" = skip)
+    "baselines":    [],          # [] = load every model found; else e.g. ["RSALOR","GEMME","ESM-IF1"]
 
     # -- batch --
-    "workers":  1,              # 1 = in-process, real tracebacks. >1 spawns and hides them.
+    "workers":  0,              # 0 = auto (cpu_count-1). 1 = in-process, real tracebacks.
+                                # Each protein already runs in its own isolated subprocess
+                                # via run_one, so a Pool only changes HOW MANY run at once;
+                                # crash detail still lands in that protein's own log file.
+                                # Set to 1 when you are debugging a single failure.
     "timeout":  3600,
     "rerun":    False,
     "tol":      1e-6,
@@ -122,7 +133,7 @@ CONFIG = {
 # ============================================================================
 
 import re
-import csv, faulthandler, hashlib, json, math, subprocess, sys, tempfile, time, traceback, urllib.request
+import csv, faulthandler, hashlib, json, math, os, subprocess, sys, tempfile, time, traceback, urllib.request
 from collections import Counter, defaultdict
 from functools import partial as fpartial
 from multiprocessing import Pool
@@ -137,7 +148,7 @@ CDIR = WS / "cache"          # downloaded structures and UniProt entries
 TDIR = WS / "truth"          # per-position truth built from the ProteinGym assay
 # the readable per-protein panel is WS / f"{name}_out.txt" -- name it after the PDB code
 
-METHOD_VERSION = "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v5"
+METHOD_VERSION = "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control"
 
 AA3 = {"ALA":"A","ARG":"R","ASN":"N","ASP":"D","CYS":"C","GLN":"Q","GLU":"E",
        "GLY":"G","HIS":"H","ILE":"I","LEU":"L","LYS":"K","MET":"M","PHE":"F",
@@ -1460,6 +1471,25 @@ def load_pdb_graph_data(path, chain):
     atoms = {r: np.asarray(v, dtype=int) for r, v in atoms.items()}
     return g, rid, xyz, seqidx, atoms
 
+_CPP_HASH = []
+
+
+def _cpp_hash():
+    """SHA256 of the min-cut binary, computed once per process. It was previously
+    re-read and re-hashed for every protein, in both the parent and each child."""
+    if not _CPP_HASH:
+        cpp, _ = find_cpp()
+        val = None
+        if cpp and Path(cpp).is_file():
+            h = hashlib.sha256()
+            with open(cpp, "rb") as fh:
+                for block in iter(lambda: fh.read(1 << 20), b""):
+                    h.update(block)
+            val = h.hexdigest()
+        _CPP_HASH.append(val)
+    return _CPP_HASH[0]
+
+
 def analysis_fingerprint(mpath):
     """Hash every frozen input and setting that changes a result.
 
@@ -1469,15 +1499,8 @@ def analysis_fingerprint(mpath):
     manifest = json.loads(Path(mpath).read_text())
     relevant = {k: CONFIG[k] for k in (
         "threshold", "seq_sep", "damaging_pct", "burial_r", "burial_atoms",
-        "controls", "wcn_p", "floor_seeds")}
-    cpp, _ = find_cpp()
-    cpp_hash = None
-    if cpp and Path(cpp).is_file():
-        h = hashlib.sha256()
-        with open(cpp, "rb") as fh:
-            for block in iter(lambda: fh.read(1 << 20), b""):
-                h.update(block)
-        cpp_hash = h.hexdigest()
+        "controls", "wcn_p", "floor_seeds", "random_seeds", "nested")}
+    cpp_hash = _cpp_hash()
     payload = {"method": METHOD_VERSION, "manifest": manifest,
                "config": relevant, "cpp_sha256": cpp_hash}
     return hashlib.sha256(json.dumps(payload, sort_keys=True, separators=(",", ":")).encode()).hexdigest()
@@ -1503,6 +1526,14 @@ def cmd_one(mpath, opath):
     DAMAGING_PCT = CONFIG["damaging_pct"]
     BURIAL_R, BURIAL_ATOMS = CONFIG["burial_r"], CONFIG["burial_atoms"]
     CONTROLS, WCN_P, FLOOR_SEEDS = CONFIG["controls"], CONFIG["wcn_p"], CONFIG["floor_seeds"]
+    BASE_DIR, BASE_KEEP, H2H = CONFIG["baseline_dir"], CONFIG["baselines"], CONFIG["head_to_head"]
+
+    _T0 = time.perf_counter(); _TL = [_T0]
+
+    def stage(msg):
+        now = time.perf_counter()
+        print(f"{msg}   [+{now - _TL[0]:.1f}s, total {now - _T0:.1f}s]", flush=True)
+        _TL[0] = now
 
     print(f"[1/5] start {PROTEIN}  structure={PATH}", flush=True)
     print(f"tier={MAN.get('analysis_tier', 'unknown')} "
@@ -1511,7 +1542,7 @@ def cmd_one(mpath, opath):
           f"ligand={MAN.get('ligand') or '-'}", flush=True)
 
     g, rid, xyz, seqidx, atoms = load_pdb_graph_data(PATH, CHAIN)
-    print(f"[2/5] graph built: {g.number_of_nodes()} nodes", flush=True)
+    stage(f"[2/5] graph built: {g.number_of_nodes()} nodes")
     node_ids = set(g.nodes())
 
     chain = CHAIN
@@ -1585,8 +1616,8 @@ def cmd_one(mpath, opath):
             scores[i] = -1 if value >= inf else int(value)
         return scores
 
-    print(f"[3/5] contacts: {h.number_of_nodes()} nodes {h.number_of_edges()} edges, "
-          f"calling {CPP_BIN or 'Python fallback'}", flush=True)
+    stage(f"[3/5] contacts: {h.number_of_nodes()} nodes {h.number_of_edges()} edges, "
+          f"calling {CPP_BIN or 'Python fallback'}")
     lines  = [f"{h.number_of_nodes()} {h.number_of_edges()}"]
     lines += [f"{u} {v}" for u, v in h.edges()]
     lines += [str(len(site)), " ".join(map(str, site))]
@@ -1627,7 +1658,7 @@ def cmd_one(mpath, opath):
         print("WARNING: using equivalent Python node-split min-cut fallback", flush=True)
         score = python_mincut_scores(h, site)
 
-    print("[4/5] min-cut returned", flush=True)
+    stage("[4/5] min-cut returned")
 
     truth_raw = []
     for ln in open(TRUTH_TSV):
@@ -1663,7 +1694,8 @@ def cmd_one(mpath, opath):
     ids   = sorted(cent)
     C     = np.array([cent[i] for i in ids])
 
-    D     = np.linalg.norm(C[:, None, :] - C[None, :, :], axis=-1)
+    from scipy.spatial.distance import cdist
+    D     = cdist(C, C)          # same values, no N*N*3 temporary
     np.fill_diagonal(D, np.inf)
     wcn   = dict(zip(ids, (1.0 / D**WCN_P).sum(axis=1)))
     bidx  = np.concatenate([atoms[r] for r in sorted(node_ids) if r in atoms])
@@ -1682,17 +1714,66 @@ def cmd_one(mpath, opath):
     for nd in h.nodes():
         hops.setdefault(nd, far)
 
-    btw = nx.betweenness_centrality(h)
+    # ---------------- external ProteinGym baselines, collapsed per position ----------------
+    BASE = {}
+    if BASE_DIR:
+        root = Path(BASE_DIR)
+        srcs = []
+        if (root / f"{PROTEIN}.csv").exists():
+            srcs.append((None, root / f"{PROTEIN}.csv"))
+        if root.is_dir():
+            srcs += [(d.name, d / f"{PROTEIN}.csv") for d in sorted(root.iterdir())
+                     if d.is_dir() and (d / f"{PROTEIN}.csv").exists()]
+        skip = {"mutant", "mutated_sequence", "dms_score", "dms_score_bin",
+                "position", "pos", "wt", "mt", "target_seq", "unnamed: 0"}
+        for tag, path in srcs:
+            rd = list(csv.DictReader(open(path)))
+            if not rd or "mutant" not in rd[0]:
+                continue
+            cols = [c for c in rd[0] if c.lower().strip() not in skip]
+            for c in cols:
+                label = c if tag is None else (tag if len(cols) == 1 else f"{tag}:{c}")
+                if BASE_KEEP and label not in BASE_KEEP:
+                    continue
+                acc = defaultdict(list)
+                for r in rd:
+                    tok = (r.get("mutant") or "").strip()
+                    if not tok or ":" in tok:
+                        continue
+                    digits = "".join(ch for ch in tok[1:-1] if ch.isdigit())
+                    try:
+                        val = float(r[c])
+                    except (TypeError, ValueError):
+                        continue
+                    if digits:
+                        acc[int(digits)].append(val)
+                per = {}
+                for pos, vals in acc.items():
+                    rid = TRUTH_MAP.get(pos)
+                    if rid is not None and rid in idof:
+                        per[idof[rid]] = sum(vals) / len(vals)
+                if len(per) >= 10:
+                    BASE[label] = per
+        print(f"baselines loaded: {', '.join(sorted(BASE)) or 'none'}"
+              f"  (per-position {CONFIG['collapse']} of per-variant scores)", flush=True)
+
+    _bk = int(CONFIG.get("betweenness_k", 0) or 0)
+    if _bk and _bk < h.number_of_nodes():
+        # sampled pivots: an APPROXIMATION of betweenness. Leave betweenness_k=0 for the
+        # reported panel; only use this for exploratory sweeps on very large graphs.
+        print(f"WARNING: betweenness approximated with k={_bk} pivots (not exact)", flush=True)
+        btw = nx.betweenness_centrality(h, k=_bk, seed=0)
+    else:
+        btw = nx.betweenness_centrality(h)
+    stage("centrality: betweenness done")
     clo = nx.closeness_centrality(h)
     pr  = nx.pagerank(h)
     rnd = dict(zip(sorted(h.nodes()), np.random.default_rng(0).random(h.number_of_nodes())))
 
-    # ---------------- evaluation set ----------------
-    keep = [i for i in sorted(score)
-            if score[i] >= 0 and orig.get(i) in truth and i in wcn]
-    if len(keep) < 10:
-        # Always emit usable per-residue structural results, even when there are too few
-        # assay-overlap residues for correlation/AUROC inference.
+    # ---------------- per-residue feature table (written for EVERY protein) ----------------
+    # Previously this ran only inside the `len(keep) < 10` branch, so the proteins that
+    # actually produced a panel wrote no feature table and could not be re-scored offline.
+    def write_residue_csv():
         residue_path = Path(opath).with_name(f"{PROTEIN}_residues.csv")
         fields = ["node_id", "residue_id", "is_source_site", "has_truth", "truth_score",
                   "min_cut", "degree", "cut_deficit", "relative_cut_deficit",
@@ -1726,6 +1807,15 @@ def cmd_one(mpath, opath):
                     "pagerank": pr.get(i, ""),
                     "random_control": rnd.get(i, ""),
                 })
+        return residue_path
+
+    # ---------------- evaluation set ----------------
+    keep = [i for i in sorted(score)
+            if score[i] >= 0 and orig.get(i) in truth and i in wcn]
+    if len(keep) < 10:
+        # Always emit usable per-residue structural results, even when there are too few
+        # assay-overlap residues for correlation/AUROC inference.
+        residue_path = write_residue_csv()
 
         print(f"nodes={h.number_of_nodes()} edges={h.number_of_edges()} scored={len(keep)}")
         print(f"INSUFFICIENT_OVERLAP: only {len(keep)} scorable residues; "
@@ -1756,12 +1846,25 @@ def cmd_one(mpath, opath):
     ty   = np.array([truth[orig[i]] for i in keep])
     lab  = (ty <= np.quantile(ty, DAMAGING_PCT)).astype(int)
     degv = np.array([h.degree(i) for i in keep], float)
+    mcv  = np.array([score[i] for i in keep], float)
+    dfc  = {i: float(h.degree(i) - score[i]) for i in keep}
+    rdfc = {i: (h.degree(i) - score[i]) / h.degree(i) for i in keep if h.degree(i)}
     CTRL = {"degree":        degv,
             "wcn":           np.array([wcn[i] for i in keep], float),
-            "burial(atoms)": np.array([bur[i] for i in keep], float)}
+            "burial(atoms)": np.array([bur[i] for i in keep], float),
+            "min-cut":       mcv,
+            "dist-to-site":  np.array([dsite[i] for i in keep], float),
+            "hops-to-site":  np.array([hops[i] for i in keep], float)}
+    for b, dct in BASE.items():
+        v = np.array([dct.get(i, np.nan) for i in keep], float)
+        if not np.isnan(v).any():
+            CTRL[b] = v
     unknown = [c for c in CONTROLS if c not in CTRL]
     if unknown:
-        raise SystemExit(f"unknown CONTROLS {unknown}; available: {sorted(CTRL)}")
+        print(f"WARNING: dropping controls not available for this protein: {unknown}")
+    CONTROLS = [c for c in CONTROLS if c in CTRL]
+    if not CONTROLS:
+        raise SystemExit(f"no usable CONTROLS; available: {sorted(CTRL)}")
 
     rho, pval = spearmanr([score[i] for i in keep], ty)
     ident = np.mean([score[i] == h.degree(i) for i in keep])
@@ -1776,8 +1879,10 @@ def cmd_one(mpath, opath):
             return float("nan")
         return (r[label == 1].sum() - npos * (npos + 1) / 2) / (npos * nneg)
 
-    def partial(x, y, z):
-        rx, ry, rz = rankdata(x), rankdata(y), rankdata(z)
+    def partial(x, y, z, xk=None, yk=None, zk=None):
+        rx = rcache(xk, x) if xk else rankdata(x)
+        ry = rcache(yk, y) if yk else rankdata(y)
+        rz = rcache(zk, z) if zk else rankdata(z)
         if min(rx.std(), ry.std(), rz.std()) == 0:
             return float("nan")
         rxy = np.corrcoef(rx, ry)[0, 1]
@@ -1794,25 +1899,83 @@ def cmd_one(mpath, opath):
     # Neither addresses spatial autocorrelation between neighbouring residues.
     rty = rankdata(ty)
     FL  = {}
-    for c in CONTROLS:
-        rc = rankdata(CTRL[c])
-        ft = np.polyval(np.polyfit(rc, rty, 1), rc)
-        FL[c] = (rc, ft, rty - ft)
+    RANKC = {}
 
-    # seeded per (heuristic, control) so a column does not depend on print order
-    def pfloor(v, c, hi, ci):
-        rg = np.random.default_rng([1, hi, ci])
-        rv = rankdata(v)
-        rc, ft, rs = FL[c]
-        p = [abs(partial(rv, rankdata(ft + rg.permutation(rs)), rc)) for _ in range(FLOOR_SEEDS)]
-        p = [q for q in p if not np.isnan(q)]
-        return float(np.quantile(p, 0.95)) if p else float("nan")
+    def rcache(key, v):
+        """rankdata(v) memoised -- the panel re-ranks the same vectors dozens of times."""
+        if key not in RANKC:
+            RANKC[key] = rankdata(v)
+        return RANKC[key]
 
-    def afloor(v, hi):
+    def fastrank(X):
+        """Row-wise ranks for tie-free float rows. Matches rankdata(X, axis=1) exactly
+        when no row contains duplicates, which holds for ft + permuted continuous
+        residuals; ~3x faster because it skips tie-averaging."""
+        o = np.argsort(X, axis=1, kind="stable")
+        r = np.empty(o.shape, dtype=np.int64)
+        np.put_along_axis(r, o, np.arange(1, X.shape[1] + 1, dtype=np.int64)[None, :], axis=1)
+        return r.astype(float)
+
+    def flof(key, z):
+        """Freedman-Lane null for one CONTROL, built ONCE and shared by every heuristic.
+        The permuted-truth matrix depends only on the control, never on the heuristic,
+        so the old per-(heuristic, control) rebuild was ~12x redundant. Consequence:
+        every heuristic in a column now sees the SAME permutation draws, which removes
+        Monte-Carlo noise between heuristics being compared in that column."""
+        if key not in FL:
+            rz = rankdata(z)
+            ft = np.polyval(np.polyfit(rz, rty, 1), rz)
+            rs = rty - ft
+            if rz.std() == 0:
+                FL[key] = None
+            else:
+                # NOT hash(): Python randomises string hashing per process, which would
+                # make every floor irreproducible across runs and break `golden`.
+                kseed = int(hashlib.sha256(str(key).encode()).hexdigest()[:8], 16)
+                rg = np.random.default_rng([1, kseed])
+                RY = fastrank(ft[None, :] + np.stack(
+                    [rg.permutation(rs) for _ in range(FLOOR_SEEDS)]))
+                cz = rz - rz.mean()
+                sz = np.sqrt(cz @ cz)
+                CY = RY - RY.mean(1, keepdims=True)
+                sy = np.sqrt((CY * CY).sum(1))
+                ok = sy > 0
+                d  = np.where(ok, sy, 1.0)
+                FL[key] = dict(rz=rz, cz=cz, sz=sz, CY=CY, d=d, ok=ok,
+                               ryz=(CY @ cz) / (d * sz))
+        return FL[key]
+
+    def pfloor(v, z, key, seed=None, vkey=None):
+        """Same estimator and same null as before; the heavy part is now cached per
+        control, so this is a couple of dot products."""
+        F = flof(key, z)
+        if F is None:
+            return float("nan")
+        rv = rcache(vkey, v) if vkey is not None else rankdata(v)
+        if rv.std() == 0:
+            return float("nan")
+        cx = rv - rv.mean()
+        sx = np.sqrt(cx @ cx)
+        rxy = (F["CY"] @ cx) / (F["d"] * sx)
+        rxz = (cx @ F["cz"]) / (sx * F["sz"])
+        den = np.sqrt((1 - rxz ** 2) * (1 - F["ryz"] ** 2))
+        p = np.abs((rxy - rxz * F["ryz"]) / np.where(den > 0, den, np.nan))[F["ok"]]
+        p = p[~np.isnan(p)]
+        return float(np.quantile(p, 0.95)) if p.size else float("nan")
+
+    NPOS = int(lab.sum()); NNEG = len(lab) - NPOS
+    POS  = lab == 1
+
+    def afloor(v, hi, vkey=None):
+        """Vectorised: permute the rank vector FLOOR_SEEDS times in one array and take
+        all AUROCs at once. Same Mann-Whitney statistic as the scalar loop."""
+        if NPOS == 0 or NNEG == 0:
+            return float("nan")
         rg = np.random.default_rng([2, hi])
-        rv = rankdata(v)
-        return float(np.quantile([abs(auroc(rg.permutation(rv), lab) - 0.5)
-                                  for _ in range(FLOOR_SEEDS)], 0.95))
+        rv = rcache(vkey, v) if vkey is not None else rankdata(v)
+        R  = np.stack([rg.permutation(rv) for _ in range(FLOOR_SEEDS)])
+        au = (R[:, POS].sum(1) - NPOS * (NPOS + 1) / 2) / (NPOS * NNEG)
+        return float(np.quantile(np.abs(au - 0.5), 0.95))
 
     HEUR = [
         ("min-cut",       {i: score[i] for i in keep}, "smaller"),
@@ -1824,10 +1987,19 @@ def cmd_one(mpath, opath):
         ("betweenness",   btw,                         "smaller"),
         ("closeness",     clo,                         "smaller"),
         ("pagerank",      pr,                          "smaller"),
-        ("RANDOM(1 seed)", rnd,                        "n/a"),
+        # deficit = degree - min-cut >= 0. High deficit = residue sits behind a bottleneck,
+        # so fewer of its contacts actually reach the site -> predicted MORE tolerant.
+        ("cut-deficit",     dfc,                       "bigger"),
+        ("rel-cut-deficit", rdfc,                      "bigger"),
     ]
+    # ProteinGym scores are log-likelihood-style: higher = fitter -> "bigger"
+    HEUR += [(b, BASE[b], "bigger") for b in sorted(BASE)]
 
-    print("[5/5] scoring panel", flush=True)
+    residue_path = write_residue_csv() if CONFIG.get("write_residues", True) else None
+    if residue_path:
+        print(f"per-residue features -> {residue_path}", flush=True)
+
+    stage("[5/5] scoring panel")
     print(f"\n--- heuristic panel (n={len(keep)}, {int(lab.sum())} damaging) ---")
     print(f"'better' = which direction of rho means the heuristic is working (signed, not magnitude).")
     print(f"auroc reads the opposite way: 'smaller' rho -> auroc above 0.500; 'bigger' rho -> below.")
@@ -1844,19 +2016,20 @@ def cmd_one(mpath, opath):
         v = np.array([dct.get(i, np.nan) for i in keep], float)
         if np.isnan(v).any():
             print(f"{name:<16}{betr:>8}{'--missing--':>30}"); continue
-        af   = afloor(v, hi)
+        af   = afloor(v, hi, vkey=name)
         rho_ = spearmanr(v, ty)[0]
         au   = auroc(v, lab)
-        RES[name] = {"rho": float(rho_), "auroc": float(au), "auroc_floor": float(af)}
+        RES[name] = {"better": betr, "rho": float(rho_), "auroc": float(au),
+                     "auroc_floor": float(af)}
         row  = (f"{name:<16}{betr:>8}{rho_:>+8.3f}{au:>8.3f}"
                 + ("+" if abs(au - 0.5) > af else " ") + f"{af:>9.3f}")
         for ci, c in enumerate(CONTROLS):
             if name == c:
                 row += f"{'n/a':>16}{'n/a':>9}"; continue
-            pa = partial(v, ty, CTRL[c])
+            pa = partial(v, ty, CTRL[c], xk=name, yk="__truth__", zk=c)
             if np.isnan(pa):
                 row += f"{'collinear':>16}{'n/a':>9}"; continue
-            pf  = pfloor(v, c, hi, ci)
+            pf  = pfloor(v, CTRL[c], c, vkey=name)
             RES[name][f"partial_{c.split('(')[0]}"] = float(pa)
             RES[name][f"floor_{c.split('(')[0]}"]   = float(pf)
             row += f"{pa:>+15.3f}" + ("*" if abs(pa) > pf else " ") + f"{pf:>9.3f}"
@@ -1867,10 +2040,127 @@ def cmd_one(mpath, opath):
                   "sensitivity. Do not interpret the panel until this is resolved.")
 
 
-    print(spearmanr([score[i] for i in keep], [bur[i] for i in keep])[0]**2)
+
+    # ---------------- RANDOM sentinel, averaged over CONFIG["random_seeds"] draws ----------------
+    # A single draw is far too noisy at small n to act as a validity check: on the previous
+    # run a lone seed produced |rho| up to 0.505 on n=26 assays. Exceedance is now a RATE
+    # over NSEED draws and should sit near 0.05 by construction of the 95th-pct floor.
+    NSEED = int(CONFIG.get("random_seeds", 20))
+    rgs = np.random.default_rng(12345)
+    acc = {"rho": [], "auroc": [], "auroc_floor": [], "auroc_exc": []}
+    for c in CONTROLS:
+        acc[f"partial_{c}"] = []; acc[f"floor_{c}"] = []; acc[f"exc_{c}"] = []
+    for sd in range(NSEED):
+        v = rgs.random(len(keep))
+        RANKC.pop(f"__rand{sd}__", None)
+        af = afloor(v, 900 + sd, vkey=f"__rand{sd}__")
+        au = auroc(v, lab)
+        acc["rho"].append(spearmanr(v, ty)[0])
+        acc["auroc"].append(au); acc["auroc_floor"].append(af)
+        acc["auroc_exc"].append(abs(au - 0.5) > af)
+        for c in CONTROLS:
+            pa = partial(v, ty, CTRL[c], xk=f"__rand{sd}__", yk="__truth__", zk=c)
+            if np.isnan(pa):
+                continue
+            pf = pfloor(v, CTRL[c], c, vkey=f"__rand{sd}__")
+            acc[f"partial_{c}"].append(pa); acc[f"floor_{c}"].append(pf)
+            acc[f"exc_{c}"].append(abs(pa) > pf)
+    rname = f"RANDOM({NSEED} seeds)"
+    def mean(k):
+        return float(np.nanmean(acc[k])) if len(acc[k]) else float("nan")
+
+    def rate(k):
+        return float(np.mean(acc[k])) if len(acc[k]) else float("nan")
+    RES[rname] = {"better": "n/a", "rho": mean("rho"), "auroc": mean("auroc"),
+                  "auroc_floor": mean("auroc_floor"),
+                  "auroc_exceed_rate": rate("auroc_exc"), "seeds": NSEED}
+    row = (f"{rname:<16}{'n/a':>8}{mean('rho'):>+8.3f}{mean('auroc'):>8.3f}"
+           + ("+" if rate("auroc_exc") > 0.10 else " ") + f"{mean('auroc_floor'):>9.3f}")
+    for c in CONTROLS:
+        k = c.split("(")[0]
+        RES[rname][f"partial_{k}"] = mean(f"partial_{c}")
+        RES[rname][f"floor_{k}"] = mean(f"floor_{c}")
+        RES[rname][f"exceed_rate_{k}"] = rate(f"exc_{c}")
+        row += f"{mean(f'partial_{c}'):>+15.3f}" + ("*" if rate(f"exc_{c}") > 0.10 else " ") \
+               + f"{mean(f'floor_{c}'):>9.3f}"
+    print(row)
+    print(f"  RANDOM exceedance rates over {NSEED} seeds -- expect ~0.05; "
+          f"auroc {rate('auroc_exc'):.2f}, "
+          + ", ".join(f"{c.split('(')[0]} {rate(f'exc_{c}'):.2f}" for c in CONTROLS)
+          + "   (* marks a rate above 0.10, i.e. a suspect run)")
+
+    # ---------------- nested test: what does min-cut add to the FULL control model? ----------------
+    # Pairwise partials cannot answer this: they only ever condition on one control at a
+    # time. Here the baseline holds every CONTROL at once and min-cut is added on top;
+    # the null permutes min-cut only, leaving the baseline fit intact.
+    NESTED = None
+    if CONFIG.get("nested", True) and "min-cut" in CTRL:
+        base_cols = [c for c in CONTROLS if c != "min-cut"]
+        if base_cols:
+            ry_ = rankdata(ty); ry_ = ry_ - ry_.mean()
+            X0 = np.c_[np.ones(len(keep)),
+                       np.column_stack([rankdata(CTRL[c]) - rankdata(CTRL[c]).mean()
+                                        for c in base_cols])]
+            t_ = rankdata(CTRL["min-cut"]); t_ = t_ - t_.mean()
+            sst = float(ry_ @ ry_)
+        if base_cols and sst > 0:
+            r0 = ry_ - X0 @ np.linalg.lstsq(X0, ry_, rcond=None)[0]
+            X1 = np.c_[X0, t_]
+            r1 = ry_ - X1 @ np.linalg.lstsq(X1, ry_, rcond=None)[0]
+            dr2 = float((r0 @ r0 - r1 @ r1) / sst) if sst > 0 else float("nan")
+            rgn = np.random.default_rng(777)
+            P = np.stack([rgn.permutation(len(keep)) for _ in range(FLOOR_SEEDS)])
+            TP = t_[P]
+            tp_r = TP - (X0 @ np.linalg.pinv(X0) @ TP.T).T
+            den_ = np.einsum("ij,ij->i", tp_r, tp_r)
+            null = (tp_r @ r0) ** 2 / np.maximum(den_, 1e-12) / sst
+            fl = float(np.quantile(null, 0.95))
+            NESTED = {"baseline": base_cols, "target": "min-cut",
+                      "r2_base": float(1 - r0 @ r0 / sst), "r2_full": float(1 - r1 @ r1 / sst),
+                      "delta_r2": dr2, "delta_r2_floor": fl, "exceeds": bool(dr2 > fl)}
+            print(f"\n--- nested: does min-cut add to a model already holding "
+                  f"{', '.join(base_cols)}? ---")
+            print(f"R2 baseline {NESTED['r2_base']:.4f} -> with min-cut {NESTED['r2_full']:.4f}   "
+                  f"delta_R2 {dr2:.4f}" + ("*" if NESTED["exceeds"] else " ")
+                  + f" (floor {fl:.4f}, {FLOOR_SEEDS} permutations of min-cut only)")
+
+    H2HRES = {}
+    HD = {n: (d, b) for n, d, b in HEUR}
+    if H2H in HD:
+        rv = np.array([HD[H2H][0].get(i, np.nan) for i in keep], float)
+        sgn = {"smaller": -1, "bigger": 1}
+        print(f"\n--- head-to-head vs {H2H} "
+              f"(each pair conditioned on the other; * = beats its own floor) ---")
+        print(f"{'heuristic':<20}{H2H + '|heur':>15}{'floor':>9}"
+              f"{'heur|' + H2H:>15}{'floor':>9}   verdict")
+        for hi, (name, dct, betr) in enumerate(HEUR):
+            if name == H2H or np.isnan(rv).any():
+                continue
+            v = np.array([dct.get(i, np.nan) for i in keep], float)
+            if np.isnan(v).any():
+                continue
+            a, b = (partial(rv, ty, v, xk=H2H, yk="__truth__", zk=name),
+                    partial(v, ty, rv, xk=name, yk="__truth__", zk=H2H))
+            if np.isnan(a) or np.isnan(b):
+                print(f"{name:<20}{'collinear':>15}{'':>9}{'collinear':>15}"); continue
+            af_ = pfloor(rv, v, f"h2h:{name}", vkey=H2H)
+            bf_ = pfloor(v, rv, H2H, vkey=name)
+            ea = sgn.get(HD[H2H][1]); eb = sgn.get(betr)
+            aw = abs(a) > af_ and (ea is None or a * ea > 0)
+            bw = abs(b) > bf_ and (eb is None or b * eb > 0)
+            verdict = (f"{H2H} only" if aw and not bw else
+                       f"{name} only" if bw and not aw else
+                       "both survive" if aw else "neither")
+            H2HRES[name] = {"ref_given_heur": float(a), "ref_floor": float(af_),
+                            "heur_given_ref": float(b), "heur_floor": float(bf_),
+                            "ref_survives": bool(aw), "heur_survives": bool(bw)}
+            print(f"{name:<20}{a:>+14.3f}" + ("*" if abs(a) > af_ else " ") + f"{af_:>9.3f}"
+                  f"{b:>+14.3f}" + ("*" if abs(b) > bf_ else " ") + f"{bf_:>9.3f}"
+                  f"   {verdict}")
 
     json.dump({"name": PROTEIN, "input_hash": INPUT_HASH,
                "method_version": METHOD_VERSION,
+               "head_to_head_ref": H2H, "head_to_head": H2HRES,
                "n": len(keep), "n_damaging": int(lab.sum()),
                "identity": float(ident), "rho": float(rho), "p": float(pval),
                "nodes": h.number_of_nodes(), "edges": h.number_of_edges(),
@@ -1883,9 +2173,11 @@ def cmd_one(mpath, opath):
                "structure": MAN.get("structure"), "pdb_id": MAN.get("pdb_id"),
                "chain": MAN.get("chain"), "ligand": MAN.get("ligand"),
                "ligand_resnum": MAN.get("ligand_resnum"),
-               "lig_cutoff": MAN.get("lig_cutoff"), "heuristics": RES},
+               "lig_cutoff": MAN.get("lig_cutoff"),
+               "residue_features_csv": (str(residue_path) if residue_path else None),
+               "nested": NESTED, "heuristics": RES},
               open(opath, "w"), indent=1)
-    print("[done]", flush=True)
+    stage("[done]")
 
 
 # ================================== BATCH ===================================
@@ -1930,8 +2222,10 @@ def run_one(mpath):
 def cmd_batch():
     mans = sorted(MDIR.glob("*.json"))
     JDIR.mkdir(parents=True, exist_ok=True)
-    if CONFIG["workers"] > 1:
-        with Pool(CONFIG["workers"]) as pool:
+    nw = CONFIG["workers"] or max(1, (os.cpu_count() or 2) - 1)
+    print(f"workers={nw}", flush=True)
+    if nw > 1:
+        with Pool(nw) as pool:
             rows = pool.map(run_one, mans)
     else:
         rows = []
@@ -1979,13 +2273,41 @@ def cmd_batch():
     for tier in tiers:
         td = [d for d in docs if d.get("analysis_tier", "unknown") == tier]
         rep += ["", f"survival [{tier}] (protein is the unit, |partial| > its own floor)"]
+        rep += ["  (survive = |partial| beats own floor; signed = AND points the predicted way)"]
+        rep += [f"  {'heuristic':<18}{'control':<22}{'survive':>9}{'signed':>9}{'sign-ok':>9}"]
+        want = {"smaller": -1, "bigger": 1}
         for k in keys:
             for c in [c for c in cols if c.startswith("partial_")]:
                 f = "floor_" + c.split("_", 1)[1]
                 u = [d for d in td if c in d["heuristics"].get(k, {}) and f in d["heuristics"][k]]
-                if u:
-                    n = sum(abs(d["heuristics"][k][c]) > d["heuristics"][k][f] for d in u)
-                    rep.append(f"  {k:<16} {c:<18} {n}/{len(u)}")
+                if not u:
+                    continue
+                e = want.get(next((d["heuristics"][k].get("better") for d in u), None))
+                sv = [d for d in u if abs(d["heuristics"][k][c]) > d["heuristics"][k][f]]
+                sg = [d for d in sv if e is None or d["heuristics"][k][c] * e > 0]
+                pct = f"{100 * len(sg) / len(sv):.0f}%" if sv else "-"
+                rep.append(f"  {k:<18}{c:<22}{len(sv):>4}/{len(u):<4}{len(sg):>9}{pct:>9}")
+
+    ref = next((d.get("head_to_head_ref") for d in docs if d.get("head_to_head")), None)
+    if ref:
+        hk = sorted({k for d in docs for k in d.get("head_to_head", {})})
+        with open(WS / "head_to_head.csv", "w", newline="") as fh:
+            hw = csv.writer(fh)
+            hw.writerow(["protein", "n", "reference", "heuristic", "ref_given_heur", "ref_floor",
+                         "heur_given_ref", "heur_floor", "ref_survives", "heur_survives"])
+            for d in docs:
+                for k, r in sorted(d.get("head_to_head", {}).items()):
+                    hw.writerow([d["name"], d.get("n", ""), ref, k, r["ref_given_heur"],
+                                 r["ref_floor"], r["heur_given_ref"], r["heur_floor"],
+                                 int(r["ref_survives"]), int(r["heur_survives"])])
+        rep += ["", f"head-to-head vs {ref} (assays where each side survives conditioning on the other)",
+                f"  {'heuristic':<20}{'assays':>7}{ref + ' only':>16}{'heur only':>11}{'both':>7}{'neither':>9}"]
+        for k in hk:
+            u = [d["head_to_head"][k] for d in docs if k in d.get("head_to_head", {})]
+            a = sum(r["ref_survives"] and not r["heur_survives"] for r in u)
+            b = sum(r["heur_survives"] and not r["ref_survives"] for r in u)
+            c2 = sum(r["ref_survives"] and r["heur_survives"] for r in u)
+            rep.append(f"  {k:<20}{len(u):>7}{a:>16}{b:>11}{c2:>7}{len(u)-a-b-c2:>9}")
 
     v = sorted(d["identity"] for d in docs if d.get("identity") is not None)
     if v:
@@ -1995,7 +2317,8 @@ def cmd_batch():
 
     print("\n".join(rep))
     (WS / "summary.txt").write_text("\n".join(rep) + "\n")
-    print(f"\n-> {WS / 'summary.txt'}   {WS / 'panel.csv'}")
+    print(f"\n-> {WS / 'summary.txt'}   {WS / 'panel.csv'}"
+          + (f"   {WS / 'head_to_head.csv'}" if ref else ""))
 
 
 # ================================== GOLDEN ==================================

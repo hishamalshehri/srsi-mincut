@@ -1,0 +1,46 @@
+[1/5] start SRC_HUMAN_Nguyen_2022  structure=C:\Users\alshe\projects\helloworld\SRSI\Results_Final\cache\proteingym_af2\ProteinGym_AF2_structures\SRC_HUMAN.pdb
+tier=fallback structure_source=proteingym-af2 site_source=uniprot-fallback ligand=-
+[2/5] graph built: 536 nodes
+chain=A
+[3/5] contacts: 536 nodes 1705 edges, calling C:\Users\alshe\projects\helloworld\SRSI\mincut.exe
+[4/5] min-cut returned
+burial atoms: protein (4214 of 4214 heavy atoms on chain)
+nodes=536 edges=1705 scored=210
+spearman rho=-0.324 p=1.6e-06
+min-cut == degree for 96.2% of scored residues
+[5/5] scoring panel
+
+--- heuristic panel (n=210, 53 damaging) ---
+'better' = which direction of rho means the heuristic is working (signed, not magnitude).
+auroc reads the opposite way: 'smaller' rho -> auroc above 0.500; 'bigger' rho -> below.
+floors are per-heuristic 95th pct of 1000 permutations; * and + mark exceedance.
+one partial column per control in CONTROLS; a heuristic is n/a in its own column.
+
+heuristic         better     rho    auroc  a-floor  partial|degree    floor  partial|burial    floor partial|min-cut    floorpartial|dist-to-site    floor
+min-cut          smaller  -0.324   0.676+    0.087         -0.005     0.133         -0.001     0.140             n/a      n/a         -0.247*    0.128
+degree           smaller  -0.324   0.675+    0.085             n/a      n/a         -0.003     0.135         -0.013     0.130         -0.251*    0.132
+wcn              smaller  -0.274   0.672+    0.087         -0.065     0.141         +0.125     0.137         -0.063     0.137         -0.113     0.136
+burial(atoms)    smaller  -0.384   0.732+    0.089         -0.217*    0.137             n/a      n/a         -0.217*    0.133         -0.256*    0.135
+dist-to-site      bigger  +0.432   0.200+    0.093         +0.385*    0.134         +0.330*    0.139         +0.383*    0.136             n/a      n/a
+hops-to-site      bigger  +0.364   0.261+    0.090         +0.326*    0.132         +0.281*    0.136         +0.324*    0.133         +0.014     0.145
+betweenness      smaller  -0.300   0.689+    0.087         -0.059     0.137         +0.010     0.133         -0.059     0.134         -0.192*    0.139
+closeness        smaller  -0.155   0.617+    0.089         +0.072     0.138         +0.183*    0.136         +0.076     0.133         -0.042     0.139
+pagerank         smaller  -0.346   0.683+    0.087         -0.141*    0.134         -0.086     0.129         -0.137*    0.135         -0.282*    0.134
+cut-deficit       bigger  -0.100   0.513     0.025         -0.040     0.134         -0.079     0.139         -0.056     0.136         -0.154*    0.136
+rel-cut-deficit   bigger  -0.097   0.512     0.025         -0.038     0.124         -0.077     0.142         -0.054     0.132         -0.152*    0.132
+RANDOM(1 seed)       n/a  -0.115   0.538     0.091         -0.096     0.132         -0.102     0.140         -0.096     0.138         -0.101     0.142
+
+--- head-to-head vs min-cut (each pair conditioned on the other; * = beats its own floor) ---
+heuristic              min-cut|heur    floor   heur|min-cut    floor   verdict
+degree                      -0.005     0.128        -0.013     0.137   neither
+wcn                         -0.189*    0.135        -0.063     0.144   min-cut only
+burial(atoms)               -0.001     0.135        -0.217*    0.137   burial(atoms) only
+dist-to-site                -0.247*    0.134        +0.383*    0.136   both survive
+hops-to-site                -0.276*    0.135        +0.324*    0.132   both survive
+betweenness                 -0.142*    0.139        -0.059     0.133   min-cut only
+closeness                   -0.297*    0.137        +0.076     0.136   min-cut only
+pagerank                    +0.052     0.139        -0.137*    0.133   pagerank only
+cut-deficit                 -0.314*    0.138        -0.056     0.131   min-cut only
+rel-cut-deficit             -0.315*    0.134        -0.054     0.136   min-cut only
+RANDOM(1 seed)              -0.319*    0.137        -0.096     0.138   min-cut only
+[done]

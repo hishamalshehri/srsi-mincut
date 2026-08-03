@@ -1,0 +1,50 @@
+[1/5] start ERBB2_HUMAN_Elazar_2016  structure=C:\Users\alshe\projects\helloworld\SRSI\Results_Final\cache\proteingym_af2\ProteinGym_AF2_structures\ERBB2_HUMAN.pdb
+tier=fallback structure_source=proteingym-af2 site_source=uniprot-fallback ligand=-
+[2/5] graph built: 1255 nodes
+chain=A
+[3/5] contacts: 1255 nodes 3681 edges, calling C:\Users\alshe\projects\helloworld\SRSI\mincut.exe
+WARNING: mincut.exe exited with code 3221226356; stderr=<empty>
+WARNING: using equivalent Python node-split min-cut fallback
+[4/5] min-cut returned
+burial atoms: protein (9661 of 9661 heavy atoms on chain)
+nodes=1255 edges=3681 scored=23
+spearman rho=-0.587 p=0.00323
+min-cut == degree for 100.0% of scored residues
+[5/5] scoring panel
+
+--- heuristic panel (n=23, 6 damaging) ---
+'better' = which direction of rho means the heuristic is working (signed, not magnitude).
+auroc reads the opposite way: 'smaller' rho -> auroc above 0.500; 'bigger' rho -> below.
+floors are per-heuristic 95th pct of 1000 permutations; * and + mark exceedance.
+one partial column per control in CONTROLS; a heuristic is n/a in its own column.
+
+heuristic         better     rho    auroc  a-floor  partial|degree    floor  partial|burial    floor partial|min-cut    floorpartial|dist-to-site    floor
+min-cut          smaller  -0.587   0.647     0.201       collinear      n/a         -0.131     0.375             n/a      n/a         -0.087     0.373
+degree           smaller  -0.587   0.647     0.186             n/a      n/a         -0.131     0.370       collinear      n/a         -0.087     0.369
+wcn              smaller  -0.738   0.882+    0.265         -0.561*    0.429         -0.195     0.457         -0.561*    0.444         +0.003     0.431
+burial(atoms)    smaller  -0.726   0.868+    0.285         -0.539*    0.429             n/a      n/a         -0.539*    0.438         -0.057     0.442
+dist-to-site      bigger  +0.766   0.118+    0.265         +0.611*    0.430         +0.358     0.455         +0.611*    0.438             n/a      n/a
+hops-to-site      bigger  +0.718   0.137+    0.265         +0.524*    0.446         +0.163     0.474         +0.524*    0.454         -0.395     0.443
+betweenness      smaller  -0.260   0.647     0.265         +0.004     0.405         +0.251     0.426         +0.004     0.381         +0.078     0.386
+closeness        smaller  -0.751   0.873+    0.275         -0.585*    0.449         -0.284     0.441         -0.585*    0.452         +0.094     0.414
+pagerank         smaller  +0.148   0.304     0.265         +0.481*    0.415         +0.076     0.367         +0.481*    0.421         -0.056     0.366
+C:\Users\alshe\projects\helloworld\SRSI\srsi.py:1932: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  rho_ = spearmanr(v, ty)[0]
+cut-deficit       bigger    +nan   0.500     0.000       collinear      n/a       collinear      n/a       collinear      n/a       collinear      n/a
+rel-cut-deficit   bigger    +nan   0.500     0.000       collinear      n/a       collinear      n/a       collinear      n/a       collinear      n/a
+RANDOM(1 seed)       n/a  +0.025   0.588     0.275         -0.163     0.417         -0.131     0.432         -0.163     0.410         -0.197     0.461
+
+--- head-to-head vs min-cut (each pair conditioned on the other; * = beats its own floor) ---
+heuristic              min-cut|heur    floor   heur|min-cut    floor   verdict
+degree                    collinear               collinear
+wcn                         -0.117     0.375        -0.561*    0.431   wcn only
+burial(atoms)               -0.131     0.371        -0.539*    0.444   burial(atoms) only
+dist-to-site                -0.087     0.380        +0.611*    0.463   dist-to-site only
+hops-to-site                -0.140     0.394        +0.524*    0.435   hops-to-site only
+betweenness                 -0.545*    0.409        +0.004     0.404   min-cut only
+closeness                   -0.103     0.375        -0.585*    0.427   closeness only
+pagerank                    -0.696*    0.412        +0.481*    0.404   min-cut only
+cut-deficit               collinear               collinear
+rel-cut-deficit           collinear               collinear
+RANDOM(1 seed)              -0.601*    0.421        -0.163     0.432   min-cut only
+[done]

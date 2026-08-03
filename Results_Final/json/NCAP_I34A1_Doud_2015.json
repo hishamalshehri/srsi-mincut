@@ -1,7 +1,82 @@
 {
  "name": "NCAP_I34A1_Doud_2015",
- "input_hash": "6d56d674d09543057fef93fc7379cc156e9f3b56e57832b97563cf53e5627a1c",
- "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v5",
+ "input_hash": "ad19840ee0a474ab2dcc4e8424139d8b17e8698f544fed8149f698d58ac8d581",
+ "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
+ "head_to_head_ref": "min-cut",
+ "head_to_head": {
+  "degree": {
+   "ref_given_heur": 0.02155274545001843,
+   "ref_floor": 0.08300366117100344,
+   "heur_given_ref": -0.06907716229179657,
+   "heur_floor": 0.0920660269574604,
+   "ref_survives": false,
+   "heur_survives": false
+  },
+  "wcn": {
+   "ref_given_heur": -0.16350529921047066,
+   "ref_floor": 0.09018622463376635,
+   "heur_given_ref": -0.05692508753648958,
+   "heur_floor": 0.09484226005090081,
+   "ref_survives": true,
+   "heur_survives": false
+  },
+  "burial(atoms)": {
+   "ref_given_heur": -0.08692681664662118,
+   "ref_floor": 0.09017383107568626,
+   "heur_given_ref": -0.08514359634965477,
+   "heur_floor": 0.09131852665966836,
+   "ref_survives": false,
+   "heur_survives": false
+  },
+  "dist-to-site": {
+   "ref_given_heur": -0.22291795347610058,
+   "ref_floor": 0.08496019576712548,
+   "heur_given_ref": 0.05889612983350611,
+   "heur_floor": 0.09349233157888452,
+   "ref_survives": true,
+   "heur_survives": false
+  },
+  "hops-to-site": {
+   "ref_given_heur": -0.24165803423678717,
+   "ref_floor": 0.09439141185437228,
+   "heur_given_ref": 0.014587226374428101,
+   "heur_floor": 0.0871268103154527,
+   "ref_survives": true,
+   "heur_survives": false
+  },
+  "betweenness": {
+   "ref_given_heur": -0.070110236215488,
+   "ref_floor": 0.0901022669625764,
+   "heur_given_ref": -0.12980370384302597,
+   "heur_floor": 0.09152436310909201,
+   "ref_survives": false,
+   "heur_survives": true
+  },
+  "closeness": {
+   "ref_given_heur": -0.20761020455240395,
+   "ref_floor": 0.09957197891374903,
+   "heur_given_ref": -0.02508833678709854,
+   "heur_floor": 0.08670063310393585,
+   "ref_survives": true,
+   "heur_survives": false
+  },
+  "pagerank": {
+   "ref_given_heur": -0.04263051439043532,
+   "ref_floor": 0.08452211270262847,
+   "heur_given_ref": -0.06505761584447835,
+   "heur_floor": 0.09032949063728518,
+   "ref_survives": false,
+   "heur_survives": false
+  },
+  "cut-deficit": {
+   "ref_given_heur": -0.2329361629611558,
+   "ref_floor": 0.08723094909595121,
+   "heur_given_ref": -0.08698890018930608,
+   "heur_floor": 0.08989072121773356,
+   "ref_survives": true,
+   "heur_survives": false
+  }
+ },
  "n": 486,
  "n_damaging": 122,
  "identity": 0.808641975308642,
@@ -25,92 +100,194 @@
  "ligand": null,
  "ligand_resnum": null,
  "lig_cutoff": 5.0,
+ "residue_features_csv": "Results_Final\\json\\NCAP_I34A1_Doud_2015_residues.csv",
+ "nested": {
+  "baseline": [
+   "degree",
+   "burial(atoms)",
+   "wcn",
+   "dist-to-site"
+  ],
+  "target": "min-cut",
+  "r2_base": 0.09106050044237901,
+  "r2_full": 0.09210981204784852,
+  "delta_r2": 0.0010493116054694548,
+  "delta_r2_floor": 0.007029637271600896,
+  "exceeds": false
+ },
  "heuristics": {
   "min-cut": {
+   "better": "smaller",
    "rho": -0.2832208790778549,
    "auroc": 0.5773284092956225,
    "auroc_floor": 0.061410669248784015,
    "partial_degree": 0.02155274545001843,
-   "floor_degree": 0.08632032684791373,
+   "floor_degree": 0.0882279989449733,
    "partial_burial": -0.08692681664662118,
-   "floor_burial": 0.09059358655078184
+   "floor_burial": 0.08799240121088671,
+   "partial_wcn": -0.16350529921047066,
+   "floor_wcn": 0.08605127960725509,
+   "partial_dist-to-site": -0.22291795347610058,
+   "floor_dist-to-site": 0.0857747859021145
   },
   "degree": {
+   "better": "smaller",
    "rho": -0.2901336731335975,
    "auroc": 0.5784768510178346,
    "auroc_floor": 0.0577091965411637,
    "partial_burial": -0.1020648806445149,
-   "floor_burial": 0.08933777612966291
+   "floor_burial": 0.08860488511028979,
+   "partial_wcn": -0.17572032356108838,
+   "floor_wcn": 0.08845140930152937,
+   "partial_min-cut": -0.06907716229179657,
+   "floor_min-cut": 0.0920660269574604,
+   "partial_dist-to-site": -0.2320180015126701,
+   "floor_dist-to-site": 0.08798157858523348
   },
   "wcn": {
+   "better": "smaller",
    "rho": -0.2408557586990661,
    "auroc": 0.547423887587822,
    "auroc_floor": 0.05864146099801836,
    "partial_degree": -0.05646895844781204,
-   "floor_degree": 0.08826447997896555,
+   "floor_degree": 0.09338486663093858,
    "partial_burial": 0.02097946217002815,
-   "floor_burial": 0.08785227981409366
+   "floor_burial": 0.09005925291751143,
+   "partial_min-cut": -0.05692508753648958,
+   "floor_min-cut": 0.09484226005090081,
+   "partial_dist-to-site": -0.15478610945743285,
+   "floor_dist-to-site": 0.09030363085329278
   },
   "burial(atoms)": {
+   "better": "smaller",
    "rho": -0.28271839507707913,
    "auroc": 0.5651796973518285,
    "auroc_floor": 0.06182782381552875,
    "partial_degree": -0.0763364932712214,
-   "floor_degree": 0.08785693514362115
+   "floor_degree": 0.09359091944497776,
+   "partial_wcn": -0.15394123224288514,
+   "floor_wcn": 0.089592089637256,
+   "partial_min-cut": -0.08514359634965477,
+   "floor_min-cut": 0.09131852665966836,
+   "partial_dist-to-site": -0.21491440151527355,
+   "floor_dist-to-site": 0.08648939284166084
   },
   "dist-to-site": {
+   "better": "bigger",
    "rho": 0.18834808756836457,
    "auroc": 0.4565393622770672,
    "auroc_floor": 0.05932039272203203,
    "partial_degree": 0.059296533587220264,
-   "floor_degree": 0.0904596284578843,
+   "floor_degree": 0.0907009714694333,
    "partial_burial": 0.01016052704852586,
-   "floor_burial": 0.08646737401157725
+   "floor_burial": 0.0925123882372536,
+   "partial_wcn": -0.024648611576559187,
+   "floor_wcn": 0.08827787014135378,
+   "partial_min-cut": 0.05889612983350611,
+   "floor_min-cut": 0.09349233157888452
   },
   "hops-to-site": {
+   "better": "bigger",
    "rho": 0.15289317911442576,
    "auroc": 0.4631823094937849,
    "auroc_floor": 0.059926139434336105,
    "partial_degree": 0.015169032979562163,
-   "floor_degree": 0.08965503755983499,
+   "floor_degree": 0.08920605559121558,
    "partial_burial": -0.025056401093732056,
-   "floor_burial": 0.08366396926481709
+   "floor_burial": 0.08600581401783398,
+   "partial_wcn": -0.066346475535202,
+   "floor_wcn": 0.08804589248783569,
+   "partial_min-cut": 0.014587226374428101,
+   "floor_min-cut": 0.0871268103154527,
+   "partial_dist-to-site": -0.06005303558555677,
+   "floor_dist-to-site": 0.08823294045131656
   },
   "betweenness": {
+   "better": "smaller",
    "rho": -0.30206721698791955,
    "auroc": 0.5949378490362097,
    "auroc_floor": 0.06041704197441904,
    "partial_degree": -0.11714378257762813,
-   "floor_degree": 0.08729510549185318,
+   "floor_degree": 0.08925780312625266,
    "partial_burial": -0.14415330807534812,
-   "floor_burial": 0.08973361194368477
+   "floor_burial": 0.08717446749418611,
+   "partial_wcn": -0.19101420504266195,
+   "floor_wcn": 0.09065674230240423,
+   "partial_min-cut": -0.12980370384302597,
+   "floor_min-cut": 0.09152436310909201,
+   "partial_dist-to-site": -0.24048475605293293,
+   "floor_dist-to-site": 0.08632339577385663
   },
   "closeness": {
+   "better": "smaller",
    "rho": -0.19846596316642595,
    "auroc": 0.5402742749054225,
    "auroc_floor": 0.057718203927220366,
    "partial_degree": -0.02566855941040963,
-   "floor_degree": 0.08512573876955226,
+   "floor_degree": 0.0919835642933184,
    "partial_burial": 0.0200623463416829,
-   "floor_burial": 0.09066385278819586
+   "floor_burial": 0.08989801673295095,
+   "partial_wcn": 0.05649749502977254,
+   "floor_wcn": 0.09485839569967745,
+   "partial_min-cut": -0.02508833678709854,
+   "floor_min-cut": 0.08670063310393585,
+   "partial_dist-to-site": -0.06562366336725198,
+   "floor_dist-to-site": 0.08748748555391189
   },
   "pagerank": {
+   "better": "smaller",
    "rho": -0.2871228235510572,
    "auroc": 0.5889029003783102,
    "auroc_floor": 0.05826652855341377,
    "partial_degree": -0.028662318179711127,
-   "floor_degree": 0.0874783013488916,
+   "floor_degree": 0.09145803980118317,
    "partial_burial": -0.12285934031540185,
-   "floor_burial": 0.08796580344002286
+   "floor_burial": 0.0855881839248734,
+   "partial_wcn": -0.19075629294554178,
+   "floor_wcn": 0.08998240354611856,
+   "partial_min-cut": -0.06505761584447835,
+   "floor_min-cut": 0.09032949063728518,
+   "partial_dist-to-site": -0.2396535842862419,
+   "floor_dist-to-site": 0.08453117591336724
   },
-  "RANDOM(1 seed)": {
-   "rho": -0.049874410634234784,
-   "auroc": 0.5231264637002342,
-   "auroc_floor": 0.05523892091515042,
-   "partial_degree": -0.03645255934769863,
-   "floor_degree": 0.08743172526527562,
-   "partial_burial": -0.045077725807978995,
-   "floor_burial": 0.08878351961754333
+  "cut-deficit": {
+   "better": "bigger",
+   "rho": -0.18655641131712652,
+   "auroc": 0.5474576652855342,
+   "auroc_floor": 0.040771370023419205,
+   "partial_degree": -0.04983269186458056,
+   "floor_degree": 0.08748095064539232,
+   "partial_burial": -0.10825625637252066,
+   "floor_burial": 0.09126871852803348,
+   "partial_wcn": -0.15045937657424902,
+   "floor_wcn": 0.084717060576126,
+   "partial_min-cut": -0.08698890018930608,
+   "floor_min-cut": 0.08989072121773356,
+   "partial_dist-to-site": -0.1702339679334412,
+   "floor_dist-to-site": 0.08935710930852592
+  },
+  "RANDOM(20 seeds)": {
+   "better": "n/a",
+   "rho": -0.0025866313119077425,
+   "auroc": 0.501558277787786,
+   "auroc_floor": 0.05865480318861466,
+   "auroc_exceed_rate": 0.05,
+   "seeds": 20,
+   "partial_degree": -0.0032480305422222765,
+   "floor_degree": 0.08917802835929722,
+   "exceed_rate_degree": 0.0,
+   "partial_burial": -0.0024309865659431088,
+   "floor_burial": 0.08881333168532624,
+   "exceed_rate_burial": 0.0,
+   "partial_wcn": -0.001963097236516207,
+   "floor_wcn": 0.08936995272189911,
+   "exceed_rate_wcn": 0.0,
+   "partial_min-cut": -0.0037479559416723728,
+   "floor_min-cut": 0.08888469424362669,
+   "exceed_rate_min-cut": 0.0,
+   "partial_dist-to-site": -0.0025138383025677664,
+   "floor_dist-to-site": 0.0891808512894115,
+   "exceed_rate_dist-to-site": 0.1
   }
  }
 }

@@ -22,7 +22,7 @@ using namespace std;
 
 mt19937 rng(chrono::steady_clock::now().time_since_epoch().count());
 
-constexpr int maxn = 1000005;
+constexpr int maxn = 20005;
 const int N = 1 << (int)(ceil(log2(maxn)));
 
 int n, m, nxt[maxn], layer[maxn], k, s, t, par[maxn];

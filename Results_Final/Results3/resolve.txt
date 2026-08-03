@@ -1,0 +1,224 @@
+resolve  2026-08-03 09:50
+assays: C:\Users\alshe\projects\helloworld\SRSI\.DMS_ProteinGym_substitutions
+mincut: C:\Users\alshe\projects\helloworld\SRSI\mincut.exe
+method: residue-level sequence mapping; experimental+ligand primary; AlphaFold+UniProt fallback; ligand cutoff=5.0A heavy-atom
+
+A0A140D2T1_ZIKV_Sourisseau_2019              OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=504 (>10A:485) site=1 offset=-290 wt=1.000 warnings=exploratory-nonbiological-source
+A0A192B1T2_9HIV1_Haddox_2018                 OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=662 (>10A:640) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+A0A1I9GEU1_NEIME_Kennouche_2019              OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=161 (>10A:134) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+A0A247D711_LISMN_Stadelmann_2021             OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=87 (>10A:64) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+A0A2Z5U3Z0_9INFA_Doud_2016                   OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=564 (>10A:538) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+A0A2Z5U3Z0_9INFA_Wu_2014                     OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=552 (>10A:526) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+A4D664_9INFA_Soh_2019                        OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=759 (>10A:743) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+A4GRB6_PSEAI_Chen_2020                       OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=266 (>10A:236) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+A4_HUMAN_Seuma_2022                          OK                      fallback proteingym-af2-sequence-rescue uniprot-fallback chain=A n=42 (>10A:28) site=25 offset=0 wt=1.000
+AACC1_PSEAI_Dandage_2018                     OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=161 (>10A:137) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+ACE2_HUMAN_Chan_2020                         OK                      fallback proteingym-af2 uniprot-fallback chain=A n=117 (>10A:83) site=12 offset=0 wt=1.000
+ADRB2_HUMAN_Jones_2020                       OK                      fallback proteingym-af2 uniprot-fallback chain=A n=412 (>10A:325) site=6 offset=0 wt=1.000
+AICDA_HUMAN_Gajula_2014_3cycles              OK                      fallback proteingym-af2 uniprot-fallback chain=A n=11 (>10A:4) site=4 offset=0 wt=1.000
+AMFR_HUMAN_Tsuboyama_2023_4G3O               OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=47 (>10A:22) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+AMIE_PSEAE_Wrenbeck_2017                     OK                      fallback proteingym-af2 uniprot-fallback chain=A n=341 (>10A:287) site=3 offset=0 wt=1.000
+ANCSZ_Hobbs_2022                             OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=274 (>10A:246) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+ARGR_ECOLI_Tsuboyama_2023_1AOY               OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=69 (>10A:48) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+B2L11_HUMAN_Dutta_2010_binding-Mcl-1         OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=10 (>10A:1) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+BBC1_YEAST_Tsuboyama_2023_1TG0               OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=64 (>10A:40) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+BCHB_CHLTE_Tsuboyama_2023_2KRU               OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=52 (>10A:26) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+BLAT_ECOLX_Deng_2012                         OK                      fallback proteingym-af2 uniprot-fallback chain=A n=263 (>10A:190) site=7 offset=0 wt=1.000
+BLAT_ECOLX_Firnberg_2014                     OK                      fallback proteingym-af2 uniprot-fallback chain=A n=263 (>10A:190) site=7 offset=0 wt=1.000
+BLAT_ECOLX_Jacquier_2013                     OK                      fallback proteingym-af2 uniprot-fallback chain=A n=263 (>10A:190) site=7 offset=0 wt=1.000
+BLAT_ECOLX_Stiffler_2015                     OK                      fallback proteingym-af2 uniprot-fallback chain=A n=263 (>10A:190) site=7 offset=0 wt=1.000
+BRCA1_HUMAN_Findlay_2018                     OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=326 (>10A:306) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+BRCA2_HUMAN_Erwood_2022_HEK293T              OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=53 (>10A:49) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+C6KNH7_9INFA_Lee_2018                        OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=566 (>10A:544) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+CALM1_HUMAN_Weile_2017                       OK                      fallback proteingym-af2 uniprot-fallback chain=A n=148 (>10A:46) site=20 offset=0 wt=1.000
+CAPSD_AAV2S_Sinai_2021                       OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=28 (>10A:21) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+CAR11_HUMAN_Meitlis_2020_gof                 OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=141 (>10A:120) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+CAR11_HUMAN_Meitlis_2020_lof                 OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=141 (>10A:120) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+CAS9_STRP1_Spencer_2017_positive             OK                      fallback proteingym-af2 uniprot-fallback chain=A n=1368 (>10A:1264) site=7 offset=0 wt=1.000
+CASP3_HUMAN_Roychowdhury_2020                OK                      fallback proteingym-af2 uniprot-fallback chain=A n=257 (>10A:217) site=2 offset=0 wt=1.000
+CASP7_HUMAN_Roychowdhury_2020                OK                      fallback proteingym-af2 uniprot-fallback chain=A n=280 (>10A:238) site=2 offset=0 wt=1.000
+CATR_CHLRE_Tsuboyama_2023_2AMI               OK                      fallback proteingym-af2 uniprot-fallback chain=A n=72 (>10A:23) site=10 offset=0 wt=1.000
+CBPA2_HUMAN_Tsuboyama_2023_1O6X              OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=72 (>10A:50) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+CBS_HUMAN_Sun_2020                           OK                      fallback proteingym-af2 uniprot-fallback chain=A n=549 (>10A:440) site=9 offset=0 wt=1.000
+CBX4_HUMAN_Tsuboyama_2023_2K28               OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=50 (>10A:26) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+CCDB_ECOLI_Adkar_2012                        OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=100 (>10A:73) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+CCDB_ECOLI_Tripathi_2016                     OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=100 (>10A:73) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+CCR5_HUMAN_Gill_2023                         OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=323 (>10A:295) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+CD19_HUMAN_Klesmith_2019_FMC_singles         OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=272 (>10A:252) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+CP2C9_HUMAN_Amorosi_2021_abundance           OK                      fallback proteingym-af2 uniprot-fallback chain=A n=486 (>10A:465) site=1 offset=0 wt=1.000
+CP2C9_HUMAN_Amorosi_2021_activity            OK                      fallback proteingym-af2 uniprot-fallback chain=A n=477 (>10A:456) site=1 offset=0 wt=1.000
+CSN4_MOUSE_Tsuboyama_2023_1UFM               OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=72 (>10A:44) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+CUE1_YEAST_Tsuboyama_2023_2MYX               OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=52 (>10A:24) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+D7PM05_CLYGR_Somermeyer_2022                 OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=234 (>10A:216) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+DLG4_HUMAN_Faure_2021                        OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=84 (>10A:59) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+DLG4_RAT_McLaughlin_2012                     OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=83 (>10A:58) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+DN7A_SACS2_Tsuboyama_2023_1JIC               OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=55 (>10A:35) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+DNJA1_HUMAN_Tsuboyama_2023_2LO1              OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=65 (>10A:44) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+DOCK1_MOUSE_Tsuboyama_2023_2M0Y              OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=66 (>10A:39) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+DYR_ECOLI_Nguyen_2023                        OK                      fallback proteingym-af2 uniprot-fallback chain=A n=158 (>10A:38) site=26 offset=0 wt=1.000
+DYR_ECOLI_Thompson_2019                      OK                      fallback proteingym-af2 uniprot-fallback chain=A n=157 (>10A:38) site=26 offset=0 wt=1.000
+ENVZ_ECOLI_Ghose_2023                        OK                      fallback proteingym-af2 uniprot-fallback chain=A n=60 (>10A:47) site=1 offset=0 wt=1.000
+ENV_HV1B9_DuenasDecamp_2016                  OK                      fallback proteingym-af2-sequence-rescue exploratory-structural-centroid chain=A n=20 (>10A:7) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+ENV_HV1BR_Haddox_2016                        OK                      fallback proteingym-af2-sequence-rescue exploratory-structural-centroid chain=A n=677 (>10A:654) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+EPHB2_HUMAN_Tsuboyama_2023_1F0M              OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=66 (>10A:43) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+ERBB2_HUMAN_Elazar_2016                      OK                      fallback proteingym-af2 uniprot-fallback chain=A n=23 (>10A:23) site=11 offset=0 wt=1.000
+ESTA_BACSU_Nutschel_2020                     OK                      fallback proteingym-af2 uniprot-fallback chain=A n=168 (>10A:132) site=3 offset=0 wt=1.000
+F7YBW8_MESOW_Aakre_2015                      OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=4 (>10A:0) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+F7YBW8_MESOW_Ding_2023                       OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=10 (>10A:6) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+FECA_ECOLI_Tsuboyama_2023_2D1U               OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=72 (>10A:49) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+FKBP3_HUMAN_Tsuboyama_2023_2KFV              OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=69 (>10A:46) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+GAL4_YEAST_Kitzman_2015                      OK                      fallback proteingym-af2 uniprot-fallback chain=A n=64 (>10A:29) site=6 offset=0 wt=1.000
+GCN4_YEAST_Staller_2018                      OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=21 (>10A:17) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+GDIA_HUMAN_Silverstein_2021                  OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=445 (>10A:423) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+GFP_AEQVI_Sarkisyan_2016                     OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=233 (>10A:213) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+GLPA_HUMAN_Elazar_2016                       OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=15 (>10A:1) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+GRB2_HUMAN_Faure_2021                        OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=55 (>10A:30) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+HCP_LAMBD_Tsuboyama_2023_2L6Q                OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=55 (>10A:29) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+HECD1_HUMAN_Tsuboyama_2023_3DKM              OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=72 (>10A:48) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+HEM3_HUMAN_Loggerenberg_2023                 OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=342 (>10A:321) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+HIS7_YEAST_Pokusaeva_2019                    OK                      fallback proteingym-af2 uniprot-fallback chain=A n=91 (>10A:20) site=30 offset=0 wt=1.000
+HMDH_HUMAN_Jiang_2019                        OK                      fallback proteingym-af2 uniprot-fallback chain=A n=887 (>10A:715) site=29 offset=0 wt=1.000
+HSP82_YEAST_Cote-Hammarlof_2020_growth-H2O2  OK                      fallback proteingym-af2 uniprot-fallback chain=A n=119 (>10A:104) site=16 offset=0 wt=1.000
+HSP82_YEAST_Flynn_2019                       OK                      fallback proteingym-af2 uniprot-fallback chain=A n=707 (>10A:598) site=16 offset=0 wt=1.000
+HSP82_YEAST_Mishra_2016                      OK                      fallback proteingym-af2 uniprot-fallback chain=A n=229 (>10A:135) site=16 offset=0 wt=1.000
+HXK4_HUMAN_Gersing_2022_activity             OK                      fallback proteingym-af2 uniprot-fallback chain=A n=464 (>10A:313) site=28 offset=0 wt=1.000
+HXK4_HUMAN_Gersing_2023_abundance            OK                      fallback proteingym-af2 uniprot-fallback chain=A n=463 (>10A:313) site=28 offset=0 wt=1.000
+I6TAH8_I68A0_Doud_2015                       OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=498 (>10A:467) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+IF1_ECOLI_Kelsic_2016                        OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=72 (>10A:45) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+ILF3_HUMAN_Tsuboyama_2023_2L33               OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=71 (>10A:45) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+ISDH_STAAW_Tsuboyama_2023_2LHR               OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=55 (>10A:30) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+KCNE1_HUMAN_Muhammad_2023_expression         OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=127 (>10A:113) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+KCNE1_HUMAN_Muhammad_2023_function           OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=127 (>10A:113) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+KCNH2_HUMAN_Kozek_2020                       OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=11 (>10A:0) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+KCNJ2_MOUSE_Coyote-Maestas_2022_function     OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=391 (>10A:372) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+KCNJ2_MOUSE_Coyote-Maestas_2022_surface      OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=391 (>10A:372) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+KKA2_KLEPN_Melnikov_2014                     OK                      fallback proteingym-af2 uniprot-fallback chain=A n=264 (>10A:225) site=3 offset=0 wt=1.000
+LGK_LIPST_Klesmith_2015                      OK                      fallback proteingym-af2 uniprot-fallback chain=A n=439 (>10A:320) site=15 offset=0 wt=1.000
+LYAM1_HUMAN_Elazar_2016                      OK                      fallback proteingym-af2 uniprot-fallback chain=A n=23 (>10A:23) site=5 offset=0 wt=1.000
+MAFG_MOUSE_Tsuboyama_2023_1K1V               OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=41 (>10A:25) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+MBD11_ARATH_Tsuboyama_2023_6ACV              OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=66 (>10A:40) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+MET_HUMAN_Estevam_2023                       OK                      fallback proteingym-af2 uniprot-fallback chain=A n=287 (>10A:221) site=11 offset=0 wt=1.000
+MK01_HUMAN_Brenan_2016                       OK                      fallback proteingym-af2 uniprot-fallback chain=A n=359 (>10A:294) site=11 offset=0 wt=1.000
+MLAC_ECOLI_MacRae_2023                       OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=211 (>10A:192) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+MSH2_HUMAN_Jia_2020                          OK                      fallback proteingym-af2 uniprot-fallback chain=A n=934 (>10A:884) site=8 offset=0 wt=1.000
+MTH3_HAEAE_RockahShmuel_2015                 OK                      fallback proteingym-af2 uniprot-fallback chain=A n=329 (>10A:263) site=5 offset=0 wt=1.000
+MTHR_HUMAN_Weile_2021                        OK                      fallback proteingym-af2 uniprot-fallback chain=A n=656 (>10A:429) site=36 offset=0 wt=1.000
+MYO3_YEAST_Tsuboyama_2023_2BTT               OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=61 (>10A:32) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+NCAP_I34A1_Doud_2015                         OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=498 (>10A:467) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+NKX31_HUMAN_Tsuboyama_2023_2L9R              OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=61 (>10A:39) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+NPC1_HUMAN_Erwood_2022_HEK293T               OK                      fallback proteingym-af2 uniprot-fallback chain=A n=114 (>10A:114) site=2 offset=0 wt=1.000
+NPC1_HUMAN_Erwood_2022_RPE1                  OK                      fallback proteingym-af2 uniprot-fallback chain=A n=12 (>10A:12) site=2 offset=0 wt=1.000
+NRAM_I33A0_Jiang_2016                        OK                      fallback proteingym-af2 uniprot-fallback chain=A n=50 (>10A:19) site=12 offset=0 wt=1.000
+NUD15_HUMAN_Suiter_2020                      OK                      fallback proteingym-af2 uniprot-fallback chain=A n=163 (>10A:119) site=4 offset=0 wt=1.000
+NUSA_ECOLI_Tsuboyama_2023_1WCL               OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=69 (>10A:44) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+NUSG_MYCTU_Tsuboyama_2023_2MI6               OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=55 (>10A:26) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+OBSCN_HUMAN_Tsuboyama_2023_1V1C              OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=65 (>10A:37) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+ODP2_GEOSE_Tsuboyama_2023_1W4G               OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=44 (>10A:21) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+OPSD_HUMAN_Wan_2019                          OK                      fallback proteingym-af2 uniprot-fallback chain=A n=109 (>10A:104) site=2 offset=0 wt=1.000
+OTC_HUMAN_Lo_2023                            OK                      fallback proteingym-af2 uniprot-fallback chain=A n=322 (>10A:222) site=14 offset=0 wt=1.000
+OTU7A_HUMAN_Tsuboyama_2023_2L2D              OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=42 (>10A:16) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+OXDA_RHOTO_Vanella_2023_activity             OK                      fallback proteingym-af2 uniprot-fallback chain=A n=364 (>10A:204) site=18 offset=0 wt=1.000
+OXDA_RHOTO_Vanella_2023_expression           OK                      fallback proteingym-af2 uniprot-fallback chain=A n=364 (>10A:204) site=18 offset=0 wt=1.000
+P53_HUMAN_Giacomelli_2018_Null_Etoposide     OK                      fallback proteingym-af2 uniprot-fallback chain=A n=392 (>10A:354) site=4 offset=0 wt=0.997 dropped=1
+P53_HUMAN_Giacomelli_2018_Null_Nutlin        OK                      fallback proteingym-af2 uniprot-fallback chain=A n=392 (>10A:354) site=4 offset=0 wt=0.997 dropped=1
+P53_HUMAN_Giacomelli_2018_WT_Nutlin          OK                      fallback proteingym-af2 uniprot-fallback chain=A n=392 (>10A:354) site=4 offset=0 wt=0.997 dropped=1
+P53_HUMAN_Kotler_2018                        OK                      fallback proteingym-af2 uniprot-fallback chain=A n=190 (>10A:152) site=4 offset=0 wt=1.000
+P84126_THETH_Chan_2017                       OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=80 (>10A:57) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+PABP_YEAST_Melamed_2013                      OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=75 (>10A:53) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+PAI1_HUMAN_Huttinger_2021                    OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=379 (>10A:348) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+PA_I34A1_Wu_2015                             OK                      fallback proteingym-af2-sequence-rescue uniprot-fallback chain=A n=674 (>10A:633) site=5 offset=0 wt=1.000
+PHOT_CHLRE_Chen_2023                         OK                      fallback proteingym-af2 uniprot-fallback chain=A n=118 (>10A:42) site=10 offset=0 wt=1.000
+PIN1_HUMAN_Tsuboyama_2023_1I6C               OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=39 (>10A:18) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+PITX2_HUMAN_Tsuboyama_2023_2L7M              OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=52 (>10A:31) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+PKN1_HUMAN_Tsuboyama_2023_1URF               OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=71 (>10A:49) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+POLG_CXB3N_Mattenberger_2021                 OK                      fallback proteingym-af2 uniprot-fallback chain=A n=851 (>10A:841) site=15 offset=0 wt=1.000
+POLG_DEN26_Suphatrakul_2023                  OK                      fallback proteingym-af2-sequence-rescue uniprot-fallback chain=A n=900 (>10A:705) site=20 offset=0 wt=1.000
+POLG_HCVJF_Qi_2014                           OK                      fallback proteingym-af2-sequence-rescue uniprot-fallback chain=A n=86 (>10A:48) site=4 offset=-1981 wt=1.000
+POLG_PESV_Tsuboyama_2023_2MXD                OK                      fallback proteingym-af2-sequence-rescue exploratory-structural-centroid chain=A n=53 (>10A:33) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+PPARG_HUMAN_Majithia_2016                    OK                      fallback proteingym-af2 uniprot-fallback chain=A n=504 (>10A:440) site=7 offset=0 wt=1.000
+PPM1D_HUMAN_Miller_2022                      OK                      fallback proteingym-af2 uniprot-fallback chain=A n=420 (>10A:361) site=4 offset=0 wt=1.000
+PR40A_HUMAN_Tsuboyama_2023_1UZC              OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=63 (>10A:39) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+PRKN_HUMAN_Clausen_2023                      OK                      fallback proteingym-af2 uniprot-fallback chain=A n=465 (>10A:282) site=25 offset=0 wt=1.000
+PSAE_PICP2_Tsuboyama_2023_1PSE               OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=68 (>10A:42) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+PTEN_HUMAN_Matreyek_2021                     OK                      fallback proteingym-af2 uniprot-fallback chain=A n=383 (>10A:357) site=1 offset=0 wt=1.000
+PTEN_HUMAN_Mighell_2018                      OK                      fallback proteingym-af2 uniprot-fallback chain=A n=403 (>10A:375) site=1 offset=0 wt=1.000
+Q2N0S5_9HIV1_Haddox_2018                     OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=670 (>10A:648) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+Q53Z42_HUMAN_McShan_2019_binding-TAPBPR      OK                      fallback proteingym-af2 uniprot-fallback chain=A n=180 (>10A:180) site=2 offset=0 wt=1.000
+Q53Z42_HUMAN_McShan_2019_expression          OK                      fallback proteingym-af2 uniprot-fallback chain=A n=180 (>10A:180) site=2 offset=0 wt=1.000
+Q59976_STRSQ_Romero_2015                     OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=500 (>10A:475) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+Q6WV12_9MAXI_Somermeyer_2022                 OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=220 (>10A:200) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+Q837P4_ENTFA_Meier_2023                      OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=38 (>10A:32) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+Q837P5_ENTFA_Meier_2023                      OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=41 (>10A:35) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+Q8WTC7_9CNID_Somermeyer_2022                 OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=234 (>10A:215) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+R1AB_SARS2_Flynn_2022                        OK                      fallback proteingym-af2 uniprot-fallback chain=A n=303 (>10A:261) site=2 offset=0 wt=1.000
+RAD_ANTMA_Tsuboyama_2023_2CJJ                OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=54 (>10A:31) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+RAF1_HUMAN_Zinkus-Boltz_2019                 OK                      fallback proteingym-af2 uniprot-fallback chain=A n=39 (>10A:39) site=19 offset=0 wt=1.000
+RASH_HUMAN_Bandaru_2017                      OK                      fallback proteingym-af2 uniprot-fallback chain=A n=165 (>10A:91) site=22 offset=0 wt=1.000
+RASK_HUMAN_Weng_2022_abundance               OK                      fallback proteingym-af2 uniprot-fallback chain=A n=184 (>10A:109) site=16 offset=0 wt=1.000 warnings=uniprot-alignment-tie
+RASK_HUMAN_Weng_2022_binding-DARPin_K55      OK                      fallback proteingym-af2 uniprot-fallback chain=A n=185 (>10A:110) site=16 offset=0 wt=1.000 warnings=uniprot-alignment-tie
+RBP1_HUMAN_Tsuboyama_2023_2KWH               OK                      fallback proteingym-af2 uniprot-fallback chain=A n=52 (>10A:32) site=8 offset=0 wt=1.000
+RCD1_ARATH_Tsuboyama_2023_5OAO               OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=57 (>10A:36) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+RCRO_LAMBD_Tsuboyama_2023_1ORC               OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=63 (>10A:37) site=1 offset=0 wt=1.000 warnings=uniprot-alignment-tie,exploratory-nonbiological-source
+RD23A_HUMAN_Tsuboyama_2023_1IFY              OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=44 (>10A:20) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+RDRP_I33A0_Li_2023                           OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=754 (>10A:742) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+REV_HV1H2_Fernandes_2016                     OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=113 (>10A:104) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+RFAH_ECOLI_Tsuboyama_2023_2LCL               OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=55 (>10A:25) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+RL20_AQUAE_Tsuboyama_2023_1GYZ               OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=59 (>10A:37) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+RL40A_YEAST_Mavor_2016                       OK                      fallback proteingym-af2 uniprot-fallback chain=A n=75 (>10A:75) site=4 offset=0 wt=1.000
+RL40A_YEAST_Roscoe_2013                      OK                      fallback proteingym-af2 uniprot-fallback chain=A n=75 (>10A:75) site=4 offset=0 wt=1.000
+RL40A_YEAST_Roscoe_2014                      OK                      fallback proteingym-af2 uniprot-fallback chain=A n=75 (>10A:75) site=4 offset=0 wt=1.000
+RNC_ECOLI_Weeks_2023                         OK                      fallback proteingym-af2 uniprot-fallback chain=A n=226 (>10A:186) site=4 offset=0 wt=1.000
+RPC1_BP434_Tsuboyama_2023_1R69               OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=61 (>10A:39) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+RPC1_LAMBD_Li_2019_high-expression           OK                      fallback proteingym-af2-sequence-rescue exploratory-structural-centroid chain=A n=59 (>10A:37) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+RPC1_LAMBD_Li_2019_low-expression            OK                      fallback proteingym-af2-sequence-rescue exploratory-structural-centroid chain=A n=59 (>10A:37) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+RS15_GEOSE_Tsuboyama_2023_1A32               OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=63 (>10A:45) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+S22A1_HUMAN_Yee_2023_abundance               OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=547 (>10A:525) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+S22A1_HUMAN_Yee_2023_activity                OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=547 (>10A:525) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+SAV1_MOUSE_Tsuboyama_2023_2YSB               OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=42 (>10A:24) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+SBI_STAAM_Tsuboyama_2023_2JVG                OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=56 (>10A:32) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+SC6A4_HUMAN_Young_2021                       OK                      fallback proteingym-af2-sequence-rescue uniprot-fallback chain=A n=612 (>10A:487) site=15 offset=0 wt=1.000
+SCIN_STAAR_Tsuboyama_2023_2QFF               OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=70 (>10A:43) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+SCN5A_HUMAN_Glazer_2019                      OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=12 (>10A:0) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+SDA_BACSU_Tsuboyama_2023_1PV0                OK                      fallback proteingym-af2-sequence-rescue exploratory-structural-centroid chain=A n=44 (>10A:23) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+SERC_HUMAN_Xie_2023                          OK                      fallback proteingym-af2 uniprot-fallback chain=A n=366 (>10A:245) site=13 offset=0 wt=1.000
+SHOC2_HUMAN_Kwon_2022                        OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=578 (>10A:558) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+SOX30_HUMAN_Tsuboyama_2023_7JJK              OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=57 (>10A:35) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+SPA_STAAU_Tsuboyama_2023_1LP1                OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=55 (>10A:32) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+SPG1_STRSG_Olson_2014                        OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=55 (>10A:30) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+SPG1_STRSG_Wu_2016                           OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=4 (>10A:0) site=1 offset=0 wt=1.000 warnings=assay-numbering-tie,exploratory-nonbiological-source
+SPG2_STRSG_Tsuboyama_2023_5UBS               OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=56 (>10A:35) site=1 offset=0 wt=1.000 warnings=uniprot-alignment-tie,exploratory-nonbiological-source
+SPIKE_SARS2_Starr_2020_binding               OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=201 (>10A:175) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+SPIKE_SARS2_Starr_2020_expression            OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=201 (>10A:175) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+SPTN1_CHICK_Tsuboyama_2023_1TUD              OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=60 (>10A:35) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+SQSTM_MOUSE_Tsuboyama_2023_2RRU              OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=40 (>10A:19) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+SR43C_ARATH_Tsuboyama_2023_2N88              OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=48 (>10A:23) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+SRBS1_HUMAN_Tsuboyama_2023_2O2W              OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=67 (>10A:42) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+SRC_HUMAN_Ahler_2019                         OK                      fallback proteingym-af2 uniprot-fallback chain=A n=246 (>10A:181) site=11 offset=0 wt=1.000
+SRC_HUMAN_Chakraborty_2023_binding-DAS_25uM  OK                      fallback proteingym-af2 uniprot-fallback chain=A n=247 (>10A:181) site=11 offset=0 wt=1.000
+SRC_HUMAN_Nguyen_2022                        OK                      fallback proteingym-af2 uniprot-fallback chain=A n=246 (>10A:181) site=11 offset=0 wt=1.000
+SUMO1_HUMAN_Weile_2017                       OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=96 (>10A:72) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+SYUA_HUMAN_Newberry_2020                     OK                      fallback proteingym-af2 uniprot-fallback chain=A n=139 (>10A:123) site=2 offset=0 wt=1.000
+TADBP_HUMAN_Bolognesi_2019                   OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=84 (>10A:76) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+TAT_HV1BR_Fernandes_2016                     OK                      fallback proteingym-af2 uniprot-fallback chain=A n=83 (>10A:53) site=7 offset=0 wt=1.000
+TCRG1_MOUSE_Tsuboyama_2023_1E0L              OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=35 (>10A:17) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+THO1_YEAST_Tsuboyama_2023_2WQG               OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=41 (>10A:19) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+TNKS2_HUMAN_Tsuboyama_2023_5JRT              OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=59 (>10A:38) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+TPK1_HUMAN_Weile_2017                        OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=241 (>10A:216) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+TPMT_HUMAN_Matreyek_2018                     OK                      fallback proteingym-af2 uniprot-fallback chain=A n=241 (>10A:167) site=17 offset=0 wt=1.000
+TPOR_HUMAN_Bridgford_2020                    OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=31 (>10A:18) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+TRPC_SACS2_Chan_2017                         OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=80 (>10A:57) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+TRPC_THEMA_Chan_2017                         OK                      fallback proteingym-af2-sequence-rescue exploratory-structural-centroid chain=A n=80 (>10A:58) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+UBC9_HUMAN_Weile_2017                        OK                      fallback proteingym-af2 uniprot-fallback chain=A n=158 (>10A:134) site=1 offset=0 wt=1.000
+UBE4B_HUMAN_Tsuboyama_2023_3L1X              OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=69 (>10A:41) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+UBE4B_MOUSE_Starita_2013                     OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=67 (>10A:40) site=1 offset=-1097 wt=0.971 dropped=2 warnings=exploratory-nonbiological-source
+UBR5_HUMAN_Tsuboyama_2023_1I2T               OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=58 (>10A:35) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+VG08_BPP22_Tsuboyama_2023_2GP8               OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=40 (>10A:22) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+VILI_CHICK_Tsuboyama_2023_1YU5               OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=65 (>10A:37) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+VKOR1_HUMAN_Chiasson_2020_abundance          OK                      fallback proteingym-af2 uniprot-fallback chain=A n=162 (>10A:116) site=3 offset=0 wt=1.000
+VKOR1_HUMAN_Chiasson_2020_activity           OK                      fallback proteingym-af2 uniprot-fallback chain=A n=152 (>10A:107) site=3 offset=0 wt=1.000
+VRPI_BPT7_Tsuboyama_2023_2WNM                OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=56 (>10A:29) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+YAIA_ECOLI_Tsuboyama_2023_2KVT               OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=52 (>10A:28) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+YAP1_HUMAN_Araya_2012                        OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=33 (>10A:15) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+YNZC_BACSU_Tsuboyama_2023_2JVD               OK                      fallback proteingym-af2 exploratory-structural-centroid chain=A n=39 (>10A:17) site=1 offset=0 wt=1.000 warnings=exploratory-nonbiological-source
+
+217/217 resolved

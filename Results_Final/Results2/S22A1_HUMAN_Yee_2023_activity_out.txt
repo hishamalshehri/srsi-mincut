@@ -1,0 +1,46 @@
+[1/5] start S22A1_HUMAN_Yee_2023_activity  structure=C:\Users\alshe\projects\helloworld\SRSI\Results_Final\cache\proteingym_af2\ProteinGym_AF2_structures\S22A1_HUMAN.pdb
+tier=fallback structure_source=proteingym-af2 site_source=exploratory-structural-centroid ligand=-
+[2/5] graph built: 553 nodes
+chain=A
+[3/5] contacts: 553 nodes 2122 edges, calling C:\Users\alshe\projects\helloworld\SRSI\mincut.exe
+[4/5] min-cut returned
+burial atoms: protein (4290 of 4290 heavy atoms on chain)
+nodes=553 edges=2122 scored=538
+spearman rho=-0.527 p=9.47e-40
+min-cut == degree for 51.5% of scored residues
+[5/5] scoring panel
+
+--- heuristic panel (n=538, 135 damaging) ---
+'better' = which direction of rho means the heuristic is working (signed, not magnitude).
+auroc reads the opposite way: 'smaller' rho -> auroc above 0.500; 'bigger' rho -> below.
+floors are per-heuristic 95th pct of 1000 permutations; * and + mark exceedance.
+one partial column per control in CONTROLS; a heuristic is n/a in its own column.
+
+heuristic         better     rho    auroc  a-floor  partial|degree    floor  partial|burial    floor partial|min-cut    floorpartial|dist-to-site    floor
+min-cut          smaller  -0.527   0.704+    0.049         -0.111*    0.083         -0.086*    0.085             n/a      n/a         -0.342*    0.088
+degree           smaller  -0.547   0.741+    0.055             n/a      n/a         -0.070     0.086         -0.204*    0.087         -0.395*    0.085
+wcn              smaller  -0.573   0.757+    0.057         -0.307*    0.088         -0.124*    0.084         -0.305*    0.087         -0.402*    0.089
+burial(atoms)    smaller  -0.607   0.784+    0.052         -0.322*    0.088             n/a      n/a         -0.364*    0.082         -0.463*    0.087
+dist-to-site      bigger  +0.452   0.315+    0.056         +0.205*    0.086         +0.096*    0.087         +0.166*    0.087             n/a      n/a
+hops-to-site      bigger  +0.463   0.305+    0.055         +0.232*    0.083         +0.145*    0.082         +0.187*    0.086         +0.121*    0.081
+betweenness      smaller  -0.389   0.716+    0.056         -0.119*    0.085         -0.108*    0.089         -0.198*    0.083         -0.277*    0.083
+closeness        smaller  -0.463   0.690+    0.057         -0.162*    0.084         -0.063     0.087         -0.127*    0.084         -0.131*    0.082
+pagerank         smaller  -0.457   0.707+    0.054         +0.081     0.085         -0.058     0.084         -0.131*    0.084         -0.390*    0.091
+cut-deficit       bigger  -0.421   0.682+    0.053         +0.050     0.080         -0.028     0.087         -0.192*    0.086         -0.324*    0.084
+rel-cut-deficit   bigger  -0.360   0.652+    0.052         +0.014     0.083         -0.051     0.085         -0.194*    0.086         -0.304*    0.088
+RANDOM(1 seed)       n/a  -0.021   0.499     0.055         +0.033     0.087         +0.013     0.088         +0.025     0.086         -0.024     0.085
+
+--- head-to-head vs min-cut (each pair conditioned on the other; * = beats its own floor) ---
+heuristic              min-cut|heur    floor   heur|min-cut    floor   verdict
+degree                      -0.111*    0.084        -0.204*    0.081   both survive
+wcn                         -0.157*    0.086        -0.305*    0.083   both survive
+burial(atoms)               -0.086     0.087        -0.364*    0.087   burial(atoms) only
+dist-to-site                -0.342*    0.087        +0.166*    0.082   both survive
+hops-to-site                -0.335*    0.090        +0.187*    0.079   both survive
+betweenness                 -0.427*    0.084        -0.198*    0.085   both survive
+closeness                   -0.309*    0.088        -0.127*    0.083   both survive
+pagerank                    -0.320*    0.084        -0.131*    0.085   both survive
+cut-deficit                 -0.392*    0.088        -0.192*    0.085   min-cut only
+rel-cut-deficit             -0.448*    0.083        -0.194*    0.085   min-cut only
+RANDOM(1 seed)              -0.527*    0.087        +0.025     0.088   min-cut only
+[done]

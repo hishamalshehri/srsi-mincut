@@ -1,0 +1,47 @@
+[1/5] start HMDH_HUMAN_Jiang_2019  structure=C:\Users\alshe\projects\helloworld\SRSI\Results_Final\cache\proteingym_af2\ProteinGym_AF2_structures\HMDH_HUMAN.pdb
+tier=fallback structure_source=proteingym-af2 site_source=uniprot-fallback ligand=-
+[2/5] graph built: 888 nodes
+chain=A
+[3/5] contacts: 888 nodes 2886 edges, calling C:\Users\alshe\projects\helloworld\SRSI\mincut.exe
+WARNING: mincut.exe exited with code 3221225477; stderr=<empty>
+WARNING: using equivalent Python node-split min-cut fallback
+[4/5] min-cut returned
+burial atoms: protein (6812 of 6812 heavy atoms on chain)
+nodes=888 edges=2886 scored=776
+spearman rho=-0.694 p=1.58e-112
+min-cut == degree for 37.4% of scored residues
+[5/5] scoring panel
+
+--- heuristic panel (n=776, 194 damaging) ---
+'better' = which direction of rho means the heuristic is working (signed, not magnitude).
+auroc reads the opposite way: 'smaller' rho -> auroc above 0.500; 'bigger' rho -> below.
+floors are per-heuristic 95th pct of 1000 permutations; * and + mark exceedance.
+one partial column per control in CONTROLS; a heuristic is n/a in its own column.
+
+heuristic         better     rho    auroc  a-floor  partial|degree    floor  partial|burial    floor partial|min-cut    floorpartial|dist-to-site    floor
+min-cut          smaller  -0.694   0.880+    0.046         -0.661*    0.070         -0.642*    0.069             n/a      n/a         -0.384*    0.073
+degree           smaller  -0.282   0.704+    0.046             n/a      n/a         +0.090*    0.064         -0.036     0.083         -0.196*    0.074
+wcn              smaller  -0.421   0.808+    0.046         -0.334*    0.070         -0.249*    0.072         -0.186*    0.079         -0.184*    0.072
+burial(atoms)    smaller  -0.353   0.765+    0.049         -0.239*    0.068             n/a      n/a         -0.089*    0.080         -0.243*    0.072
+dist-to-site      bigger  +0.669   0.118+    0.047         +0.651*    0.074         +0.637*    0.069         +0.303*    0.071             n/a      n/a
+hops-to-site      bigger  +0.703   0.117+    0.042         +0.681*    0.069         +0.662*    0.068         +0.197*    0.075         +0.357*    0.075
+betweenness      smaller  -0.167   0.648+    0.046         +0.063     0.071         +0.100*    0.068         +0.040     0.070         -0.060     0.073
+closeness        smaller  -0.426   0.804+    0.046         -0.335*    0.072         -0.256*    0.073         -0.167*    0.077         -0.166*    0.071
+pagerank         smaller  -0.104   0.564+    0.044         +0.182*    0.070         +0.125*    0.066         +0.014     0.080         -0.092*    0.067
+cut-deficit       bigger  +0.531   0.206+    0.046         +0.663*    0.071         +0.628*    0.071         +0.029     0.074         +0.180*    0.073
+rel-cut-deficit   bigger                   --missing--
+RANDOM(1 seed)       n/a  +0.048   0.495     0.047         +0.052     0.070         +0.053     0.072         +0.024     0.072         +0.049     0.069
+
+--- head-to-head vs min-cut (each pair conditioned on the other; * = beats its own floor) ---
+heuristic              min-cut|heur    floor   heur|min-cut    floor   verdict
+degree                      -0.661*    0.072        -0.036     0.079   min-cut only
+wcn                         -0.626*    0.075        -0.186*    0.080   both survive
+burial(atoms)               -0.642*    0.070        -0.089*    0.084   both survive
+dist-to-site                -0.384*    0.072        +0.303*    0.074   both survive
+hops-to-site                -0.121*    0.073        +0.197*    0.075   both survive
+betweenness                 -0.684*    0.067        +0.040     0.076   min-cut only
+closeness                   -0.620*    0.070        -0.167*    0.074   both survive
+pagerank                    -0.690*    0.067        +0.014     0.079   min-cut only
+cut-deficit                 -0.528*    0.072        +0.029     0.077   min-cut only
+RANDOM(1 seed)              -0.693*    0.074        +0.024     0.068   min-cut only
+[done]

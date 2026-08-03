@@ -1,0 +1,46 @@
+[1/5] start RCD1_ARATH_Tsuboyama_2023_5OAO  structure=C:\Users\alshe\projects\helloworld\SRSI\Results_Final\cache\proteingym_af2\ProteinGym_AF2_structures\RCD1_ARATH.pdb
+tier=fallback structure_source=proteingym-af2 site_source=exploratory-structural-centroid ligand=-
+[2/5] graph built: 57 nodes
+chain=A
+[3/5] contacts: 57 nodes 187 edges, calling C:\Users\alshe\projects\helloworld\SRSI\mincut.exe
+[4/5] min-cut returned
+burial atoms: protein (460 of 460 heavy atoms on chain)
+nodes=57 edges=187 scored=45
+spearman rho=-0.375 p=0.0112
+min-cut == degree for 86.7% of scored residues
+[5/5] scoring panel
+
+--- heuristic panel (n=45, 12 damaging) ---
+'better' = which direction of rho means the heuristic is working (signed, not magnitude).
+auroc reads the opposite way: 'smaller' rho -> auroc above 0.500; 'bigger' rho -> below.
+floors are per-heuristic 95th pct of 1000 permutations; * and + mark exceedance.
+one partial column per control in CONTROLS; a heuristic is n/a in its own column.
+
+heuristic         better     rho    auroc  a-floor  partial|degree    floor  partial|burial    floor partial|min-cut    floorpartial|dist-to-site    floor
+min-cut          smaller  -0.375   0.722+    0.186         +0.093     0.296         -0.008     0.300             n/a      n/a         -0.186     0.293
+degree           smaller  -0.395   0.732+    0.184             n/a      n/a         -0.051     0.304         -0.164     0.292         -0.225     0.303
+wcn              smaller  -0.187   0.611     0.192         +0.216     0.307         +0.424*    0.300         +0.201     0.294         +0.070     0.291
+burial(atoms)    smaller  -0.424   0.729+    0.196         -0.175     0.299             n/a      n/a         -0.215     0.305         -0.267     0.302
+dist-to-site      bigger  +0.362   0.270+    0.192         +0.150     0.303         +0.126     0.283         +0.155     0.304             n/a      n/a
+hops-to-site      bigger  +0.258   0.313+    0.167         +0.086     0.295         +0.086     0.295         +0.090     0.297         +0.043     0.296
+betweenness      smaller  -0.339   0.697+    0.194         +0.061     0.290         +0.043     0.308         -0.013     0.290         -0.163     0.286
+closeness        smaller  -0.182   0.596     0.189         +0.253     0.295         +0.271     0.290         +0.274     0.287         +0.124     0.308
+pagerank         smaller  -0.418   0.758+    0.202         -0.166     0.300         -0.124     0.302         -0.212     0.303         -0.279     0.301
+cut-deficit       bigger  -0.210   0.576     0.091         -0.138     0.287         -0.159     0.302         -0.203     0.304         -0.263     0.302
+rel-cut-deficit   bigger  -0.204   0.574     0.091         -0.142     0.294         -0.164     0.301         -0.207     0.298         -0.263     0.287
+RANDOM(1 seed)       n/a  -0.183   0.518     0.197         -0.208     0.298         -0.226     0.296         -0.210     0.308         -0.228     0.300
+
+--- head-to-head vs min-cut (each pair conditioned on the other; * = beats its own floor) ---
+heuristic              min-cut|heur    floor   heur|min-cut    floor   verdict
+degree                      +0.093     0.275        -0.164     0.314   neither
+wcn                         -0.381*    0.301        +0.201     0.300   min-cut only
+burial(atoms)               -0.008     0.323        -0.215     0.303   neither
+dist-to-site                -0.186     0.290        +0.155     0.309   neither
+hops-to-site                -0.294     0.298        +0.090     0.292   neither
+betweenness                 -0.170     0.301        -0.013     0.302   neither
+closeness                   -0.422*    0.299        +0.274     0.302   min-cut only
+pagerank                    +0.069     0.299        -0.212     0.308   neither
+cut-deficit                 -0.371*    0.310        -0.203     0.310   min-cut only
+rel-cut-deficit             -0.376*    0.296        -0.207     0.301   min-cut only
+RANDOM(1 seed)              -0.387*    0.304        -0.210     0.289   min-cut only
+[done]

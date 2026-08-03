@@ -1,0 +1,46 @@
+[1/5] start TPMT_HUMAN_Matreyek_2018  structure=C:\Users\alshe\projects\helloworld\SRSI\Results_Final\cache\proteingym_af2\ProteinGym_AF2_structures\TPMT_HUMAN.pdb
+tier=fallback structure_source=proteingym-af2 site_source=uniprot-fallback ligand=-
+[2/5] graph built: 245 nodes
+chain=A
+[3/5] contacts: 245 nodes 884 edges, calling C:\Users\alshe\projects\helloworld\SRSI\mincut.exe
+[4/5] min-cut returned
+burial atoms: protein (1985 of 1985 heavy atoms on chain)
+nodes=245 edges=884 scored=186
+spearman rho=-0.662 p=8.38e-25
+min-cut == degree for 88.7% of scored residues
+[5/5] scoring panel
+
+--- heuristic panel (n=186, 47 damaging) ---
+'better' = which direction of rho means the heuristic is working (signed, not magnitude).
+auroc reads the opposite way: 'smaller' rho -> auroc above 0.500; 'bigger' rho -> below.
+floors are per-heuristic 95th pct of 1000 permutations; * and + mark exceedance.
+one partial column per control in CONTROLS; a heuristic is n/a in its own column.
+
+heuristic         better     rho    auroc  a-floor  partial|degree    floor  partial|burial    floor partial|min-cut    floorpartial|dist-to-site    floor
+min-cut          smaller  -0.662   0.881+    0.094         -0.120     0.148         -0.180*    0.146             n/a      n/a         -0.565*    0.143
+degree           smaller  -0.656   0.875+    0.096             n/a      n/a         -0.171*    0.142         +0.027     0.153         -0.559*    0.146
+wcn              smaller  -0.674   0.900+    0.096         -0.323*    0.151         -0.126     0.150         -0.310*    0.148         -0.573*    0.143
+burial(atoms)    smaller  -0.681   0.896+    0.096         -0.293*    0.161             n/a      n/a         -0.275*    0.148         -0.584*    0.148
+dist-to-site      bigger  +0.434   0.283+    0.095         +0.140     0.147         +0.049     0.151         +0.128     0.154             n/a      n/a
+hops-to-site      bigger  +0.386   0.327+    0.088         +0.083     0.142         +0.060     0.144         +0.077     0.144         +0.045     0.146
+betweenness      smaller  -0.528   0.805+    0.094         +0.014     0.136         -0.046     0.138         -0.005     0.136         -0.415*    0.140
+closeness        smaller  -0.573   0.848+    0.095         -0.117     0.144         -0.050     0.152         -0.092     0.141         -0.442*    0.143
+pagerank         smaller  -0.583   0.836+    0.094         +0.190*    0.130         -0.096     0.144         +0.138     0.139         -0.484*    0.147
+cut-deficit       bigger  +0.092   0.467     0.051         +0.129     0.139         +0.036     0.141         +0.048     0.145         +0.015     0.140
+rel-cut-deficit   bigger  +0.106   0.465     0.053         +0.123     0.135         +0.033     0.138         +0.044     0.145         +0.021     0.145
+RANDOM(1 seed)       n/a  -0.029   0.570     0.098         -0.009     0.138         -0.029     0.144         -0.021     0.141         -0.061     0.149
+
+--- head-to-head vs min-cut (each pair conditioned on the other; * = beats its own floor) ---
+heuristic              min-cut|heur    floor   heur|min-cut    floor   verdict
+degree                      -0.120     0.141        +0.027     0.144   neither
+wcn                         -0.263*    0.161        -0.310*    0.158   both survive
+burial(atoms)               -0.180*    0.147        -0.275*    0.150   both survive
+dist-to-site                -0.565*    0.151        +0.128     0.141   min-cut only
+hops-to-site                -0.586*    0.144        +0.077     0.142   min-cut only
+betweenness                 -0.470*    0.144        -0.005     0.136   min-cut only
+closeness                   -0.412*    0.150        -0.092     0.154   min-cut only
+pagerank                    -0.406*    0.148        +0.138*    0.136   min-cut only
+cut-deficit                 -0.659*    0.147        +0.048     0.138   min-cut only
+rel-cut-deficit             -0.658*    0.148        +0.044     0.140   min-cut only
+RANDOM(1 seed)              -0.662*    0.142        -0.021     0.142   min-cut only
+[done]

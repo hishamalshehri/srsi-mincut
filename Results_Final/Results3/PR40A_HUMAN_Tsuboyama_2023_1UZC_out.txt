@@ -1,0 +1,51 @@
+[1/5] start PR40A_HUMAN_Tsuboyama_2023_1UZC  structure=C:\Users\alshe\projects\helloworld\SRSI\Results_Final\cache\proteingym_af2\ProteinGym_AF2_structures\PR40A_HUMAN.pdb
+tier=fallback structure_source=proteingym-af2 site_source=exploratory-structural-centroid ligand=-
+[2/5] graph built: 63 nodes   [+0.0s, total 0.0s]
+chain=A
+[3/5] contacts: 63 nodes 204 edges, calling C:\Users\alshe\projects\helloworld\SRSI\mincut.exe   [+0.0s, total 0.0s]
+[4/5] min-cut returned   [+0.0s, total 0.1s]
+burial atoms: protein (522 of 522 heavy atoms on chain)
+centrality: betweenness done   [+0.0s, total 0.1s]
+nodes=63 edges=204 scored=49
+spearman rho=-0.555 p=3.5e-05
+min-cut == degree for 91.8% of scored residues
+per-residue features -> Results_Final\json\PR40A_HUMAN_Tsuboyama_2023_1UZC_residues.csv
+[5/5] scoring panel   [+0.0s, total 0.1s]
+
+--- heuristic panel (n=49, 13 damaging) ---
+'better' = which direction of rho means the heuristic is working (signed, not magnitude).
+auroc reads the opposite way: 'smaller' rho -> auroc above 0.500; 'bigger' rho -> below.
+floors are per-heuristic 95th pct of 1000 permutations; * and + mark exceedance.
+one partial column per control in CONTROLS; a heuristic is n/a in its own column.
+
+heuristic         better     rho    auroc  a-floor  partial|degree    floor  partial|burial    floor     partial|wcn    floor partial|min-cut    floorpartial|dist-to-site    floor
+min-cut          smaller  -0.555   0.726+    0.172         +0.106     0.265         -0.097     0.305         -0.132     0.289             n/a      n/a         -0.399*    0.277
+degree           smaller  -0.566   0.737+    0.175             n/a      n/a         -0.135     0.298         -0.162     0.289         -0.170     0.273         -0.413*    0.282
+wcn              smaller  -0.618   0.823+    0.177         -0.338*    0.264         -0.198     0.309             n/a      n/a         -0.349*    0.296         -0.500*    0.280
+burial(atoms)    smaller  -0.599   0.829+    0.186         -0.272*    0.267             n/a      n/a         -0.061     0.293         -0.287     0.293         -0.460*    0.281
+dist-to-site      bigger  +0.435   0.256+    0.182         +0.102     0.292         +0.059     0.310         +0.132     0.295         +0.123     0.285             n/a      n/a
+hops-to-site      bigger  +0.497   0.406     0.144         +0.216     0.289         +0.256     0.271         +0.263     0.277         +0.227     0.286         +0.294     0.295
+betweenness      smaller  -0.446   0.716+    0.173         -0.058     0.276         -0.122     0.260         -0.148     0.278         -0.090     0.277         -0.306*    0.278
+closeness        smaller  -0.459   0.692+    0.191         +0.103     0.294         +0.053     0.296         -0.016     0.300         +0.106     0.293         -0.231     0.277
+pagerank         smaller  -0.554   0.756+    0.177         -0.065     0.280         -0.159     0.295         -0.188     0.298         -0.118     0.269         -0.406*    0.281
+cut-deficit       bigger  +0.026   0.497     0.101         -0.007     0.271         -0.087     0.269         -0.079     0.248         -0.045     0.270         -0.027     0.276
+rel-cut-deficit   bigger  +0.039   0.496     0.056         -0.004     0.273         -0.081     0.267         -0.074     0.245         -0.042     0.273         -0.017     0.276
+RANDOM(20 seeds)     n/a  -0.024   0.529     0.184         -0.041     0.281         -0.037     0.282         -0.037     0.286         -0.039     0.282         -0.044     0.283
+  RANDOM exceedance rates over 20 seeds -- expect ~0.05; auroc 0.05, degree 0.00, burial 0.05, wcn 0.05, min-cut 0.05, dist-to-site 0.05   (* marks a rate above 0.10, i.e. a suspect run)
+
+--- nested: does min-cut add to a model already holding degree, burial(atoms), wcn, dist-to-site? ---
+R2 baseline 0.4029 -> with min-cut 0.4192   delta_R2 0.0163  (floor 0.0534, 1000 permutations of min-cut only)
+
+--- head-to-head vs min-cut (each pair conditioned on the other; * = beats its own floor) ---
+heuristic              min-cut|heur    floor   heur|min-cut    floor   verdict
+degree                      +0.106     0.264        -0.170     0.273   neither
+wcn                         -0.132     0.294        -0.349*    0.296   wcn only
+burial(atoms)               -0.097     0.299        -0.287     0.293   neither
+dist-to-site                -0.399*    0.285        +0.123     0.285   min-cut only
+hops-to-site                -0.359*    0.283        +0.227     0.286   min-cut only
+betweenness                 -0.378*    0.273        -0.090     0.277   min-cut only
+closeness                   -0.364*    0.281        +0.106     0.293   min-cut only
+pagerank                    -0.126     0.282        -0.118     0.269   neither
+cut-deficit                 -0.556*    0.283        -0.045     0.270   min-cut only
+rel-cut-deficit             -0.555*    0.278        -0.042     0.273   min-cut only
+[done]   [+0.6s, total 0.7s]

@@ -1,7 +1,7 @@
 {
  "name": "GLPA_HUMAN_Elazar_2016",
- "input_hash": "1d16373a3a53ec2e377046ef1bfe744d80b068f72e524f9de3c2342527ea9bc5",
- "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v5",
+ "input_hash": "3fd647263763e92a236bad323609fbba28ab180c2d328f3796083d0c91ea7036",
+ "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "status": "insufficient_overlap",
  "evaluable": false,
  "n": 8,

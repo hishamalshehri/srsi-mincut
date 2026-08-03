@@ -1,0 +1,46 @@
+[1/5] start DNJA1_HUMAN_Tsuboyama_2023_2LO1  structure=C:\Users\alshe\projects\helloworld\SRSI\Results_Final\cache\proteingym_af2\ProteinGym_AF2_structures\DNJA1_HUMAN.pdb
+tier=fallback structure_source=proteingym-af2 site_source=exploratory-structural-centroid ligand=-
+[2/5] graph built: 65 nodes
+chain=A
+[3/5] contacts: 65 nodes 215 edges, calling C:\Users\alshe\projects\helloworld\SRSI\mincut.exe
+[4/5] min-cut returned
+burial atoms: protein (533 of 533 heavy atoms on chain)
+nodes=65 edges=215 scored=55
+spearman rho=-0.603 p=1.11e-06
+min-cut == degree for 78.2% of scored residues
+[5/5] scoring panel
+
+--- heuristic panel (n=55, 14 damaging) ---
+'better' = which direction of rho means the heuristic is working (signed, not magnitude).
+auroc reads the opposite way: 'smaller' rho -> auroc above 0.500; 'bigger' rho -> below.
+floors are per-heuristic 95th pct of 1000 permutations; * and + mark exceedance.
+one partial column per control in CONTROLS; a heuristic is n/a in its own column.
+
+heuristic         better     rho    auroc  a-floor  partial|degree    floor  partial|burial    floor partial|min-cut    floorpartial|dist-to-site    floor
+min-cut          smaller  -0.603   0.904+    0.169         -0.053     0.299         -0.116     0.270             n/a      n/a         -0.444*    0.266
+degree           smaller  -0.607   0.916+    0.172             n/a      n/a         -0.112     0.274         -0.105     0.285         -0.465*    0.258
+wcn              smaller  -0.678   0.909+    0.178         -0.427*    0.272         -0.248     0.276         -0.428*    0.249         -0.525*    0.276
+burial(atoms)    smaller  -0.657   0.927+    0.174         -0.335*    0.281             n/a      n/a         -0.347*    0.267         -0.515*    0.269
+dist-to-site      bigger  +0.509   0.218+    0.178         +0.282*    0.276         +0.202     0.277         +0.255     0.264             n/a      n/a
+hops-to-site      bigger  +0.514   0.238+    0.163         +0.276*    0.274         +0.197     0.263         +0.247     0.268         +0.166     0.274
+betweenness      smaller  -0.510   0.899+    0.173         +0.067     0.277         +0.016     0.259         -0.009     0.255         -0.342*    0.260
+closeness        smaller  -0.551   0.897+    0.183         -0.166     0.279         -0.108     0.264         -0.137     0.270         -0.273*    0.261
+pagerank         smaller  -0.620   0.929+    0.174         -0.157     0.283         -0.197     0.285         -0.200     0.259         -0.519*    0.260
+cut-deficit       bigger  -0.457   0.796+    0.111         -0.181     0.270         -0.187     0.276         -0.267     0.279         -0.370*    0.268
+rel-cut-deficit   bigger  -0.430   0.782+    0.113         -0.159     0.269         -0.170     0.270         -0.253     0.264         -0.353*    0.263
+RANDOM(1 seed)       n/a  +0.080   0.366     0.183         +0.133     0.271         +0.168     0.262         +0.129     0.260         +0.078     0.262
+
+--- head-to-head vs min-cut (each pair conditioned on the other; * = beats its own floor) ---
+heuristic              min-cut|heur    floor   heur|min-cut    floor   verdict
+degree                      -0.053     0.275        -0.105     0.269   neither
+wcn                         -0.192     0.292        -0.428*    0.265   wcn only
+burial(atoms)               -0.116     0.273        -0.347*    0.268   burial(atoms) only
+dist-to-site                -0.444*    0.273        +0.255     0.271   min-cut only
+hops-to-site                -0.433*    0.275        +0.247     0.261   min-cut only
+betweenness                 -0.374*    0.287        -0.009     0.258   min-cut only
+closeness                   -0.321*    0.261        -0.137     0.267   min-cut only
+pagerank                    -0.089     0.273        -0.200     0.285   neither
+cut-deficit                 -0.503*    0.266        -0.267*    0.252   min-cut only
+rel-cut-deficit             -0.519*    0.273        -0.253     0.269   min-cut only
+RANDOM(1 seed)              -0.608*    0.262        +0.129     0.264   min-cut only
+[done]

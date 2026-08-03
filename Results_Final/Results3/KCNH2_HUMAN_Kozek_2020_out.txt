@@ -1,0 +1,14 @@
+[1/5] start KCNH2_HUMAN_Kozek_2020  structure=C:\Users\alshe\projects\helloworld\SRSI\Results_Final\cache\proteingym_af2\ProteinGym_AF2_structures\KCNH2_HUMAN.pdb
+tier=fallback structure_source=proteingym-af2 site_source=exploratory-structural-centroid ligand=-
+[2/5] graph built: 1159 nodes   [+0.1s, total 0.1s]
+chain=A
+[3/5] contacts: 1159 nodes 2545 edges, calling C:\Users\alshe\projects\helloworld\SRSI\mincut.exe   [+0.1s, total 0.2s]
+WARNING: mincut.exe exited with code 3221226356; stderr=<empty>
+WARNING: using equivalent Python node-split min-cut fallback
+[4/5] min-cut returned   [+142.2s, total 142.4s]
+burial atoms: protein (8908 of 8908 heavy atoms on chain)
+centrality: betweenness done   [+1.9s, total 144.3s]
+nodes=1159 edges=2545 scored=4
+INSUFFICIENT_OVERLAP: only 4 scorable residues; rho/AUROC/permutation tests are not reported.
+per-residue features -> Results_Final\json\KCNH2_HUMAN_Kozek_2020_residues.csv
+[done: insufficient overlap]

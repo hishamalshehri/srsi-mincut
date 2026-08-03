@@ -1,0 +1,47 @@
+[1/5] start TADBP_HUMAN_Bolognesi_2019  structure=C:\Users\alshe\projects\helloworld\SRSI\Results_Final\cache\proteingym_af2\ProteinGym_AF2_structures\TADBP_HUMAN.pdb
+tier=fallback structure_source=proteingym-af2 site_source=exploratory-structural-centroid ligand=-
+[2/5] graph built: 414 nodes
+chain=A
+[3/5] contacts: 414 nodes 918 edges, calling C:\Users\alshe\projects\helloworld\SRSI\mincut.exe
+[4/5] min-cut returned
+burial atoms: protein (3135 of 3135 heavy atoms on chain)
+nodes=414 edges=918 scored=80
+spearman rho=-0.005 p=0.968
+min-cut == degree for 30.0% of scored residues
+[5/5] scoring panel
+
+--- heuristic panel (n=80, 20 damaging) ---
+'better' = which direction of rho means the heuristic is working (signed, not magnitude).
+auroc reads the opposite way: 'smaller' rho -> auroc above 0.500; 'bigger' rho -> below.
+floors are per-heuristic 95th pct of 1000 permutations; * and + mark exceedance.
+one partial column per control in CONTROLS; a heuristic is n/a in its own column.
+
+heuristic         better     rho    auroc  a-floor  partial|degree    floor  partial|burial    floor partial|min-cut    floorpartial|dist-to-site    floor
+min-cut          smaller  -0.005   0.612     0.124         -0.046     0.216         +0.074     0.215             n/a      n/a         +0.044     0.231
+degree           smaller  +0.038   0.595     0.138             n/a      n/a         +0.087     0.225         +0.060     0.221         +0.081     0.214
+wcn              smaller  -0.025   0.641+    0.140         -0.062     0.217         +0.012     0.221         -0.038     0.211         +0.006     0.224
+burial(atoms)    smaller  -0.061   0.657+    0.145         -0.099     0.217             n/a      n/a         -0.096     0.222         -0.050     0.215
+dist-to-site      bigger  +0.036   0.371     0.148         +0.081     0.209         -0.005     0.220         +0.057     0.225             n/a      n/a
+
+CHECK: dist-to-site is at chance. Either the active site is wrong (check the ligand line above) or this protein has no site-proximal sensitivity. Do not interpret the panel until this is resolved.
+hops-to-site      bigger  +0.016   0.369+    0.128         +0.061     0.230         -0.057     0.204         +0.050     0.209         -0.029     0.229
+betweenness      smaller  +0.010   0.627     0.145         -0.044     0.215         +0.061     0.231         +0.020     0.223         +0.055     0.224
+closeness        smaller  +0.001   0.625     0.150         -0.094     0.218         +0.056     0.215         +0.011     0.219         +0.047     0.228
+pagerank         smaller  +0.036   0.555     0.145         +0.007     0.215         +0.057     0.210         +0.042     0.226         +0.052     0.212
+cut-deficit       bigger  +0.071   0.544     0.136         +0.088     0.218         +0.096     0.226         +0.080     0.219         +0.092     0.225
+rel-cut-deficit   bigger                   --missing--
+RANDOM(1 seed)       n/a  -0.146   0.619     0.150         -0.148     0.212         -0.150     0.222         -0.146     0.227         -0.151     0.213
+
+--- head-to-head vs min-cut (each pair conditioned on the other; * = beats its own floor) ---
+heuristic              min-cut|heur    floor   heur|min-cut    floor   verdict
+degree                      -0.046     0.225        +0.060     0.222   neither
+wcn                         +0.029     0.223        -0.038     0.216   neither
+burial(atoms)               +0.074     0.212        -0.096     0.224   neither
+dist-to-site                +0.044     0.220        +0.057     0.231   neither
+hops-to-site                +0.047     0.230        +0.050     0.210   neither
+betweenness                 -0.018     0.226        +0.020     0.213   neither
+closeness                   -0.012     0.233        +0.011     0.231   neither
+pagerank                    -0.021     0.224        +0.042     0.232   neither
+cut-deficit                 -0.037     0.227        +0.080     0.215   neither
+RANDOM(1 seed)              -0.013     0.223        -0.146     0.218   neither
+[done]

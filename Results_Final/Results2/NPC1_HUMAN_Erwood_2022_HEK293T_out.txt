@@ -1,0 +1,49 @@
+[1/5] start NPC1_HUMAN_Erwood_2022_HEK293T  structure=C:\Users\alshe\projects\helloworld\SRSI\Results_Final\cache\proteingym_af2\ProteinGym_AF2_structures\NPC1_HUMAN.pdb
+tier=fallback structure_source=proteingym-af2 site_source=uniprot-fallback ligand=-
+[2/5] graph built: 1278 nodes
+chain=A
+[3/5] contacts: 1278 nodes 4847 edges, calling C:\Users\alshe\projects\helloworld\SRSI\mincut.exe
+WARNING: mincut.exe exited with code 3221226356; stderr=<empty>
+WARNING: using equivalent Python node-split min-cut fallback
+[4/5] min-cut returned
+burial atoms: protein (9995 of 9995 heavy atoms on chain)
+nodes=1278 edges=4847 scored=114
+spearman rho=-0.574 p=2.51e-11
+min-cut == degree for 97.4% of scored residues
+[5/5] scoring panel
+
+--- heuristic panel (n=114, 29 damaging) ---
+'better' = which direction of rho means the heuristic is working (signed, not magnitude).
+auroc reads the opposite way: 'smaller' rho -> auroc above 0.500; 'bigger' rho -> below.
+floors are per-heuristic 95th pct of 1000 permutations; * and + mark exceedance.
+one partial column per control in CONTROLS; a heuristic is n/a in its own column.
+
+heuristic         better     rho    auroc  a-floor  partial|degree    floor  partial|burial    floor partial|min-cut    floorpartial|dist-to-site    floor
+min-cut          smaller  -0.574   0.730+    0.118         -0.130     0.182         -0.107     0.186             n/a      n/a         -0.578*    0.182
+degree           smaller  -0.570   0.729+    0.127             n/a      n/a         -0.099     0.198         +0.103     0.195         -0.574*    0.173
+wcn              smaller  -0.663   0.811+    0.125         -0.463*    0.177         -0.263*    0.186         -0.459*    0.198         -0.663*    0.190
+burial(atoms)    smaller  -0.661   0.797+    0.117         -0.416*    0.179             n/a      n/a         -0.411*    0.186         -0.661*    0.185
+dist-to-site      bigger  -0.008   0.417     0.123         +0.080     0.190         -0.007     0.187         +0.081     0.197             n/a      n/a
+
+CHECK: dist-to-site is at chance. Either the active site is wrong (check the ligand line above) or this protein has no site-proximal sensitivity. Do not interpret the panel until this is resolved.
+hops-to-site      bigger  +0.065   0.391     0.119         +0.125     0.185         +0.031     0.189         +0.125     0.186         +0.244*    0.184
+betweenness      smaller  -0.476   0.695+    0.123         -0.087     0.188         -0.114     0.188         -0.084     0.193         -0.482*    0.184
+closeness        smaller  -0.457   0.722+    0.123         -0.301*    0.185         -0.261*    0.177         -0.299*    0.188         -0.469*    0.180
+pagerank         smaller  -0.470   0.701+    0.125         +0.188*    0.183         -0.067     0.202         +0.182     0.183         -0.471*    0.185
+cut-deficit       bigger  +0.206   0.482     0.029         +0.121     0.185         +0.110     0.178         +0.096     0.183         +0.206*    0.184
+rel-cut-deficit   bigger                   --missing--
+RANDOM(1 seed)       n/a  +0.099   0.376+    0.123         +0.096     0.186         +0.072     0.190         +0.097     0.187         +0.099     0.180
+
+--- head-to-head vs min-cut (each pair conditioned on the other; * = beats its own floor) ---
+heuristic              min-cut|heur    floor   heur|min-cut    floor   verdict
+degree                      -0.130     0.182        +0.103     0.176   neither
+wcn                         -0.234*    0.179        -0.459*    0.190   both survive
+burial(atoms)               -0.107     0.186        -0.411*    0.178   burial(atoms) only
+dist-to-site                -0.578*    0.183        +0.081     0.190   min-cut only
+hops-to-site                -0.580*    0.181        +0.125     0.180   min-cut only
+betweenness                 -0.373*    0.192        -0.084     0.190   min-cut only
+closeness                   -0.478*    0.183        -0.299*    0.188   both survive
+pagerank                    -0.409*    0.177        +0.182     0.193   min-cut only
+cut-deficit                 -0.553*    0.190        +0.096     0.167   min-cut only
+RANDOM(1 seed)              -0.574*    0.181        +0.097     0.190   min-cut only
+[done]
