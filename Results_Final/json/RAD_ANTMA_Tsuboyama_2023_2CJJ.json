@@ -1,6 +1,6 @@
 {
  "name": "RAD_ANTMA_Tsuboyama_2023_2CJJ",
- "input_hash": "6b84eb7abc043b3882017aa254d5434e36fb40560379625aa69ef3f3bd080b34",
+ "input_hash": "431560e94e0724c79b0a52a619cfeee80dd1dc9c20fe4c9f02182dd6b49e20b7",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

@@ -1,6 +1,6 @@
 {
  "name": "CBPA2_HUMAN_Tsuboyama_2023_1O6X",
- "input_hash": "95694bda7859cd3f2b3551cfb243e096cacfccb6871f854de9c98fe6d7047229",
+ "input_hash": "247bff6e241b4cf4262e4b60f6dd34cda34a6abbe2113e98dc63c3c285e6cd42",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

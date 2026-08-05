@@ -1,6 +1,6 @@
 {
  "name": "RCD1_ARATH_Tsuboyama_2023_5OAO",
- "input_hash": "7f62a6f83e45848ef46d1683d85a9532e9ab6fe4d282cde97da4ac1e47db219f",
+ "input_hash": "e537c7467673583a71ad7b83234b89a7e1a8ee681dba4461d0acb2b4ef902727",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

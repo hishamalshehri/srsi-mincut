@@ -1,6 +1,6 @@
 {
  "name": "CASP3_HUMAN_Roychowdhury_2020",
- "input_hash": "53a46393bdc046476cedf5472d7fa52b692d74c4a7c51ede9b7b511d65a31501",
+ "input_hash": "560b91fbfa37f23e2627a865ec3ef00166d50143ddce0b1745b48e63768be4a2",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

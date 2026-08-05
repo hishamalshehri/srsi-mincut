@@ -1,6 +1,6 @@
 {
  "name": "DYR_ECOLI_Thompson_2019",
- "input_hash": "52a89cd952700c1c66bfb0165551d66a2b6cf2988308d01b680077ad3be7ee5b",
+ "input_hash": "cf9e8f27839766dfb2753b3d64cb91a6cda8dec78c783ea0b404d423bdb2db36",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

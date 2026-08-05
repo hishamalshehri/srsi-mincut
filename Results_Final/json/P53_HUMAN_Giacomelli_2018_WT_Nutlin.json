@@ -1,6 +1,6 @@
 {
  "name": "P53_HUMAN_Giacomelli_2018_WT_Nutlin",
- "input_hash": "26a2a801c7732f042750f03b01ec7dc59e6c5ee3022be1869a66c710fb9d940a",
+ "input_hash": "aa13e810df525cae97dd6e75cbf51a96f686664f09a3007799f334f54dc89b74",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {
@@ -45,10 +45,10 @@
    "heur_survives": true
   },
   "betweenness": {
-   "ref_given_heur": -0.6678927450978458,
-   "ref_floor": 0.10651939057109876,
-   "heur_given_ref": 0.22329853764156876,
-   "heur_floor": 0.10066629591194892,
+   "ref_given_heur": -0.6678993289726294,
+   "ref_floor": 0.10668044616487611,
+   "heur_given_ref": 0.22331808417019947,
+   "heur_floor": 0.10061835117170549,
    "ref_survives": true,
    "heur_survives": false
   },
@@ -202,19 +202,19 @@
   },
   "betweenness": {
    "better": "smaller",
-   "rho": -0.2522188575288375,
+   "rho": -0.2522064397702966,
    "auroc": 0.7319424964936886,
-   "auroc_floor": 0.06489208352812839,
-   "partial_degree": 0.21244324382191698,
-   "floor_degree": 0.09986839934835104,
-   "partial_burial": 0.1942224718622699,
-   "floor_burial": 0.09786567620057754,
-   "partial_wcn": 0.28198215807746874,
-   "floor_wcn": 0.10554465758794235,
-   "partial_min-cut": 0.22329853764156876,
-   "floor_min-cut": 0.10066629591194892,
-   "partial_dist-to-site": 0.037670148760217466,
-   "floor_dist-to-site": 0.09946673615913039
+   "auroc_floor": 0.06493006856786657,
+   "partial_degree": 0.21246244483530444,
+   "floor_degree": 0.09971579905153355,
+   "partial_burial": 0.19430657697109346,
+   "floor_burial": 0.09780453041556082,
+   "partial_wcn": 0.2819865703616848,
+   "floor_wcn": 0.10563842366992973,
+   "partial_min-cut": 0.22331808417019947,
+   "floor_min-cut": 0.10061835117170549,
+   "partial_dist-to-site": 0.03763032231258015,
+   "floor_dist-to-site": 0.0994890764415038
   },
   "closeness": {
    "better": "smaller",

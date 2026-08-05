@@ -1,6 +1,6 @@
 {
  "name": "RPC1_LAMBD_Li_2019_high-expression",
- "input_hash": "00584a3f0887b9458774cacc6528212303c7630d1c30d5dafdbf64e5c0947843",
+ "input_hash": "4fe91353764b1a06a92b16536182dbd794076abd6b10da8692f1a94a41275a5a",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

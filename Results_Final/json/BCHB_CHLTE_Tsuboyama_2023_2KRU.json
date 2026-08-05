@@ -1,6 +1,6 @@
 {
  "name": "BCHB_CHLTE_Tsuboyama_2023_2KRU",
- "input_hash": "5b96f7e1233fcb03774fdadb65275ec2700f8f5de9ad8ba2b29ad1bce490a1af",
+ "input_hash": "97adaf77bb767f5c0808ae94ed0ae5223b1b6616b71411eccc4df108707f1916",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

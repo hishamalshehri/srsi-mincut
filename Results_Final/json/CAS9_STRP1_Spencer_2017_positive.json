@@ -1,6 +1,6 @@
 {
  "name": "CAS9_STRP1_Spencer_2017_positive",
- "input_hash": "6423b47007ff6817e004ed047e6ac6e9dae75d2e0b33aa8a16f512c8f03fbe5e",
+ "input_hash": "269220f59ac85f3e6cde8e186dce8abf176fe35d50a0ff0462e1bef5a3c9f097",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

@@ -1,6 +1,6 @@
 {
  "name": "BRCA1_HUMAN_Findlay_2018",
- "input_hash": "84ce6c5ba40698468fe9fe487d41c9571eeac8f3f1a8572f95a772c1837ceddf",
+ "input_hash": "87d9b58eec041dea180c1d89c7d301825fb4ff96cf68abffa6e640b9465064f8",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

@@ -1,6 +1,6 @@
 {
  "name": "KCNE1_HUMAN_Muhammad_2023_expression",
- "input_hash": "7f9c099f0ab3b545f23cd6a9abddf3fa3b22313b27c7b66dacb62c71935d1047",
+ "input_hash": "79e5e2522e2ca0bde93664de4cf03af3d397f5396c76e80aaa13228e18b8d1ef",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {
@@ -45,10 +45,10 @@
    "heur_survives": false
   },
   "betweenness": {
-   "ref_given_heur": 0.036240589868226855,
-   "ref_floor": 0.1824409903979473,
-   "heur_given_ref": -0.12011272170721286,
-   "heur_floor": 0.18001741178121974,
+   "ref_given_heur": 0.03622873516224527,
+   "ref_floor": 0.18226771369707395,
+   "heur_given_ref": -0.12005515766339557,
+   "heur_floor": 0.18026288197458915,
    "ref_survives": false,
    "heur_survives": false
   },
@@ -212,19 +212,19 @@
   },
   "betweenness": {
    "better": "smaller",
-   "rho": -0.11541119608439965,
-   "auroc": 0.605,
-   "auroc_floor": 0.12112037037037036,
-   "partial_degree": -0.11791595789499247,
-   "floor_degree": 0.18463006261176496,
-   "partial_burial": -0.09429539069470197,
-   "floor_burial": 0.17250830486855862,
-   "partial_wcn": -0.08855169654614792,
-   "floor_wcn": 0.17773040132942533,
-   "partial_min-cut": -0.12011272170721286,
-   "floor_min-cut": 0.18001741178121974,
-   "partial_dist-to-site": -0.1082337210569156,
-   "floor_dist-to-site": 0.1919003715400617
+   "rho": -0.1153548975982377,
+   "auroc": 0.6051851851851852,
+   "auroc_floor": 0.12042592592592585,
+   "partial_degree": -0.11785553053245526,
+   "floor_degree": 0.18397990658393543,
+   "partial_burial": -0.09422060171750771,
+   "floor_burial": 0.17230648264984047,
+   "partial_wcn": -0.08850238380550488,
+   "floor_wcn": 0.17716733382414337,
+   "partial_min-cut": -0.12005515766339557,
+   "floor_min-cut": 0.18026288197458915,
+   "partial_dist-to-site": -0.10820790268617161,
+   "floor_dist-to-site": 0.19258779472725773
   },
   "closeness": {
    "better": "smaller",

@@ -1,6 +1,6 @@
 {
  "name": "PABP_YEAST_Melamed_2013",
- "input_hash": "dda7fef27ef25a9bf725634be861c47dae52ec2606fb590add2a636c552b2289",
+ "input_hash": "ef5fc09a3c86ec71832c9babc48a14a208e355782deb5a6cf89b909c89f99285",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

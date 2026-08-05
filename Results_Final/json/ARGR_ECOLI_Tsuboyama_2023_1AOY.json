@@ -1,6 +1,6 @@
 {
  "name": "ARGR_ECOLI_Tsuboyama_2023_1AOY",
- "input_hash": "f5a691e35fca52d73aedecd6e53615e7582ec62f1e45da545cfdbd8d1e4d0360",
+ "input_hash": "ed496a60b7d697ffec4440742ffd12336279daffa426fdb6705471d3bf6a759d",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

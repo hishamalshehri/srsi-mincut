@@ -1,6 +1,6 @@
 {
  "name": "NKX31_HUMAN_Tsuboyama_2023_2L9R",
- "input_hash": "26bd0a6d4e7d4765117e8b32233cd7e068b705bcbf3fee8b7f6044587ddb73c2",
+ "input_hash": "aa4a78b1e83635e1aac8d630c6b7ea586eaa66bcdc5eda6a96b2c9f878660fcb",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

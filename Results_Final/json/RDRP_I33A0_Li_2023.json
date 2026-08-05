@@ -1,6 +1,6 @@
 {
  "name": "RDRP_I33A0_Li_2023",
- "input_hash": "b2c5873de3237a90226d56b1e985ad03879b081c0c2cc9209544178d25586f04",
+ "input_hash": "854b3a08c62eda4b3b8e849dfe6036282509c11102360169ee2099ba2b47e82e",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

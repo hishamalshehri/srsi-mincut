@@ -1,6 +1,6 @@
 {
  "name": "RBP1_HUMAN_Tsuboyama_2023_2KWH",
- "input_hash": "8e4aa1e17e292ed0e5d1345c266aa060ba3ad4282e64f48a5295aaec209fbb36",
+ "input_hash": "2d3e3691006ce36b113c6bf9b85e00f7c0674ec6898089246c3673f07068b07d",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

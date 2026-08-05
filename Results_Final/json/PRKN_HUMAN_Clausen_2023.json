@@ -1,6 +1,6 @@
 {
  "name": "PRKN_HUMAN_Clausen_2023",
- "input_hash": "b7e9c4047787592988676af48a5e49815bcedb9798c7278860292e73d2cfae8e",
+ "input_hash": "df5fdfd0660afe02510543d4e89d09080f7deb97cc71e5e1b010849c0eea0cac",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

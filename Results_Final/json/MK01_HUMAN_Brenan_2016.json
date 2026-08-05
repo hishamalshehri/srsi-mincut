@@ -1,6 +1,6 @@
 {
  "name": "MK01_HUMAN_Brenan_2016",
- "input_hash": "0618fba3f2de06b04b73fc21af2898160a6fa7d0133fc6371c55940b0b9428c9",
+ "input_hash": "5237e6b08770042a3906488f7f2d7c7c0cd55db67d98a19b01111982ce876550",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

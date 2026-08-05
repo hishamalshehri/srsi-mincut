@@ -1,6 +1,6 @@
 {
  "name": "AMFR_HUMAN_Tsuboyama_2023_4G3O",
- "input_hash": "949cac8b53251cb28937eac4c3c1beeee60e9a5669df3913d9c46dc61aadfe99",
+ "input_hash": "65d3dd074460391f75486b545efe7f82310aacb598d9f04d1755fd252fcbedfd",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

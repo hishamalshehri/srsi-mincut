@@ -1,6 +1,6 @@
 {
  "name": "ACE2_HUMAN_Chan_2020",
- "input_hash": "9b21569c8c6b39a1bfddeba9b2acb8b24bd75db12d13a5ef14c9556362eadc21",
+ "input_hash": "c1acb56692a3a7a8b2d2d7beaa3083844b35c81aa31b96a396d3dd95921e25a5",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

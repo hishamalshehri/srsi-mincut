@@ -1,6 +1,6 @@
 {
  "name": "CD19_HUMAN_Klesmith_2019_FMC_singles",
- "input_hash": "e9d8b4d65b71ce383198aebe2e19cccefaa26f2f4d097230b3d386c88a5c67f4",
+ "input_hash": "7f58c03a52b408e9195bdb6e692c0904ff7baa5cb50539dff2e7ed4ea1575dc7",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

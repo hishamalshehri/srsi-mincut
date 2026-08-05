@@ -1,6 +1,6 @@
 {
  "name": "PPM1D_HUMAN_Miller_2022",
- "input_hash": "ac7a98dfa43fed254aad15c811f3672f9306d8456b3f47a7880cee70a9cd7445",
+ "input_hash": "20ce7ab4a2b8efb53e3399347e51a81284b4a6ef6b4516fd5de7b78606ea130a",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

@@ -1,6 +1,6 @@
 {
  "name": "TPK1_HUMAN_Weile_2017",
- "input_hash": "028e6caa341ab872ce5c18aaff156104488683bfce9ffaf6651a3ff61138f838",
+ "input_hash": "f0ca98b0f64e745e7c08f4a2daec502c2f6cd3f4dcabdc71bddc5495c396b5c6",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

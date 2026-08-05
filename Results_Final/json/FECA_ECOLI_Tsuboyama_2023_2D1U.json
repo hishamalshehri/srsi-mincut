@@ -1,6 +1,6 @@
 {
  "name": "FECA_ECOLI_Tsuboyama_2023_2D1U",
- "input_hash": "b841a95fb78de21faecff1fdfa03fb43a182a158094111ce7eb6f1b0b8e73055",
+ "input_hash": "0a9225c6816772fae0f014a09f92ab6d30e2ddede731ce14f4946527a422b4c8",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

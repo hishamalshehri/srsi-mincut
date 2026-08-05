@@ -1,6 +1,6 @@
 {
  "name": "TCRG1_MOUSE_Tsuboyama_2023_1E0L",
- "input_hash": "6064fa42b3bf05094fa0ef6f13bd03ff52744ee83a8a7b24e073979442342952",
+ "input_hash": "62467ab44713caaa4e67ef07e0baffeb9ec46c23e725433ac445ec6117bc0991",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

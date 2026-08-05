@@ -1,6 +1,6 @@
 {
  "name": "AACC1_PSEAI_Dandage_2018",
- "input_hash": "db3eaf308d894d74966b4b72e6797ba3edfbe72602fff4c9ad44d0615cafa4d8",
+ "input_hash": "e62f5b518ee15d93830b3d3f971356cf896d0ced15f236e1a96938eecc47b149",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

@@ -1,6 +1,6 @@
 {
  "name": "RS15_GEOSE_Tsuboyama_2023_1A32",
- "input_hash": "84939cbbfe2cb115890c7c29ef62660c4b3b9c9df4e53827d128672a675559d3",
+ "input_hash": "1ccba44d62d1526cef2f3a22dd1acf5c9cc327a4fb525eb1a165bd5a3ae1cc45",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

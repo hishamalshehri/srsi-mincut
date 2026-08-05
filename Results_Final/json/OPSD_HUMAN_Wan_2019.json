@@ -1,6 +1,6 @@
 {
  "name": "OPSD_HUMAN_Wan_2019",
- "input_hash": "a683d1d4fda62a91dd66f1e93cbadfce6eb6e8bedfa510543ccdd490c3b9f5f6",
+ "input_hash": "c646571f8d39ecb14337a926b96386383d05dded58db044155c25fd68acdde39",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

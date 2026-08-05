@@ -1,6 +1,6 @@
 {
  "name": "A0A2Z5U3Z0_9INFA_Wu_2014",
- "input_hash": "0c779a1dd928a3a9383469b4597287a568f8b4bcceaecf06192b4cd9fea47a6c",
+ "input_hash": "d049d989a08d2e0bd29674dc885ed1b3567b44356ea46f77ac4cf6bfaa52cafd",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

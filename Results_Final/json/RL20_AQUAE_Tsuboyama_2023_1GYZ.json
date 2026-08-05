@@ -1,6 +1,6 @@
 {
  "name": "RL20_AQUAE_Tsuboyama_2023_1GYZ",
- "input_hash": "9d5cbed435377ca9f4dfdaabdb696eb0180d17ff42f58ac0be60cb09ed24fcc8",
+ "input_hash": "567ea753b419a30c6d9a320cf255aa126a8979d3be68126115d1904cea474867",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

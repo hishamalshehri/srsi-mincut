@@ -1,6 +1,6 @@
 {
  "name": "Q53Z42_HUMAN_McShan_2019_expression",
- "input_hash": "e99666952229784d3865273a53967d58f520477d88e1f51742a4c77647e476e3",
+ "input_hash": "dc1314d4980730746cb7cda2ff92b7fc958fa8b8837324103972a9a7eca027cd",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

@@ -1,6 +1,6 @@
 {
  "name": "PKN1_HUMAN_Tsuboyama_2023_1URF",
- "input_hash": "b930233a31deb4f21d56a7932682dc5492e2ee0091edb85140dcd67efb28755e",
+ "input_hash": "ea1c1b61f0e416dc3dade17aca38a0cefa0125dc57eaefc7e4069a22aed58bcc",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

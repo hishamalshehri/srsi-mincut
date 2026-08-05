@@ -1,6 +1,6 @@
 {
  "name": "SPG1_STRSG_Olson_2014",
- "input_hash": "c27114ccdedf6df018d670460530ff2ef0932a75281ad4f718d5b50e07f5706d",
+ "input_hash": "ffe4a4e43433552b43b80028930b67bde85e6b7b90d5e2fb192d5a38c4965fcc",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

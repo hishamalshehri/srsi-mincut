@@ -1,6 +1,6 @@
 {
  "name": "GAL4_YEAST_Kitzman_2015",
- "input_hash": "6f9e06041a2219d8baaf7e0d81e8b8b2b57594b185f3e68273a53937f500b3a5",
+ "input_hash": "bc70f5b34f4e1399384e212ecd2b9db7b063e6c75910f745029fc6c4bdd6f42a",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

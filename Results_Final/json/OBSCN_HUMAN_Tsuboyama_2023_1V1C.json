@@ -1,6 +1,6 @@
 {
  "name": "OBSCN_HUMAN_Tsuboyama_2023_1V1C",
- "input_hash": "29b4f0e06f60166fd45293581d1c718e14d6ed89498a70ce34a50caea6cdfaf9",
+ "input_hash": "aa7e1f3124cb164c7eb044c6054e4c2d02a4c05db6c554352ddbc3775f6d156d",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

@@ -1,6 +1,6 @@
 {
  "name": "DLG4_RAT_McLaughlin_2012",
- "input_hash": "7f2f18f8974691877d271255fe91b9ce7daba860d61505d43d0616fb2c48dcf7",
+ "input_hash": "ef4ca30ba8ee3af7d241adcf9fed054c337855d565e710705d1ef098c1f026f9",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

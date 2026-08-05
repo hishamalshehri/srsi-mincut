@@ -1,6 +1,6 @@
 {
  "name": "C6KNH7_9INFA_Lee_2018",
- "input_hash": "6161699414575519f7a176efcb15af3923b73e8fe04f21ece21ca324174bbf59",
+ "input_hash": "5e7665a2d977a9b001997e479039c31a3a15d2632c31ae4f5d70d1241ce28020",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

@@ -1,6 +1,6 @@
 {
  "name": "A0A192B1T2_9HIV1_Haddox_2018",
- "input_hash": "7139229dda766c06f58462e19931e79ebad14ef6432e99dc7e665ee2c5c7f1d2",
+ "input_hash": "2d484fca6dfedc512ce09d0106aad5b915bc6f828eff114e8d7818eabb52a313",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

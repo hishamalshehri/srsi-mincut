@@ -1,6 +1,6 @@
 {
  "name": "HIS7_YEAST_Pokusaeva_2019",
- "input_hash": "cded8f0a06f5c87ebf948faeaf92512d30a929f32d77828c9aa526fde3da7ed7",
+ "input_hash": "a305d8eb155e38f91ad614ffe0bf2dfde47a800bcfa11ee97701ad02693df892",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

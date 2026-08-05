@@ -1,6 +1,6 @@
 {
  "name": "SAV1_MOUSE_Tsuboyama_2023_2YSB",
- "input_hash": "e912c2f5342b2df0229b09618b4280c4b839821aa90cc625dcfc011dfad0ac0f",
+ "input_hash": "8ff62ee060d3116dacfaa9219a83c3d3675ef59771c335ad6394e825fe758af8",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

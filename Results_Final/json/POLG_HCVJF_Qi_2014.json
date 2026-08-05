@@ -1,6 +1,6 @@
 {
  "name": "POLG_HCVJF_Qi_2014",
- "input_hash": "eb52130cceaca4e02be1b210fb2a23f434c02815d26197fc5863f1ededf03d80",
+ "input_hash": "57bf3aad1a8563ef4414d51ffbcb315c6d2b1b545389bca1f684ccee13e75d10",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

@@ -1,6 +1,6 @@
 {
  "name": "SHOC2_HUMAN_Kwon_2022",
- "input_hash": "f76b1ba5936e3b2f1601bae83fa753d08ea21a29259c20b1b6643e90020a0088",
+ "input_hash": "033d64c73246b108cee511c6546e55aab922e6dd3c46d6472176021a45eafb2c",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

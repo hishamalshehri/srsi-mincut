@@ -1,6 +1,6 @@
 {
  "name": "VG08_BPP22_Tsuboyama_2023_2GP8",
- "input_hash": "fb11190d469ba94cb03b5407892c8f92d231883bb858474c7c349aa9048b4a34",
+ "input_hash": "4fd49d206ed7b83293eea8565bc85758710d0a13c824d12ff6077f6609ea7346",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

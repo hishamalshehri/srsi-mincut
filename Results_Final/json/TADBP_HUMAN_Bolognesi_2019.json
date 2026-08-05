@@ -1,6 +1,6 @@
 {
  "name": "TADBP_HUMAN_Bolognesi_2019",
- "input_hash": "0e982255f93518785d9a34714c737701e0594e98d76113215715f510813f20ad",
+ "input_hash": "ff6c5a293cf5e9a7094ea2b109f1d75b0f422f40a2a75ff4154ce4dcee1c14f4",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

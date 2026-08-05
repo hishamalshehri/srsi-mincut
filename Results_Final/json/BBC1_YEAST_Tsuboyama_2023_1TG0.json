@@ -1,6 +1,6 @@
 {
  "name": "BBC1_YEAST_Tsuboyama_2023_1TG0",
- "input_hash": "de58900ef9601f0eafba120471e69b84ff77975fb7b3ea78a0ed85a4729820b3",
+ "input_hash": "bcc4400c819d8679e1f65576bc703ceb4fab7f5a8006869be7f78ee9945d3d07",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

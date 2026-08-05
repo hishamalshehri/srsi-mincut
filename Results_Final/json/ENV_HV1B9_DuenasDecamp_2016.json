@@ -1,6 +1,6 @@
 {
  "name": "ENV_HV1B9_DuenasDecamp_2016",
- "input_hash": "93f55106d81dac66405b3c994a9bec89077467252bb9829a71384ffbef7dadee",
+ "input_hash": "8ba2630c498cc3fd1fd01f20379709a8780766c8d5f3b0e4505e91258600dfda",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

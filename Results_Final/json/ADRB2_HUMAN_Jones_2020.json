@@ -1,6 +1,6 @@
 {
  "name": "ADRB2_HUMAN_Jones_2020",
- "input_hash": "10d6df1e40a71646eae71f3b60d11d0e32335336e17958dbc9b220be3dbee350",
+ "input_hash": "a6ca53d4e798cddb42c8c3331b45c5a2b02ec15f64d8905b68227274eb0b8c63",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

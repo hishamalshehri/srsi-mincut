@@ -1,6 +1,6 @@
 {
  "name": "A0A140D2T1_ZIKV_Sourisseau_2019",
- "input_hash": "973692f1537754181052e227e1ae41f954af2144507198ff28948ba5d835e8fd",
+ "input_hash": "fdd05182cb111d97a39a48bfb2e93cdb89736af70716975749673b07512aa724",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

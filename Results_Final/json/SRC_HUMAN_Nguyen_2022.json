@@ -1,6 +1,6 @@
 {
  "name": "SRC_HUMAN_Nguyen_2022",
- "input_hash": "7e075e712fab4e018e7e5a097741dddcc6839214aaefe4e9f8c9eecc82006b11",
+ "input_hash": "826a87773f85e9676e3f1b7bfe409b9d42f74494489a4e7ec4992274eb1ba786",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

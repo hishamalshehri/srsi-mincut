@@ -1,6 +1,6 @@
 {
  "name": "CP2C9_HUMAN_Amorosi_2021_activity",
- "input_hash": "b5613cf1f4480a47450840b88a0086d67508601370afa8d79c952eb03a4867b3",
+ "input_hash": "74b6cc7a35fbbcd5276b0c88bf0f6bea8603f40246c14a3e98f66d122c23afa6",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

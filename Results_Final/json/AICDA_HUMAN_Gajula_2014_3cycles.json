@@ -1,6 +1,6 @@
 {
  "name": "AICDA_HUMAN_Gajula_2014_3cycles",
- "input_hash": "3e0d0c8c5855ed5d5d30aa27584b7da8f5a34fb0944f191fcb547f148694463c",
+ "input_hash": "3c038a21abd32865d9855182fa148f16fb52e38830f891398308b51768cbe7b1",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

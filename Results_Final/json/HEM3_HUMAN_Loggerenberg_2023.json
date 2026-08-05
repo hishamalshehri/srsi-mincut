@@ -1,6 +1,6 @@
 {
  "name": "HEM3_HUMAN_Loggerenberg_2023",
- "input_hash": "f70530b29ff14e3e94df989cc2fe3886ae80a348761572529d3b75b0bf4f3e35",
+ "input_hash": "c294ef26f88bf4ffdeae12771f5772e84cb19668d15da31f2c7b5d35bd7bb673",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

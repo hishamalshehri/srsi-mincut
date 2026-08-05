@@ -1,6 +1,6 @@
 {
  "name": "NPC1_HUMAN_Erwood_2022_RPE1",
- "input_hash": "2b8d010bb96a6a6f9525d0530fe8787376e6fb5d96095bb289d08c2b98e40040",
+ "input_hash": "cc675645311a5c3aa5245dffbebebbe3d2edace8cbb15912d98b79e2f7bcfd54",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

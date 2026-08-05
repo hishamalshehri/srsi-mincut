@@ -1,6 +1,6 @@
 {
  "name": "RL40A_YEAST_Roscoe_2013",
- "input_hash": "745ed7f0790a0b8345942cd44472088c131a19c19c2d2db06842be3e83a162f0",
+ "input_hash": "1a69a8549e4076e74a7f9bf1ec84070acbe7b1703e61e8bb6257522be8b8777f",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {},

@@ -1,6 +1,6 @@
 {
  "name": "F7YBW8_MESOW_Ding_2023",
- "input_hash": "4bf8c23b411199657e949a6ab9eb0b430b47fc8d0c3dffd030986eee8625658f",
+ "input_hash": "a54cea6aef9ee69aedd993b961675736e7377f0f1994ed5bd5bac6eb98e323a2",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "status": "insufficient_overlap",
  "evaluable": false,

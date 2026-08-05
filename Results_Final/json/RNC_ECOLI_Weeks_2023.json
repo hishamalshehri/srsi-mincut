@@ -1,6 +1,6 @@
 {
  "name": "RNC_ECOLI_Weeks_2023",
- "input_hash": "60b17c75f9ac8f5f340718782ec42f69f65395e7ef7dc3804c6a153143340a31",
+ "input_hash": "4fffbe89b2f146a84694fa5a5d09e2871de105056f2ff2fd631bf5550dce4e31",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

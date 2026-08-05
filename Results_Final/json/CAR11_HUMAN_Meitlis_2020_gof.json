@@ -1,6 +1,6 @@
 {
  "name": "CAR11_HUMAN_Meitlis_2020_gof",
- "input_hash": "f8a3711794a5c7a9610fc6e76b2111f25bc200fb4e7b5d4db41341abc39713d5",
+ "input_hash": "733228cc1a6305605d72ce87857d6abfcf0ebd3722baa30dee8c24a75c73f765",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

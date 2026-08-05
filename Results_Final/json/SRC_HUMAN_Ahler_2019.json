@@ -1,6 +1,6 @@
 {
  "name": "SRC_HUMAN_Ahler_2019",
- "input_hash": "b80194f441a2a1d1593702c75a8095fd1f013d01a0bf49d0507f36d47413ea4e",
+ "input_hash": "89213bc184699c498e16d1f7a5511bc9dd21acf05c679b6bb0b519618d31acd5",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

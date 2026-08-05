@@ -1,6 +1,6 @@
 {
  "name": "Q6WV12_9MAXI_Somermeyer_2022",
- "input_hash": "0e9cfce4375af17409fcfc8aadbde0a1fcbab9c7bbc3063a3faad29169a4731a",
+ "input_hash": "8e28bec3cbed76d19ee23cc0428d8465e9752a80413b31a1052698aac658be14",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

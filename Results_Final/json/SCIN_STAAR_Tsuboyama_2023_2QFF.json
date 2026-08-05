@@ -1,6 +1,6 @@
 {
  "name": "SCIN_STAAR_Tsuboyama_2023_2QFF",
- "input_hash": "275fd604b17bf26bdc4f3cd3b7f3c4bff62508e0ed47d1eaff660f1c4d24d8f3",
+ "input_hash": "af3d5f8a282da0c6e4e8b152d9f97247ad55d31df44050b06b6bc16539f03679",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

@@ -1,6 +1,6 @@
 {
  "name": "OTU7A_HUMAN_Tsuboyama_2023_2L2D",
- "input_hash": "941b68f91efba54c4c0855dd0ccc9ce11cb2eeb33d8a84314f3ac916addd6398",
+ "input_hash": "9fd91bf6bbf4b86612325a71b263767aa518b7b9031d99e38ca8fcda57a7ca3f",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

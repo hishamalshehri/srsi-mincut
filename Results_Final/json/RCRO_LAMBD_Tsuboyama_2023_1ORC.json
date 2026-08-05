@@ -1,6 +1,6 @@
 {
  "name": "RCRO_LAMBD_Tsuboyama_2023_1ORC",
- "input_hash": "c948d0923af09a256d9adc943517b031be67bb7e5c215cc0413adf9ea8b53734",
+ "input_hash": "7411555d15180df56844db8825c0cef73807c9ab914d68abd785346e81d6f830",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

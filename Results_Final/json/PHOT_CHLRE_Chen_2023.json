@@ -1,6 +1,6 @@
 {
  "name": "PHOT_CHLRE_Chen_2023",
- "input_hash": "21ea8416f4b16448a3a1bfa9ba0120a0b5efa86b79ce5f619c3c5cde26b3683a",
+ "input_hash": "055b85a72d707a3af99fe8f6f1a78a2a38ae182ad2199764076942aea490c986",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

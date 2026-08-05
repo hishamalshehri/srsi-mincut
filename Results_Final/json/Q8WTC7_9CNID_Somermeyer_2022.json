@@ -1,6 +1,6 @@
 {
  "name": "Q8WTC7_9CNID_Somermeyer_2022",
- "input_hash": "c80d757e4c1feeaa1ad5e9d0444ca95d37aedb9c31bea980cd39ff6d40f907ed",
+ "input_hash": "3af12c3466491859ddb404c8bfa7246f5be2549ed738ae052b98fe528b3f8522",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

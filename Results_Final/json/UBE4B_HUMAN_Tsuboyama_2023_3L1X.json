@@ -1,6 +1,6 @@
 {
  "name": "UBE4B_HUMAN_Tsuboyama_2023_3L1X",
- "input_hash": "39f4e60ef3ed79a85e2283f86345ea798c211e3c52a8ee454c412044a8b80813",
+ "input_hash": "47ce206be716573fbedde00be2e9f6a9e34f89f07ea225a090a4c1b1dba548ae",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

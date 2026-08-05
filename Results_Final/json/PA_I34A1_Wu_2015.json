@@ -1,6 +1,6 @@
 {
  "name": "PA_I34A1_Wu_2015",
- "input_hash": "39ef2424fa90ae0184fdf28a41936d310aa7ecc287152e5e2c7db47045b7e65f",
+ "input_hash": "cf010f18b503303049ad4a7fe0a60525f696ec3fd13a33fa7a8560c96a590d6c",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

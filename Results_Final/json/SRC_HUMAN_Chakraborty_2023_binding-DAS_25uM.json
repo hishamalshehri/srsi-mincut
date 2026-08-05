@@ -1,6 +1,6 @@
 {
  "name": "SRC_HUMAN_Chakraborty_2023_binding-DAS_25uM",
- "input_hash": "716c969d743cda485b7c2c47b5455d2fb79b366b4dc804bc3636f8ce49530584",
+ "input_hash": "f824f6e0c5a885616815fb9b6080457aa063d93efb1a330f0238be67ba7e161c",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

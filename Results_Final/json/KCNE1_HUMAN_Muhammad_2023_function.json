@@ -1,6 +1,6 @@
 {
  "name": "KCNE1_HUMAN_Muhammad_2023_function",
- "input_hash": "62c28272985f833eb7e80e65e7e65d67c7fc0ff05eff3d34531193a91fea7534",
+ "input_hash": "05dbfbf569d4d877321187fe2681bb87bebda646256732843778f0b060eeb0d1",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

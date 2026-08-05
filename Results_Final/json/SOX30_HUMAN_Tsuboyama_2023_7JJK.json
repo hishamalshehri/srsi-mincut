@@ -1,6 +1,6 @@
 {
  "name": "SOX30_HUMAN_Tsuboyama_2023_7JJK",
- "input_hash": "510fcc3b0e55c4a23b9cdd70adfe94d9eaa1841205cdbd09a62983ccf1df97f3",
+ "input_hash": "2dcb8b57273f8a67eedb91664efc418d4b2f0e6a3820746d7fb30944ffe272a9",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

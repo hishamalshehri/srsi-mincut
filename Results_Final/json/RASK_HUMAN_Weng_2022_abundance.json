@@ -1,6 +1,6 @@
 {
  "name": "RASK_HUMAN_Weng_2022_abundance",
- "input_hash": "3a4d5080909318fb372e0c05b5572258c922b50eba47421b8a92d07e6858ed64",
+ "input_hash": "59b6c52262deb7c099f77e39885d348c1823de6e77e88eebf8220626a8d11515",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

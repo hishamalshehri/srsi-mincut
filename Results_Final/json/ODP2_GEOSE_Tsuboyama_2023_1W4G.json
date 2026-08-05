@@ -1,6 +1,6 @@
 {
  "name": "ODP2_GEOSE_Tsuboyama_2023_1W4G",
- "input_hash": "1affd725bd876cb85890c8b673f2a16771a32e88d4cdf96f5097f620475da1a2",
+ "input_hash": "d5097e6b97fd83b6c30156f3a16a77b3604a38b9eba23f85870d0887152a5ab9",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

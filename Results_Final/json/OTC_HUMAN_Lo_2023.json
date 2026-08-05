@@ -1,6 +1,6 @@
 {
  "name": "OTC_HUMAN_Lo_2023",
- "input_hash": "df20cec56d4bfd49c59aab15eff6b90f46b72702e28bf11c7c624697ed589b3d",
+ "input_hash": "6a2094774276c0e32f00eb6462e054611483c4e642c59c141e83f33b1ced6a17",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

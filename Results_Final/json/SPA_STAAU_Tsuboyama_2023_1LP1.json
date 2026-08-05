@@ -1,6 +1,6 @@
 {
  "name": "SPA_STAAU_Tsuboyama_2023_1LP1",
- "input_hash": "664fb1440d02771bdd930ae4b02d25037246f75978bab84bf8541d5d430fd0f1",
+ "input_hash": "96054aa80c94c5deaf2a9ac16dd32ff80e5909eb1007be41748ad0890aeafec2",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

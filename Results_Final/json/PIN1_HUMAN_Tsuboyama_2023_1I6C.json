@@ -1,6 +1,6 @@
 {
  "name": "PIN1_HUMAN_Tsuboyama_2023_1I6C",
- "input_hash": "b8ddb02e087c56ddf35dd0eaf7f27ba064823330ee5e20ab2cb91e882e8e5423",
+ "input_hash": "b5a1a721e4b5b6803864cf29b1913ca5c666c112ebbd09a4b1b8099db46e35e0",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

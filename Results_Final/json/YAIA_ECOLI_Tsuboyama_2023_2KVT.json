@@ -1,6 +1,6 @@
 {
  "name": "YAIA_ECOLI_Tsuboyama_2023_2KVT",
- "input_hash": "9f7c1d0fca945d096793ac96dc5587dac5c76d1d2125a5b6b9350f1b1bcca1a6",
+ "input_hash": "810a69499c3f6921ad450e75c1f39b2bd7f5fffaf8aa38e344a22a8d739607de",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

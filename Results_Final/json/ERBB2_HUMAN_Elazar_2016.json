@@ -1,6 +1,6 @@
 {
  "name": "ERBB2_HUMAN_Elazar_2016",
- "input_hash": "0f542e38e586c975866142f3e35191aacb1c2594504270bca68c1397896bf604",
+ "input_hash": "e178862c94b7bd77c3e4d23f8cf42c760ca53815b65ee08e127902d8fc91f1b4",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

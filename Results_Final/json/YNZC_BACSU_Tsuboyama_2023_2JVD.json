@@ -1,6 +1,6 @@
 {
  "name": "YNZC_BACSU_Tsuboyama_2023_2JVD",
- "input_hash": "a44004eb6d645f7403aef4a87a1f1b76a1bad44c6f1c8448472700b2c75dddf3",
+ "input_hash": "ae88ce947a1536c28d60eda581568ca823beda422b2ebf53af8a6ec90a1a5cf8",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

@@ -1,6 +1,6 @@
 {
  "name": "HMDH_HUMAN_Jiang_2019",
- "input_hash": "7a97e38fb9e348fa7d078aea9f0d2c4b71f65d6852edd0b5638be263d4c93b8a",
+ "input_hash": "22b488b71688f6ef0b2d8a4d2d3bad3c49f28433f11bf0da265717f9f339bfec",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

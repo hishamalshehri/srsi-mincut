@@ -1,6 +1,6 @@
 {
  "name": "UBE4B_MOUSE_Starita_2013",
- "input_hash": "38ccec43e6ea9280e307dddae0c8c0ebe00b4f98525aaf879ed39d15cb417331",
+ "input_hash": "102d6669f351bd50a634ced740ad5ae626322a5b987ac2e2d12e21efd3a312cf",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

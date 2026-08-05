@@ -1,6 +1,6 @@
 {
  "name": "A0A1I9GEU1_NEIME_Kennouche_2019",
- "input_hash": "1fe50d624bf26524abc52f2c04bcdc67fbd1730319c01f1ef5a5f82a272f22ad",
+ "input_hash": "f3a561bf4bd12187a4f3e0784e9ab0fe41df3d9140fade6e286c995294d5bd58",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

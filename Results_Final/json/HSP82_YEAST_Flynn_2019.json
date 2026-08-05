@@ -1,6 +1,6 @@
 {
  "name": "HSP82_YEAST_Flynn_2019",
- "input_hash": "1831ffe8b781037f3f9067872ea071755a3f3f3f1f4fb5a8f824d101d03bc15f",
+ "input_hash": "604c7106fef7b0ea680ccee72e2bc15ade5852e3777aaf38da86984d708ea3e3",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {
@@ -45,10 +45,10 @@
    "heur_survives": true
   },
   "betweenness": {
-   "ref_given_heur": -0.1982287179256041,
-   "ref_floor": 0.07642759876882053,
-   "heur_given_ref": -0.10921770227342835,
-   "heur_floor": 0.07534345123677788,
+   "ref_given_heur": -0.1982165249760575,
+   "ref_floor": 0.07643082958984852,
+   "heur_given_ref": -0.1092421172414728,
+   "heur_floor": 0.07533364655191675,
    "ref_survives": true,
    "heur_survives": true
   },
@@ -202,19 +202,19 @@
   },
   "betweenness": {
    "better": "smaller",
-   "rho": -0.25073673446688477,
-   "auroc": 0.6183118172790467,
+   "rho": -0.25075622403582776,
+   "auroc": 0.6183184376034425,
    "auroc_floor": 0.050624627606752716,
-   "partial_degree": -0.10760208300901535,
-   "floor_degree": 0.07367360226980031,
-   "partial_burial": -0.07993009394685642,
-   "floor_burial": 0.08116316831604146,
-   "partial_wcn": -0.06018681452626111,
-   "floor_wcn": 0.0799726346257772,
-   "partial_min-cut": -0.10921770227342835,
-   "floor_min-cut": 0.07534345123677788,
-   "partial_dist-to-site": -0.23435679481995866,
-   "floor_dist-to-site": 0.08096803619318807
+   "partial_degree": -0.10762739145256313,
+   "floor_degree": 0.07366147427662158,
+   "partial_burial": -0.07995461244399263,
+   "floor_burial": 0.08115728746678119,
+   "partial_wcn": -0.06021155717064013,
+   "floor_wcn": 0.08000170818048226,
+   "partial_min-cut": -0.1092421172414728,
+   "floor_min-cut": 0.07533364655191675,
+   "partial_dist-to-site": -0.23437867687686698,
+   "floor_dist-to-site": 0.08098391246350459
   },
   "closeness": {
    "better": "smaller",

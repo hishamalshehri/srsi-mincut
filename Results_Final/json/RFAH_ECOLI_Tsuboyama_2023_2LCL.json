@@ -1,6 +1,6 @@
 {
  "name": "RFAH_ECOLI_Tsuboyama_2023_2LCL",
- "input_hash": "8e7815210fde1f8aaafd399248cf02dc2938d0beaabd560a0534a8f5b8fbd3cc",
+ "input_hash": "1764f6af7c1a1ff6fcb5ea0c117c534da79bc868b0759cb3a36769432c932d25",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

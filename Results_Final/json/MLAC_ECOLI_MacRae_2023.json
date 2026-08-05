@@ -1,6 +1,6 @@
 {
  "name": "MLAC_ECOLI_MacRae_2023",
- "input_hash": "37ce9e27374b97f1b6a68cf31a0ec8d9d00fefea2a13e1041b167aa93d1224b6",
+ "input_hash": "d75fd2e7d660222a66d89aca7f38046041461b3b696140485bb58dff7198d703",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

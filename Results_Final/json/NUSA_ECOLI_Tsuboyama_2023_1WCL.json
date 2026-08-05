@@ -1,6 +1,6 @@
 {
  "name": "NUSA_ECOLI_Tsuboyama_2023_1WCL",
- "input_hash": "dd1df088f31433037481223c65609b18eb21745fa2dd6b377382ac3e872cc1fa",
+ "input_hash": "dcf00249a4a716c7897e35e9d0b428069dfd699dd1cfe4233d3618fa4f8b97c3",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

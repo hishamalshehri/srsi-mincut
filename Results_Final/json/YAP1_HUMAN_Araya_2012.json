@@ -1,6 +1,6 @@
 {
  "name": "YAP1_HUMAN_Araya_2012",
- "input_hash": "1026d84c8b7ad0e902fd084b9f652114fc0f9b4ab6bd03e5f8de8ebe22bd1d54",
+ "input_hash": "90cea11fa20428f857bf90a397723310944b5bd3838cc45857a11cb6ff5fd6a1",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

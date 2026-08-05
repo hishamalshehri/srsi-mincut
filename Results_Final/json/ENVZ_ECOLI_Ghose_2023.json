@@ -1,6 +1,6 @@
 {
  "name": "ENVZ_ECOLI_Ghose_2023",
- "input_hash": "c2fe36848f2938ba33c5420a91b1213602e25787e70508e9ce72f0719c38b6b3",
+ "input_hash": "2bc1436498147f4ccc29b4c1398b402bdc11a9501be02e64b6e2068fb52e1202",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

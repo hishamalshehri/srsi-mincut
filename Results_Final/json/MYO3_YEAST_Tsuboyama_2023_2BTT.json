@@ -1,6 +1,6 @@
 {
  "name": "MYO3_YEAST_Tsuboyama_2023_2BTT",
- "input_hash": "e72b4a72f348f93eb8e300b00d172803187328c1ef1f01ee1a2532f99c0332ea",
+ "input_hash": "8bba19e589c929735ae88501830c28c25afe4eda6b9f85f5f871e8e6b5eaedbd",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

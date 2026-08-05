@@ -1,6 +1,6 @@
 {
  "name": "NPC1_HUMAN_Erwood_2022_HEK293T",
- "input_hash": "00cec8ecd3a042db7b608e4ca96ede53b9308ea05112aca323fea2f358d85f6c",
+ "input_hash": "5eedf33e724675606b182e373a762dadb37fe21cdc122f07ec0b0058380fe15c",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

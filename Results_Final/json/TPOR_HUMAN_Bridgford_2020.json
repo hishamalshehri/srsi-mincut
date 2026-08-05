@@ -1,6 +1,6 @@
 {
  "name": "TPOR_HUMAN_Bridgford_2020",
- "input_hash": "6c7b837d9aab4d1f2871e39f07d9471d26c2815777981f4d0a857dbd8463c868",
+ "input_hash": "15bcdd6014684786427931fc0acdbd85213b7b6942918719beafb8d8f1aafdb3",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

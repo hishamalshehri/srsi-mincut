@@ -1,6 +1,6 @@
 {
  "name": "OXDA_RHOTO_Vanella_2023_activity",
- "input_hash": "e04669b48a71ccdeab4a74cf0af480f09294a40ce2340211f44a3ae7774f2a1f",
+ "input_hash": "3fbba469d17e6e852bf9843ac2fad0c754248e0f9af6d29d4e529afa646b34e3",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

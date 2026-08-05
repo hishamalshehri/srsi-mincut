@@ -1,6 +1,6 @@
 {
  "name": "GFP_AEQVI_Sarkisyan_2016",
- "input_hash": "7872731afa4e9235097aab5d7b6cb12fab7c114a0af7a9a56bb7c46c9c82865e",
+ "input_hash": "7728da935da437605a694c698b99d7f4688773a94a8474e37d65577fc739a3b1",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

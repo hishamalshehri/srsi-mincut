@@ -1,6 +1,6 @@
 {
  "name": "BLAT_ECOLX_Firnberg_2014",
- "input_hash": "0a04f618ae145a1bfff36e8136ce49fb95a8157647f6d81800b0730810308cfa",
+ "input_hash": "1532ef6be2077bcefe603a670af7987182d65917d41d3fd049d2fae39231ee53",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

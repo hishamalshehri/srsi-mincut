@@ -1,6 +1,6 @@
 {
  "name": "ANCSZ_Hobbs_2022",
- "input_hash": "e8b9a8e12946623aa95a037f1305d4b858cdf2f474f018543e1738ab1b817fb6",
+ "input_hash": "de175f2b90e09d15bf682ecdf73614e3c86ff2a5da54a4bb9103c67caba3a863",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

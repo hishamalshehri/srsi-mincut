@@ -1,6 +1,6 @@
 {
  "name": "PPARG_HUMAN_Majithia_2016",
- "input_hash": "9839e1ca465c72d83f103a7d94298da4b4210449fd57c81b08b1c9e253c1bb80",
+ "input_hash": "bf5fb641c27250d8900dcc9c47199c612fc43128e20d977bec52738f27a345e5",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

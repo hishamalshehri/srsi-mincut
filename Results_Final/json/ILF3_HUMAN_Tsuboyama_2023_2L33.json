@@ -1,6 +1,6 @@
 {
  "name": "ILF3_HUMAN_Tsuboyama_2023_2L33",
- "input_hash": "a023a822901d6580c64db6be6a4c2ecf725b1bade51715f0937f6629b4e183b0",
+ "input_hash": "1097dc9344ee55a58e5fb006d0562eed1200c219f542a126bf4151eb57fbfad9",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

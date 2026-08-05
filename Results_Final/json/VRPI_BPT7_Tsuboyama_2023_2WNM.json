@@ -1,6 +1,6 @@
 {
  "name": "VRPI_BPT7_Tsuboyama_2023_2WNM",
- "input_hash": "f37067346a58f2535c3d96a65577a56de7e39c057347a52fd2da5510c91d294a",
+ "input_hash": "192be92690bd4521cf5ffc22445e7e0e2e788e2be39b3bfeda89fe6a9588892d",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

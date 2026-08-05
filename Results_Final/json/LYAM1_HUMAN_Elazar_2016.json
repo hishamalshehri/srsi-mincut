@@ -1,6 +1,6 @@
 {
  "name": "LYAM1_HUMAN_Elazar_2016",
- "input_hash": "026c7129cf48e7db1b304c216f6c8c3d17a6be4d8e15b6b7ca8d5617941bdeb3",
+ "input_hash": "bd097ffe4cbd91569ed13f4fe60b9079027108c84acfaab22be90ae61f91660e",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {},

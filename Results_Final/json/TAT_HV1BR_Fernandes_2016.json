@@ -1,6 +1,6 @@
 {
  "name": "TAT_HV1BR_Fernandes_2016",
- "input_hash": "f4b44401ab3ae21c024a47bae2ca5547b0fe854302e8b337c3820d1fcb97575f",
+ "input_hash": "26bd39692ea596392d024df53db8cf6efc593c7df8624b88ec35233462c10cc1",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

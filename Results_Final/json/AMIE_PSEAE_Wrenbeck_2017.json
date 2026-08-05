@@ -1,6 +1,6 @@
 {
  "name": "AMIE_PSEAE_Wrenbeck_2017",
- "input_hash": "aacf2614b79be5aec52db688044050261a19d4837a8ba8c94cea52122da73463",
+ "input_hash": "3f933ee8bc2f6e48b4fd951cb57221ad9af790d39e12c4722078c3059a0fbca6",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

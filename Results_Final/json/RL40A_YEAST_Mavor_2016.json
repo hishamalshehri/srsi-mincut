@@ -1,6 +1,6 @@
 {
  "name": "RL40A_YEAST_Mavor_2016",
- "input_hash": "48caf3cd61fbf2638034a413eeca81c4e60f37f3e212a89f1b4f27423d9c8708",
+ "input_hash": "dce792ce4bfd2cc1f2eea86eebbf0d925c6ae4979521cfff6753cb4ee3bf41b8",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {},

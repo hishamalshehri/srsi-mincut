@@ -1,6 +1,6 @@
 {
  "name": "TPMT_HUMAN_Matreyek_2018",
- "input_hash": "5e038cafde777a25345f8985e1cac860053fdbb4add90f8aa89bfdc527a5f606",
+ "input_hash": "d5e7d272377c6e0933873bcec0f4fe08743f4d65654448638bbe2803bea1770e",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

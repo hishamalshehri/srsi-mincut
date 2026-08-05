@@ -1,6 +1,6 @@
 {
  "name": "UBC9_HUMAN_Weile_2017",
- "input_hash": "3d320cdb3f9a60d2d53d60612ec926e6af4d42ad7c4fa304fac12188082a438e",
+ "input_hash": "9c45677c3299d2b3d0a70979d659fa2fdca7d695ffa3ffc0b626280c6c7f3a5d",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

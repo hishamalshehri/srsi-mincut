@@ -1,6 +1,6 @@
 {
  "name": "NRAM_I33A0_Jiang_2016",
- "input_hash": "37c574340857a06d9a18e7ee60d1cdb992141b2f7ca05ad957a7eca38e5733a3",
+ "input_hash": "4a30e6d83b464487a2861253496184fe784232d5ca40baa136ac0ce5893c7edd",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

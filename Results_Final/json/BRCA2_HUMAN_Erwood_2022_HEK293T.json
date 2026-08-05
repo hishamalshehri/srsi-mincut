@@ -1,6 +1,6 @@
 {
  "name": "BRCA2_HUMAN_Erwood_2022_HEK293T",
- "input_hash": "b23c7f9fca916b22a7b0a003a68959627e42bc88ac7ad69ea344d76bd2051678",
+ "input_hash": "e2a52580719cd73291133c22a47f57ce2ee7b1bdc65e51aa76e3ed1b9077785f",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

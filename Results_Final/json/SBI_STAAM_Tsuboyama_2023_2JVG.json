@@ -1,6 +1,6 @@
 {
  "name": "SBI_STAAM_Tsuboyama_2023_2JVG",
- "input_hash": "467d7511d8eb7c58832759107ead4169a10591f6eec5b9b30549f03cae3763d3",
+ "input_hash": "c99ed971a6ccf5bd3a25488e4d6098002a6ae497e3cac56d8e2eb295232dc631",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

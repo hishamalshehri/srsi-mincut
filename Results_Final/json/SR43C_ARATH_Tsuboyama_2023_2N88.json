@@ -1,6 +1,6 @@
 {
  "name": "SR43C_ARATH_Tsuboyama_2023_2N88",
- "input_hash": "b37113a573c4282a66fe5208a6ae1eaf68182c9256b9c7adca7070dae2574800",
+ "input_hash": "8835cb29330b3dfa5d63f45342193f44da047b7b902f14b6eb68d028e3db7988",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

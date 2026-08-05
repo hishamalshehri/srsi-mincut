@@ -1,6 +1,6 @@
 {
  "name": "RAF1_HUMAN_Zinkus-Boltz_2019",
- "input_hash": "601878846455a05e4d25453ab561f9132418be5474637ec091cc94c238c93b14",
+ "input_hash": "e9b60e86142bfec7be022a6b8e3eccdf2908e7606f692fb8b926c3ee9ec9392a",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

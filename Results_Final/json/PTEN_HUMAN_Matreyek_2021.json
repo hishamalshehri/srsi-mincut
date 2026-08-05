@@ -1,6 +1,6 @@
 {
  "name": "PTEN_HUMAN_Matreyek_2021",
- "input_hash": "7625651d4c56f59fe9395e31f47781a0667313588c05b66fc173d171a74ae0d7",
+ "input_hash": "1ce7a61f196919fe87e6500a69f1bf2dcc1a6e375e0a7973f051a5d8c2d305b6",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

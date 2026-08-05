@@ -1,6 +1,6 @@
 {
  "name": "Q59976_STRSQ_Romero_2015",
- "input_hash": "b0f71560c48ca800c5a268d357a1b038aaf5703dad9b788c323b0ddd554c7c3b",
+ "input_hash": "0c3c996bc58d37023aed229fcc3516353818fa47756dcfe5d771c6866161a0b5",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {
@@ -45,10 +45,10 @@
    "heur_survives": true
   },
   "betweenness": {
-   "ref_given_heur": -0.5368231309058146,
-   "ref_floor": 0.08716879053524167,
-   "heur_given_ref": -0.052543409660718375,
-   "heur_floor": 0.08950753903883964,
+   "ref_given_heur": -0.5368130300030585,
+   "ref_floor": 0.0870289852395113,
+   "heur_given_ref": -0.052572124749317176,
+   "heur_floor": 0.0895005129541401,
    "ref_survives": true,
    "heur_survives": false
   },
@@ -212,19 +212,19 @@
   },
   "betweenness": {
    "better": "smaller",
-   "rho": -0.42989760600543964,
+   "rho": -0.4299149198469129,
    "auroc": 0.7415113406692118,
-   "auroc_floor": 0.058996743768246096,
-   "partial_degree": -0.021091822336952455,
-   "floor_degree": 0.08765450254442847,
-   "partial_burial": -0.07905893882237981,
-   "floor_burial": 0.08964525922638678,
-   "partial_wcn": -0.13212303816821191,
-   "floor_wcn": 0.0953103183383984,
-   "partial_min-cut": -0.052543409660718375,
-   "floor_min-cut": 0.08950753903883964,
-   "partial_dist-to-site": -0.19291717650596044,
-   "floor_dist-to-site": 0.0893989823304664
+   "auroc_floor": 0.058975409836065584,
+   "partial_degree": -0.021121447736132493,
+   "floor_degree": 0.08767471823802697,
+   "partial_burial": -0.07909536484542,
+   "floor_burial": 0.08967630045092224,
+   "partial_wcn": -0.13215534858100597,
+   "floor_wcn": 0.0953655298753187,
+   "partial_min-cut": -0.052572124749317176,
+   "floor_min-cut": 0.0895005129541401,
+   "partial_dist-to-site": -0.19294418721613366,
+   "floor_dist-to-site": 0.08934935018482953
   },
   "closeness": {
    "better": "smaller",

@@ -1,6 +1,6 @@
 {
  "name": "POLG_PESV_Tsuboyama_2023_2MXD",
- "input_hash": "afd59f70d9f70cbb1b3bc50aa9f97f7ad0067f56f7bfcad05346f3b2f52b0aaa",
+ "input_hash": "67a6dce9bece7434109b9a15a3b8ba33427746e8030b6ec058e4aa27501fc0a5",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

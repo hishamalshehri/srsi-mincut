@@ -1,6 +1,6 @@
 {
  "name": "A0A2Z5U3Z0_9INFA_Doud_2016",
- "input_hash": "c63eea2a976950270e7d94ec4c40b7fd5a48ee762b5249356181bac23bdffead",
+ "input_hash": "4ee22fc4e3794b9e3479d7051f054697ecf5bec10bef27331d98f02898a33d8f",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {
@@ -45,10 +45,10 @@
    "heur_survives": false
   },
   "betweenness": {
-   "ref_given_heur": -0.3665298261362823,
-   "ref_floor": 0.08379625639883143,
-   "heur_given_ref": -0.1468052028359263,
-   "heur_floor": 0.08522158656297252,
+   "ref_given_heur": -0.36652347362953414,
+   "ref_floor": 0.08377340483269724,
+   "heur_given_ref": -0.14682363569312526,
+   "heur_floor": 0.08518213291993662,
    "ref_survives": true,
    "heur_survives": true
   },
@@ -204,19 +204,19 @@
   },
   "betweenness": {
    "better": "smaller",
-   "rho": -0.33728853678626697,
+   "rho": -0.3373028709770674,
    "auroc": 0.6290445904146248,
-   "auroc_floor": 0.05552601397143155,
-   "partial_degree": -0.07433987815229103,
-   "floor_degree": 0.08500506932420186,
-   "partial_burial": -0.15608394368206016,
-   "floor_burial": 0.0831489344872942,
-   "partial_wcn": -0.18074667667130304,
-   "floor_wcn": 0.08584101247240483,
-   "partial_min-cut": -0.1468052028359263,
-   "floor_min-cut": 0.08522158656297252,
-   "partial_dist-to-site": -0.30489533115154427,
-   "floor_dist-to-site": 0.08081822153989617
+   "auroc_floor": 0.05550950543912694,
+   "partial_degree": -0.07435999688212147,
+   "floor_degree": 0.08499507083453813,
+   "partial_burial": -0.15610246022486704,
+   "floor_burial": 0.08313563298921,
+   "partial_wcn": -0.18076462505975954,
+   "floor_wcn": 0.0858251526814221,
+   "partial_min-cut": -0.14682363569312526,
+   "floor_min-cut": 0.08518213291993662,
+   "partial_dist-to-site": -0.3049103686391113,
+   "floor_dist-to-site": 0.08082578897369033
   },
   "closeness": {
    "better": "smaller",

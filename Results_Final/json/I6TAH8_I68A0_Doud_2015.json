@@ -1,6 +1,6 @@
 {
  "name": "I6TAH8_I68A0_Doud_2015",
- "input_hash": "714ca66cf5b15dc8abd8bdb18f1d0c792a8ffba3bfd24b966351bd1b09e58479",
+ "input_hash": "367716b67e4b96812fc1ee3ec8b2f95342ebc01b08235b91bc8eb2fe7154f4f5",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

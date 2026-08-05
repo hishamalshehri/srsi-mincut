@@ -1,6 +1,6 @@
 {
  "name": "TRPC_SACS2_Chan_2017",
- "input_hash": "1e395679c485b33a31d129d9833f6ff8b5b21900ab23263d2df289ca1b92cd20",
+ "input_hash": "836cb412893c7c21aa6d7855ab8146bfae35a13e1349e50da539889135412a8a",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

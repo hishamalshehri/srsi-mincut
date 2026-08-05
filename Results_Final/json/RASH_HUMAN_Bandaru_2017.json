@@ -1,6 +1,6 @@
 {
  "name": "RASH_HUMAN_Bandaru_2017",
- "input_hash": "3f7f88a903e9866353d08c70c20fb2a903c0dc346153854f1b8f4ef11d7870b1",
+ "input_hash": "21c46befdbc01ec2a893375efdabe331ddac13833aa61592aebf1b11500f21a1",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

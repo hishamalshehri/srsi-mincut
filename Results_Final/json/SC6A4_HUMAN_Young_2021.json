@@ -1,6 +1,6 @@
 {
  "name": "SC6A4_HUMAN_Young_2021",
- "input_hash": "f49e97ef7c68650d520ea81fd68cfd200dde3e6343c21e2dac8a4c6b4bea74ee",
+ "input_hash": "b952d6fb7a488a8ffbc6918731bfd7cbb42a700e2b3c582325048f6896ec7351",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

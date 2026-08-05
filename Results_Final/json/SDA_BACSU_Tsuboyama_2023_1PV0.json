@@ -1,6 +1,6 @@
 {
  "name": "SDA_BACSU_Tsuboyama_2023_1PV0",
- "input_hash": "bcfdae6ce82987c1afce11eedf90da5af346bea985ebec9864c4f5278f9c2d86",
+ "input_hash": "1805f45b65576405671d9700782b26f63f657ad7ae7f4aa35ae0b6ce585ac7a3",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

@@ -1,6 +1,6 @@
 {
  "name": "VKOR1_HUMAN_Chiasson_2020_abundance",
- "input_hash": "1fb824cc34db51fcf092ff6b1a8d48b56dc22310fc3fcfed98225c8b17f5b992",
+ "input_hash": "acf9235952446ff647ebf737627a2bdfb10a5554267f656ac0e97606dd8c2c12",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

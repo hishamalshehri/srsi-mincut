@@ -1,6 +1,6 @@
 {
  "name": "SPIKE_SARS2_Starr_2020_binding",
- "input_hash": "49b7101bac9e956c4ff2a650f0e2d6c30058863ae3362697f86422899073ad14",
+ "input_hash": "69a381a0a8dc9497b0254d9726597ef84b997a71a50fe591fe62d6292ab3497a",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

@@ -1,6 +1,6 @@
 {
  "name": "SRBS1_HUMAN_Tsuboyama_2023_2O2W",
- "input_hash": "ca1fd89f9fb4657590420533f1b48f69c605de085f8c0fe24828e68e26b7cf62",
+ "input_hash": "140a11796eca212bc327edb2caf0095eb201d78f9c794d5e6e54d241657f384c",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

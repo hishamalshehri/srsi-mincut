@@ -1,6 +1,6 @@
 {
  "name": "HXK4_HUMAN_Gersing_2022_activity",
- "input_hash": "edca8a7cc07fe027f679bc93892837882a68e522a1a8c0671285ce04c0a930dd",
+ "input_hash": "ab62a3afe799a6c32e045dcd313c1c8c2b78817b5438e256f984512ab4db6bab",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

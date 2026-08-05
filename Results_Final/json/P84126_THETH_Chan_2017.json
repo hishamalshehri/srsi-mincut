@@ -1,6 +1,6 @@
 {
  "name": "P84126_THETH_Chan_2017",
- "input_hash": "798a0695eeb15f4e36d896721fa027cf2f1bc0e58c8614331a73338b1cc43c3b",
+ "input_hash": "d99ef62fce4b81278f7799e6b2757b3ef82c95bba35b1ca891a5010274c1ba3e",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

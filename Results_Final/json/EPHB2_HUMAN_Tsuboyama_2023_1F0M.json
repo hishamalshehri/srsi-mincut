@@ -1,6 +1,6 @@
 {
  "name": "EPHB2_HUMAN_Tsuboyama_2023_1F0M",
- "input_hash": "dc4b2be5d0d56cc14096d60532ce9304be772876bdf001f426b99b6bb9e731df",
+ "input_hash": "5da9912244889b8fe9836421751194ca09ea5c90f85a777f8abc628731de0a5f",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

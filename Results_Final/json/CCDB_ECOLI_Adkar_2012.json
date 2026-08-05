@@ -1,6 +1,6 @@
 {
  "name": "CCDB_ECOLI_Adkar_2012",
- "input_hash": "fb3d56d337d41e92075388b889c96c42ba4ee5f57c02253e216ade8f449ddfa2",
+ "input_hash": "532512b148998ba584170c100d3b217e11474d140097640c5662de67970d5b35",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

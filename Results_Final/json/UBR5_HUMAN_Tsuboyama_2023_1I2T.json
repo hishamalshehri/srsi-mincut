@@ -1,6 +1,6 @@
 {
  "name": "UBR5_HUMAN_Tsuboyama_2023_1I2T",
- "input_hash": "69808b64ce365c6885decdba9786f36b8e109af57232ba42d8e5beae86f338f7",
+ "input_hash": "79833f54af799de83f65c54610839140b428ac682e19536eaa50c9bf24ff3164",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

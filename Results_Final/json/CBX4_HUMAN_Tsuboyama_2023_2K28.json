@@ -1,6 +1,6 @@
 {
  "name": "CBX4_HUMAN_Tsuboyama_2023_2K28",
- "input_hash": "aec0ee95dedacd1dd13b00e6fe74f3ec0c4db32ac681921a49bc88ace4dc1121",
+ "input_hash": "9328c5b9397e1f06f8072d8380713dd7ef776f458dfc0ae7fd12c7c1f90fb0c1",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

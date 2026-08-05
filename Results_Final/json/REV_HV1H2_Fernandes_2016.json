@@ -1,6 +1,6 @@
 {
  "name": "REV_HV1H2_Fernandes_2016",
- "input_hash": "a00a58adf5a113abf4e826e6cdcfcd03d43281330f4d19037282a6248baec848",
+ "input_hash": "84035b293d7ef898db819fcdbd9df4b6786648504d0909df5c9ab8c31ae1c190",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

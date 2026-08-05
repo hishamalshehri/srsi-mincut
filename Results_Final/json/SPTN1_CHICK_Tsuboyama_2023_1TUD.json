@@ -1,6 +1,6 @@
 {
  "name": "SPTN1_CHICK_Tsuboyama_2023_1TUD",
- "input_hash": "63d5085f76c85fa5ee704aa32c37af9cbf76f9ce59c299940c1ff5446e33f3bd",
+ "input_hash": "f6a8e660d0206adfefb825681f498a8122857c0d89125d89e8963ef3225b8e28",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

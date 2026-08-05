@@ -1,6 +1,6 @@
 {
  "name": "HSP82_YEAST_Cote-Hammarlof_2020_growth-H2O2",
- "input_hash": "46c7c8363c89a49018243c06c9a8d81289d851675601bfd04bc1e49b02a5df20",
+ "input_hash": "cc03b45982e7236daa5dd28273c1e8915ce4c7a2275c52b0383ebcee16f5b346",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

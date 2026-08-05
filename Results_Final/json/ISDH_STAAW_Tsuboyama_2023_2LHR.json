@@ -1,6 +1,6 @@
 {
  "name": "ISDH_STAAW_Tsuboyama_2023_2LHR",
- "input_hash": "b0897074a800a38ac9d29a134ed66d62a28ef25dc9bbc232a0a9546e6ecd13e3",
+ "input_hash": "48734a8336fd6b6fcf8b5961a0f71aa9b6abe1a0a920ae26e2c4cddf2b617053",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

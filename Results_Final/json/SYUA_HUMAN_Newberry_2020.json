@@ -1,6 +1,6 @@
 {
  "name": "SYUA_HUMAN_Newberry_2020",
- "input_hash": "9de94f80c00af68e4d7ffb284d68d0109ccbaaf3707bc81447c108b576eeff94",
+ "input_hash": "2b7b317ded83fa94a7f4da868dfb42c9a2c61819270e0ebada8878225e061bdb",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

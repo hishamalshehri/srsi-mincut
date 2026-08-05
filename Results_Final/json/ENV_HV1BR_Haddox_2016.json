@@ -1,6 +1,6 @@
 {
  "name": "ENV_HV1BR_Haddox_2016",
- "input_hash": "45cb66ccdb806054cefc633cdc5ca11e2b58dc173572a15eb598306b6b59bbbc",
+ "input_hash": "30846d17105e96f815bc7eab24e6cc25084bad16b9fd97a2cb213524941bbadb",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

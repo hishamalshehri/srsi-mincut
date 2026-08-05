@@ -1,6 +1,6 @@
 {
  "name": "MBD11_ARATH_Tsuboyama_2023_6ACV",
- "input_hash": "355dadae23e58d6c06a04ae426db50072ede3faa0394696bec7343ddc302500d",
+ "input_hash": "1f79d0e9e61b07e924d9202e5819e2362de1f86db0f01d2779a1b87a5c7a1488",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

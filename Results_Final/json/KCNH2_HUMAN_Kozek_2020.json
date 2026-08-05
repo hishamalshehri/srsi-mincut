@@ -1,6 +1,6 @@
 {
  "name": "KCNH2_HUMAN_Kozek_2020",
- "input_hash": "6e8a84a445165ff090ef6407096d6d989f7a03557379226c3c7607ec1386ba5b",
+ "input_hash": "0cdce64e0e82880d123db62a102d162f4e3c5c0809fed5a6374372ad94077a74",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "status": "insufficient_overlap",
  "evaluable": false,

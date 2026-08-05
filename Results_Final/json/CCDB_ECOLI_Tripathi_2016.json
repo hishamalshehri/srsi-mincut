@@ -1,6 +1,6 @@
 {
  "name": "CCDB_ECOLI_Tripathi_2016",
- "input_hash": "760ee10500ac466ef41cf4327bbd162be53e4d7eda72e311c6b7d38b6befd268",
+ "input_hash": "f975fbe3708893c2b7693d4526326b3f2bc92ef4fa7c0899c43f3a518a4e3cde",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

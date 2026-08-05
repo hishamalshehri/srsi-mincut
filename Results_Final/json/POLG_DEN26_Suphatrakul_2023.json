@@ -1,6 +1,6 @@
 {
  "name": "POLG_DEN26_Suphatrakul_2023",
- "input_hash": "c7aa5db84df8bf4c1a995f40509ea88fb0fe125d70ea60521f7243a5ecfb1a01",
+ "input_hash": "543a6550b6fa200dabe72ad04d8afad7eb8de87c6fa79eedf018f73dfde6fa32",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {
@@ -45,10 +45,10 @@
    "heur_survives": false
   },
   "betweenness": {
-   "ref_given_heur": -0.3416230910216454,
-   "ref_floor": 0.07067712289873515,
-   "heur_given_ref": -0.16007956354686076,
-   "heur_floor": 0.07122779889570145,
+   "ref_given_heur": -0.34162151255990025,
+   "ref_floor": 0.07064684716200698,
+   "heur_given_ref": -0.16008187414596473,
+   "heur_floor": 0.07122595158455046,
    "ref_survives": true,
    "heur_survives": true
   },
@@ -202,19 +202,19 @@
   },
   "betweenness": {
    "better": "smaller",
-   "rho": -0.47319404137402926,
+   "rho": -0.47319566522840284,
    "auroc": 0.7330156076288642,
-   "auroc_floor": 0.0460791326605362,
-   "partial_degree": -0.15802400275455925,
-   "floor_degree": 0.07201242985548395,
-   "partial_burial": -0.12512030174279065,
-   "floor_burial": 0.06897494137846776,
-   "partial_wcn": -0.09384500443164619,
-   "floor_wcn": 0.0713001872139886,
-   "partial_min-cut": -0.16007956354686076,
-   "floor_min-cut": 0.07122779889570145,
-   "partial_dist-to-site": -0.45309274015008477,
-   "floor_dist-to-site": 0.06805501437833192
+   "auroc_floor": 0.04608731998655554,
+   "partial_degree": -0.15802605797451852,
+   "floor_degree": 0.07198739310213194,
+   "partial_burial": -0.12511947007896984,
+   "floor_burial": 0.06897045582547764,
+   "partial_wcn": -0.09384251169832074,
+   "floor_wcn": 0.07131100707919912,
+   "partial_min-cut": -0.16008187414596473,
+   "floor_min-cut": 0.07122595158455046,
+   "partial_dist-to-site": -0.45309451645461557,
+   "floor_dist-to-site": 0.06803663755443932
   },
   "closeness": {
    "better": "smaller",

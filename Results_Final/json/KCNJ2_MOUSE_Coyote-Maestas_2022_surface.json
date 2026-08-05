@@ -1,6 +1,6 @@
 {
  "name": "KCNJ2_MOUSE_Coyote-Maestas_2022_surface",
- "input_hash": "e0d31ef98799df1ad1db25471b97e27a69f176918fad8707351784b2fcda91d9",
+ "input_hash": "743b67411d4fde7f708781f7d0fc2192daa6939eeb23b60b86e3f6fb01d94f55",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

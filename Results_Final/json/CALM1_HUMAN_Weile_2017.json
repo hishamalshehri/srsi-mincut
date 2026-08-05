@@ -1,6 +1,6 @@
 {
  "name": "CALM1_HUMAN_Weile_2017",
- "input_hash": "4e0c73dd1bc2bac3b4259b24f2a9d924ad7a49b80960f9e4cacad8cafb43c526",
+ "input_hash": "30724a96e02f77328ac0bf7b8e54533a4871a2349e7caf0df04361571094cfa6",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

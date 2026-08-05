@@ -1,6 +1,6 @@
 {
  "name": "CUE1_YEAST_Tsuboyama_2023_2MYX",
- "input_hash": "6342c02b38713a544ca4cf383aa22c22202c310998b530296dd4916c585ca52c",
+ "input_hash": "3e69358a99dae02dc855f60fe83296993f36baebe09f24fc39e8ae9de9aa8c51",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

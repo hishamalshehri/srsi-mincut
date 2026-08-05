@@ -1,6 +1,6 @@
 {
  "name": "CBS_HUMAN_Sun_2020",
- "input_hash": "e0a52490571e3e7f4945e29620cc4da44f3b7b86372e5d0be431c0ec8989b06b",
+ "input_hash": "5fa3c5805ac61fa6f74ca93b3d875f349a87fc973743fe2680a0be3a3be93920",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

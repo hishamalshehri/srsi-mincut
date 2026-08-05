@@ -1,6 +1,6 @@
 {
  "name": "P53_HUMAN_Kotler_2018",
- "input_hash": "cec429845b7faa2a0941daf8467136ed7d6d458c69c14c2d49ca873209f8856a",
+ "input_hash": "5c882eea5fe0d97e5a7ec9516284ecadc7ea4ded85d4c3e83bb2e9aeccff8327",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

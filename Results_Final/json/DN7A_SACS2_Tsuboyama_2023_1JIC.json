@@ -1,6 +1,6 @@
 {
  "name": "DN7A_SACS2_Tsuboyama_2023_1JIC",
- "input_hash": "853960318b6d42750e1493da84a9a97d025aa9c31edc7944ad6a707b8c3958ba",
+ "input_hash": "6e0825d23afa7c6a56037735f22ff7370400ff7cd1f62e459807faea528f6aa6",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

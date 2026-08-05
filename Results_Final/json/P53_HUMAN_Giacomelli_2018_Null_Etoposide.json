@@ -1,6 +1,6 @@
 {
  "name": "P53_HUMAN_Giacomelli_2018_Null_Etoposide",
- "input_hash": "13f0af247e4a9534773ba445b5d6f55d8967295e8c12c2b20012e01d4193947d",
+ "input_hash": "b96026351ada926c84ff80d55769454696977925c7d7a85591250e9d747ab164",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {
@@ -45,10 +45,10 @@
    "heur_survives": true
   },
   "betweenness": {
-   "ref_given_heur": -0.5591870098206123,
-   "ref_floor": 0.10411484900531437,
-   "heur_given_ref": 0.12013152638640316,
-   "heur_floor": 0.10470841300936595,
+   "ref_given_heur": -0.5592664662634961,
+   "ref_floor": 0.10408782998042283,
+   "heur_given_ref": 0.12034467643243534,
+   "heur_floor": 0.1045171033178727,
    "ref_survives": true,
    "heur_survives": false
   },
@@ -202,19 +202,19 @@
   },
   "betweenness": {
    "better": "smaller",
-   "rho": -0.2607201047261435,
+   "rho": -0.26058190039372964,
    "auroc": 0.6734650148044258,
-   "auroc_floor": 0.06633941093969144,
-   "partial_degree": 0.17588866739931172,
-   "floor_degree": 0.10718890705718355,
-   "partial_burial": 0.09612561044032139,
-   "floor_burial": 0.10731623422569758,
-   "partial_wcn": 0.13587790290391338,
-   "floor_wcn": 0.10587294043084998,
-   "partial_min-cut": 0.12013152638640316,
-   "floor_min-cut": 0.10470841300936595,
-   "partial_dist-to-site": -0.011312508161344237,
-   "floor_dist-to-site": 0.09924021155907245
+   "auroc_floor": 0.06627318061399405,
+   "partial_degree": 0.17611305251761478,
+   "floor_degree": 0.10706026612626178,
+   "partial_burial": 0.09651686573477081,
+   "floor_burial": 0.10759982344149908,
+   "partial_wcn": 0.13600790874544263,
+   "floor_wcn": 0.10584295839630461,
+   "partial_min-cut": 0.12034467643243534,
+   "floor_min-cut": 0.1045171033178727,
+   "partial_dist-to-site": -0.011350030589962945,
+   "floor_dist-to-site": 0.09936822597259506
   },
   "closeness": {
    "better": "smaller",

@@ -1,6 +1,6 @@
 {
  "name": "IF1_ECOLI_Kelsic_2016",
- "input_hash": "8f770ebd719e22a11fc0ca7297166fc1251ff1b0dac9e1fd0967b182a08800d3",
+ "input_hash": "66e71c4c47a0b83712833948cd73831b046e32f000fefe40c444d23cf182f4d1",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

@@ -1,6 +1,6 @@
 {
  "name": "DNJA1_HUMAN_Tsuboyama_2023_2LO1",
- "input_hash": "a69039eeb3e395f0176b43b8081c2b92197ad51a7f2b921ab0e59bff3264b3a7",
+ "input_hash": "88564e9e22d3eed5bae9fa07de13602aaa831426c902bd1c89a646a5ac49b19f",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

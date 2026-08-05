@@ -1,6 +1,6 @@
 {
  "name": "S22A1_HUMAN_Yee_2023_abundance",
- "input_hash": "dd9fdde5edff157595c614c2bcb8b587646107825f4859764594cccf99d53a08",
+ "input_hash": "a48fef39776a6c4e946a98072ac778eece2f996d6c2d6afb772f82237bc82257",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

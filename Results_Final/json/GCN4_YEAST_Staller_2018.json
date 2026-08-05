@@ -1,6 +1,6 @@
 {
  "name": "GCN4_YEAST_Staller_2018",
- "input_hash": "0022ba723520d9ecfc33bee04dffa6bde08381029d82606931e3ea317a84732a",
+ "input_hash": "ae36a649611ccb707ff3b706759e3aed574d89e838206d22a47e56ed0caee2be",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {},

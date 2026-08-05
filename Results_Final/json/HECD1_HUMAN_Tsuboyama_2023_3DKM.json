@@ -1,6 +1,6 @@
 {
  "name": "HECD1_HUMAN_Tsuboyama_2023_3DKM",
- "input_hash": "bea96812a2f8c042156d97f1e8e19cfde8bc71702e74165d959be616cc075edf",
+ "input_hash": "d7fb1ca7a60e13fc44cb7a54c42f1c5b2277fcf333b612a3e67d6ebcdd1c193c",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

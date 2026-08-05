@@ -1,6 +1,6 @@
 {
  "name": "BLAT_ECOLX_Jacquier_2013",
- "input_hash": "32c48ead9f47263ea037e5061a5f5d034a738942848023c2dee45f329575ac74",
+ "input_hash": "6beb82d3fc71dfe5ec6ec617a54eb99edc6fcfbb18e96a8dcae7efcfede14fc0",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

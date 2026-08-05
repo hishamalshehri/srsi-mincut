@@ -1,6 +1,6 @@
 {
  "name": "DYR_ECOLI_Nguyen_2023",
- "input_hash": "5a84dae025fef28e9692b853e99b0e01cef027ccaa74293dd2aa76a1f2f7d2dd",
+ "input_hash": "0ba153aa54aa4701d52534517cf5a3b61993204486a4562c41368464c38f2329",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

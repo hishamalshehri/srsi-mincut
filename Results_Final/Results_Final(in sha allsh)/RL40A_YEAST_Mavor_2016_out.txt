@@ -1,0 +1,55 @@
+[1/5] start RL40A_YEAST_Mavor_2016  structure=C:\Users\alshe\projects\helloworld\SRSI\Results_Final\cache\proteingym_af2\ProteinGym_AF2_structures\RL40A_YEAST.pdb
+tier=fallback structure_source=proteingym-af2 site_source=uniprot-fallback ligand=-
+[2/5] graph built: 128 nodes   [+0.0s, total 0.0s]
+chain=A
+[3/5] contacts: 128 nodes 398 edges, calling C:\Users\alshe\projects\helloworld\SRSI\mincut.exe   [+0.0s, total 0.0s]
+[4/5] min-cut returned   [+0.1s, total 0.1s]
+burial atoms: protein (1018 of 1018 heavy atoms on chain)
+centrality: betweenness done   [+0.1s, total 0.1s]
+C:\Users\alshe\projects\helloworld\SRSI\srsi.py:1869: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  rho, pval = spearmanr([score[i] for i in keep], ty)
+nodes=128 edges=398 scored=75
+spearman rho=nan p=nan
+min-cut == degree for 6.7% of scored residues
+per-residue features -> Results_Final\json\RL40A_YEAST_Mavor_2016_residues.csv
+[5/5] scoring panel   [+0.0s, total 0.2s]
+
+--- heuristic panel (n=75, 19 damaging) ---
+'better' = which direction of rho means the heuristic is working (signed, not magnitude).
+auroc reads the opposite way: 'smaller' rho -> auroc above 0.500; 'bigger' rho -> below.
+floors are per-heuristic 95th pct of 1000 permutations; * and + mark exceedance.
+one partial column per control in CONTROLS; a heuristic is n/a in its own column.
+
+heuristic         better     rho    auroc  a-floor  partial|degree    floor  partial|burial    floor     partial|wcn    floor partial|min-cut    floorpartial|dist-to-site    floor
+C:\Users\alshe\projects\helloworld\SRSI\srsi.py:2020: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  rho_ = spearmanr(v, ty)[0]
+min-cut          smaller    +nan   0.500     0.000       collinear      n/a       collinear      n/a       collinear      n/a             n/a      n/a       collinear      n/a
+degree           smaller  -0.019   0.498     0.151             n/a      n/a         -0.012     0.222         -0.080     0.233       collinear      n/a         -0.098     0.225
+wcn              smaller  +0.033   0.474     0.152         +0.085     0.229         +0.149     0.236             n/a      n/a       collinear      n/a         +0.024     0.217
+burial(atoms)    smaller  -0.015   0.520     0.157         +0.003     0.223             n/a      n/a         -0.146     0.231       collinear      n/a         -0.057     0.228
+dist-to-site      bigger  +0.522   0.212+    0.149         +0.528*    0.231         +0.524*    0.238         +0.521*    0.221       collinear      n/a             n/a      n/a
+hops-to-site      bigger  +0.420   0.231+    0.142         +0.420*    0.233         +0.420*    0.228         +0.425*    0.221       collinear      n/a         -0.069     0.249
+betweenness      smaller  -0.457   0.757+    0.140         -0.518*    0.233         -0.504*    0.228         -0.515*    0.228       collinear      n/a         -0.247*    0.223
+closeness        smaller  -0.437   0.781+    0.152         -0.454*    0.231         -0.461*    0.230         -0.477*    0.223       collinear      n/a         -0.070     0.233
+pagerank         smaller  -0.094   0.547     0.154         -0.415*    0.236         -0.155     0.232         -0.198     0.242       collinear      n/a         -0.127     0.227
+cut-deficit       bigger  -0.019   0.498     0.150       collinear      n/a         -0.012     0.222         -0.080     0.233       collinear      n/a         -0.098     0.225
+rel-cut-deficit   bigger  -0.019   0.498     0.141       collinear      n/a         -0.012     0.222         -0.080     0.233       collinear      n/a         -0.098     0.225
+RANDOM(20 seeds)     n/a  -0.004   0.519     0.152         -0.003*    0.230         -0.003*    0.230         -0.004*    0.230           +nan       nan         -0.027     0.227
+  RANDOM exceedance rates over 20 seeds -- expect ~0.05; auroc 0.05, degree 0.15, burial 0.15, wcn 0.15, min-cut nan, dist-to-site 0.10   (* marks a rate above 0.10, i.e. a suspect run)
+
+--- nested: does min-cut add to a model already holding degree, burial(atoms), wcn, dist-to-site? ---
+R2 baseline 0.3248 -> with min-cut 0.3248   delta_R2 0.0000  (floor 0.0000, 1000 permutations of min-cut only)
+
+--- head-to-head vs min-cut (each pair conditioned on the other; * = beats its own floor) ---
+heuristic              min-cut|heur    floor   heur|min-cut    floor   verdict
+degree                    collinear               collinear
+wcn                       collinear               collinear
+burial(atoms)             collinear               collinear
+dist-to-site              collinear               collinear
+hops-to-site              collinear               collinear
+betweenness               collinear               collinear
+closeness                 collinear               collinear
+pagerank                  collinear               collinear
+cut-deficit               collinear               collinear
+rel-cut-deficit           collinear               collinear
+[done]   [+0.5s, total 0.6s]

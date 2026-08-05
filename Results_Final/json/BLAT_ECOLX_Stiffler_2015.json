@@ -1,6 +1,6 @@
 {
  "name": "BLAT_ECOLX_Stiffler_2015",
- "input_hash": "ef7759c189a4993b1e77f46e348002643aba963f232031850a08736f63f4fe3a",
+ "input_hash": "2b8fb02d085d35022da497c0adb721c95418177e6781b7100e9aa4ee6129dbc8",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

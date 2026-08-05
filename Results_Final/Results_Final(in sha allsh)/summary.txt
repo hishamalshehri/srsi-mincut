@@ -1,0 +1,300 @@
+batch  2026-08-05 11:34
+threshold=4.5A seq_sep=2 damaging_pct=0.25 burial_r=10.0A controls=['degree', 'burial(atoms)', 'wcn', 'min-cut', 'dist-to-site'] floor_seeds=1000
+
+A0A140D2T1_ZIKV_Sourisseau_2019              OK            
+A0A192B1T2_9HIV1_Haddox_2018                 OK            
+A0A1I9GEU1_NEIME_Kennouche_2019              OK            
+A0A247D711_LISMN_Stadelmann_2021             OK            
+A0A2Z5U3Z0_9INFA_Doud_2016                   OK            
+A0A2Z5U3Z0_9INFA_Wu_2014                     OK            
+A4_HUMAN_Seuma_2022                          OK            
+A4D664_9INFA_Soh_2019                        OK            
+A4GRB6_PSEAI_Chen_2020                       OK            
+AACC1_PSEAI_Dandage_2018                     OK            
+ACE2_HUMAN_Chan_2020                         OK            
+ADRB2_HUMAN_Jones_2020                       OK            
+AICDA_HUMAN_Gajula_2014_3cycles              OK            
+AMFR_HUMAN_Tsuboyama_2023_4G3O               OK            
+AMIE_PSEAE_Wrenbeck_2017                     OK            
+ANCSZ_Hobbs_2022                             OK            
+ARGR_ECOLI_Tsuboyama_2023_1AOY               OK            
+B2L11_HUMAN_Dutta_2010_binding-Mcl-1         OK            
+BBC1_YEAST_Tsuboyama_2023_1TG0               OK            
+BCHB_CHLTE_Tsuboyama_2023_2KRU               OK            
+BLAT_ECOLX_Deng_2012                         OK            
+BLAT_ECOLX_Firnberg_2014                     OK            
+BLAT_ECOLX_Jacquier_2013                     OK            
+BLAT_ECOLX_Stiffler_2015                     OK            
+BRCA1_HUMAN_Findlay_2018                     OK            
+BRCA2_HUMAN_Erwood_2022_HEK293T              OK            
+C6KNH7_9INFA_Lee_2018                        OK            
+CALM1_HUMAN_Weile_2017                       OK            
+CAPSD_AAV2S_Sinai_2021                       OK            
+CAR11_HUMAN_Meitlis_2020_gof                 OK            
+CAR11_HUMAN_Meitlis_2020_lof                 OK            
+CAS9_STRP1_Spencer_2017_positive             OK            
+CASP3_HUMAN_Roychowdhury_2020                OK            
+CASP7_HUMAN_Roychowdhury_2020                OK            
+CATR_CHLRE_Tsuboyama_2023_2AMI               OK            
+CBPA2_HUMAN_Tsuboyama_2023_1O6X              OK            
+CBS_HUMAN_Sun_2020                           OK            
+CBX4_HUMAN_Tsuboyama_2023_2K28               OK            
+CCDB_ECOLI_Adkar_2012                        OK            
+CCDB_ECOLI_Tripathi_2016                     OK            
+CCR5_HUMAN_Gill_2023                         OK            
+CD19_HUMAN_Klesmith_2019_FMC_singles         OK            
+CP2C9_HUMAN_Amorosi_2021_abundance           OK            
+CP2C9_HUMAN_Amorosi_2021_activity            OK            
+CSN4_MOUSE_Tsuboyama_2023_1UFM               OK            
+CUE1_YEAST_Tsuboyama_2023_2MYX               OK            
+D7PM05_CLYGR_Somermeyer_2022                 OK            
+DLG4_HUMAN_Faure_2021                        OK            
+DLG4_RAT_McLaughlin_2012                     OK            
+DN7A_SACS2_Tsuboyama_2023_1JIC               OK            
+DNJA1_HUMAN_Tsuboyama_2023_2LO1              OK            
+DOCK1_MOUSE_Tsuboyama_2023_2M0Y              OK            
+DYR_ECOLI_Nguyen_2023                        OK            
+DYR_ECOLI_Thompson_2019                      OK            
+ENV_HV1B9_DuenasDecamp_2016                  OK            
+ENV_HV1BR_Haddox_2016                        OK            
+ENVZ_ECOLI_Ghose_2023                        OK            
+EPHB2_HUMAN_Tsuboyama_2023_1F0M              OK            
+ERBB2_HUMAN_Elazar_2016                      OK            
+ESTA_BACSU_Nutschel_2020                     OK            
+F7YBW8_MESOW_Aakre_2015                      OK            
+F7YBW8_MESOW_Ding_2023                       OK            
+FECA_ECOLI_Tsuboyama_2023_2D1U               OK            
+FKBP3_HUMAN_Tsuboyama_2023_2KFV              OK            
+GAL4_YEAST_Kitzman_2015                      OK            
+GCN4_YEAST_Staller_2018                      OK            
+GDIA_HUMAN_Silverstein_2021                  OK            
+GFP_AEQVI_Sarkisyan_2016                     OK            
+GLPA_HUMAN_Elazar_2016                       OK            
+GRB2_HUMAN_Faure_2021                        OK            
+HCP_LAMBD_Tsuboyama_2023_2L6Q                OK            
+HECD1_HUMAN_Tsuboyama_2023_3DKM              OK            
+HEM3_HUMAN_Loggerenberg_2023                 OK            
+HIS7_YEAST_Pokusaeva_2019                    OK            
+HMDH_HUMAN_Jiang_2019                        OK            
+HSP82_YEAST_Cote-Hammarlof_2020_growth-H2O2  OK            
+HSP82_YEAST_Flynn_2019                       OK            
+HSP82_YEAST_Mishra_2016                      OK            
+HXK4_HUMAN_Gersing_2022_activity             OK            
+HXK4_HUMAN_Gersing_2023_abundance            OK            
+I6TAH8_I68A0_Doud_2015                       OK            
+IF1_ECOLI_Kelsic_2016                        OK            
+ILF3_HUMAN_Tsuboyama_2023_2L33               OK            
+ISDH_STAAW_Tsuboyama_2023_2LHR               OK            
+KCNE1_HUMAN_Muhammad_2023_expression         OK            
+KCNE1_HUMAN_Muhammad_2023_function           OK            
+KCNH2_HUMAN_Kozek_2020                       OK            
+KCNJ2_MOUSE_Coyote-Maestas_2022_function     OK            
+KCNJ2_MOUSE_Coyote-Maestas_2022_surface      OK            
+KKA2_KLEPN_Melnikov_2014                     OK            
+LGK_LIPST_Klesmith_2015                      OK            
+LYAM1_HUMAN_Elazar_2016                      OK            
+MAFG_MOUSE_Tsuboyama_2023_1K1V               OK            
+MBD11_ARATH_Tsuboyama_2023_6ACV              OK            
+MET_HUMAN_Estevam_2023                       OK            
+MK01_HUMAN_Brenan_2016                       OK            
+MLAC_ECOLI_MacRae_2023                       OK            
+MSH2_HUMAN_Jia_2020                          OK            
+MTH3_HAEAE_RockahShmuel_2015                 OK            
+MTHR_HUMAN_Weile_2021                        OK            
+MYO3_YEAST_Tsuboyama_2023_2BTT               OK            
+NCAP_I34A1_Doud_2015                         OK            
+NKX31_HUMAN_Tsuboyama_2023_2L9R              OK            
+NPC1_HUMAN_Erwood_2022_HEK293T               OK            
+NPC1_HUMAN_Erwood_2022_RPE1                  OK            
+NRAM_I33A0_Jiang_2016                        OK            
+NUD15_HUMAN_Suiter_2020                      OK            
+NUSA_ECOLI_Tsuboyama_2023_1WCL               OK            
+NUSG_MYCTU_Tsuboyama_2023_2MI6               OK            
+OBSCN_HUMAN_Tsuboyama_2023_1V1C              OK            
+ODP2_GEOSE_Tsuboyama_2023_1W4G               OK            
+OPSD_HUMAN_Wan_2019                          OK            
+OTC_HUMAN_Lo_2023                            OK            
+OTU7A_HUMAN_Tsuboyama_2023_2L2D              OK            
+OXDA_RHOTO_Vanella_2023_activity             OK            
+OXDA_RHOTO_Vanella_2023_expression           OK            
+P53_HUMAN_Giacomelli_2018_Null_Etoposide     OK            
+P53_HUMAN_Giacomelli_2018_Null_Nutlin        OK            
+P53_HUMAN_Giacomelli_2018_WT_Nutlin          OK            
+P53_HUMAN_Kotler_2018                        OK            
+P84126_THETH_Chan_2017                       OK            
+PA_I34A1_Wu_2015                             OK            
+PABP_YEAST_Melamed_2013                      OK            
+PAI1_HUMAN_Huttinger_2021                    OK            
+PHOT_CHLRE_Chen_2023                         OK            
+PIN1_HUMAN_Tsuboyama_2023_1I6C               OK            
+PITX2_HUMAN_Tsuboyama_2023_2L7M              OK            
+PKN1_HUMAN_Tsuboyama_2023_1URF               OK            
+POLG_CXB3N_Mattenberger_2021                 OK            
+POLG_DEN26_Suphatrakul_2023                  OK            
+POLG_HCVJF_Qi_2014                           OK            
+POLG_PESV_Tsuboyama_2023_2MXD                OK            
+PPARG_HUMAN_Majithia_2016                    OK            
+PPM1D_HUMAN_Miller_2022                      OK            
+PR40A_HUMAN_Tsuboyama_2023_1UZC              OK            
+PRKN_HUMAN_Clausen_2023                      OK            
+PSAE_PICP2_Tsuboyama_2023_1PSE               OK            
+PTEN_HUMAN_Matreyek_2021                     OK            
+PTEN_HUMAN_Mighell_2018                      OK            
+Q2N0S5_9HIV1_Haddox_2018                     OK            
+Q53Z42_HUMAN_McShan_2019_binding-TAPBPR      OK            
+Q53Z42_HUMAN_McShan_2019_expression          OK            
+Q59976_STRSQ_Romero_2015                     OK            
+Q6WV12_9MAXI_Somermeyer_2022                 OK            
+Q837P4_ENTFA_Meier_2023                      OK            
+Q837P5_ENTFA_Meier_2023                      OK            
+Q8WTC7_9CNID_Somermeyer_2022                 OK            
+R1AB_SARS2_Flynn_2022                        OK            
+RAD_ANTMA_Tsuboyama_2023_2CJJ                OK            
+RAF1_HUMAN_Zinkus-Boltz_2019                 OK            
+RASH_HUMAN_Bandaru_2017                      OK            
+RASK_HUMAN_Weng_2022_abundance               OK            
+RASK_HUMAN_Weng_2022_binding-DARPin_K55      OK            
+RBP1_HUMAN_Tsuboyama_2023_2KWH               OK            
+RCD1_ARATH_Tsuboyama_2023_5OAO               OK            
+RCRO_LAMBD_Tsuboyama_2023_1ORC               OK            
+RD23A_HUMAN_Tsuboyama_2023_1IFY              OK            
+RDRP_I33A0_Li_2023                           OK            
+REV_HV1H2_Fernandes_2016                     OK            
+RFAH_ECOLI_Tsuboyama_2023_2LCL               OK            
+RL20_AQUAE_Tsuboyama_2023_1GYZ               OK            
+RL40A_YEAST_Mavor_2016                       OK            
+RL40A_YEAST_Roscoe_2013                      OK            
+RL40A_YEAST_Roscoe_2014                      OK            
+RNC_ECOLI_Weeks_2023                         OK            
+RPC1_BP434_Tsuboyama_2023_1R69               OK            
+RPC1_LAMBD_Li_2019_high-expression           OK            
+RPC1_LAMBD_Li_2019_low-expression            OK            
+RS15_GEOSE_Tsuboyama_2023_1A32               OK            
+S22A1_HUMAN_Yee_2023_abundance               OK            
+S22A1_HUMAN_Yee_2023_activity                OK            
+SAV1_MOUSE_Tsuboyama_2023_2YSB               OK            
+SBI_STAAM_Tsuboyama_2023_2JVG                OK            
+SC6A4_HUMAN_Young_2021                       OK            
+SCIN_STAAR_Tsuboyama_2023_2QFF               OK            
+SCN5A_HUMAN_Glazer_2019                      OK            
+SDA_BACSU_Tsuboyama_2023_1PV0                OK            
+SERC_HUMAN_Xie_2023                          OK            
+SHOC2_HUMAN_Kwon_2022                        OK            
+SOX30_HUMAN_Tsuboyama_2023_7JJK              OK            
+SPA_STAAU_Tsuboyama_2023_1LP1                OK            
+SPG1_STRSG_Olson_2014                        OK            
+SPG1_STRSG_Wu_2016                           OK            
+SPG2_STRSG_Tsuboyama_2023_5UBS               OK            
+SPIKE_SARS2_Starr_2020_binding               OK            
+SPIKE_SARS2_Starr_2020_expression            OK            
+SPTN1_CHICK_Tsuboyama_2023_1TUD              OK            
+SQSTM_MOUSE_Tsuboyama_2023_2RRU              OK            
+SR43C_ARATH_Tsuboyama_2023_2N88              OK            
+SRBS1_HUMAN_Tsuboyama_2023_2O2W              OK            
+SRC_HUMAN_Ahler_2019                         OK            
+SRC_HUMAN_Chakraborty_2023_binding-DAS_25uM  OK            
+SRC_HUMAN_Nguyen_2022                        OK            
+SUMO1_HUMAN_Weile_2017                       OK            
+SYUA_HUMAN_Newberry_2020                     OK            
+TADBP_HUMAN_Bolognesi_2019                   OK            
+TAT_HV1BR_Fernandes_2016                     OK            
+TCRG1_MOUSE_Tsuboyama_2023_1E0L              OK            
+THO1_YEAST_Tsuboyama_2023_2WQG               OK            
+TNKS2_HUMAN_Tsuboyama_2023_5JRT              OK            
+TPK1_HUMAN_Weile_2017                        OK            
+TPMT_HUMAN_Matreyek_2018                     OK            
+TPOR_HUMAN_Bridgford_2020                    OK            
+TRPC_SACS2_Chan_2017                         OK            
+TRPC_THEMA_Chan_2017                         OK            
+UBC9_HUMAN_Weile_2017                        OK            
+UBE4B_HUMAN_Tsuboyama_2023_3L1X              OK            
+UBE4B_MOUSE_Starita_2013                     OK            
+UBR5_HUMAN_Tsuboyama_2023_1I2T               OK            
+VG08_BPP22_Tsuboyama_2023_2GP8               OK            
+VILI_CHICK_Tsuboyama_2023_1YU5               OK            
+VKOR1_HUMAN_Chiasson_2020_abundance          OK            
+VKOR1_HUMAN_Chiasson_2020_activity           OK            
+VRPI_BPT7_Tsuboyama_2023_2WNM                OK            
+YAIA_ECOLI_Tsuboyama_2023_2KVT               OK            
+YAP1_HUMAN_Araya_2012                        OK            
+YNZC_BACSU_Tsuboyama_2023_2JVD               OK            
+
+217/217 ran
+
+analysis tiers: fallback=217
+
+survival [fallback] (protein is the unit, |partial| > its own floor)
+  (survive = |partial| beats own floor; signed = AND points the predicted way)
+  heuristic         control                 survive   signed  sign-ok
+  RANDOM(20 seeds)  partial_burial           0/210         0        -
+  RANDOM(20 seeds)  partial_degree           0/210         0        -
+  RANDOM(20 seeds)  partial_dist-to-site     0/210         0        -
+  RANDOM(20 seeds)  partial_min-cut          0/210         0        -
+  RANDOM(20 seeds)  partial_wcn              0/210         0        -
+  betweenness       partial_burial          52/210        36      69%
+  betweenness       partial_degree          54/210        29      54%
+  betweenness       partial_dist-to-site   136/210       134      99%
+  betweenness       partial_min-cut         66/205        47      71%
+  betweenness       partial_wcn             51/210        41      80%
+  burial(atoms)     partial_degree         112/210       111      99%
+  burial(atoms)     partial_dist-to-site   165/210       162      98%
+  burial(atoms)     partial_min-cut        116/205       115      99%
+  burial(atoms)     partial_wcn             94/210        90      96%
+  closeness         partial_burial          66/210        38      58%
+  closeness         partial_degree          71/210        59      83%
+  closeness         partial_dist-to-site   137/210       134      98%
+  closeness         partial_min-cut         69/205        60      87%
+  closeness         partial_wcn             73/210        24      33%
+  cut-deficit       partial_burial          47/208        17      36%
+  cut-deficit       partial_degree          42/204        33      79%
+  cut-deficit       partial_dist-to-site    87/208        18      21%
+  cut-deficit       partial_min-cut         57/203        11      19%
+  cut-deficit       partial_wcn             60/208        12      20%
+  degree            partial_burial          44/210        36      82%
+  degree            partial_dist-to-site   160/210       158      99%
+  degree            partial_min-cut         54/202        45      83%
+  degree            partial_wcn             85/210        80      94%
+  dist-to-site      partial_burial          78/210        50      64%
+  dist-to-site      partial_degree          77/210        67      87%
+  dist-to-site      partial_min-cut         73/205        61      84%
+  dist-to-site      partial_wcn             72/210        34      47%
+  hops-to-site      partial_burial          63/210        45      71%
+  hops-to-site      partial_degree          76/210        64      84%
+  hops-to-site      partial_dist-to-site    47/210        40      85%
+  hops-to-site      partial_min-cut         71/205        59      83%
+  hops-to-site      partial_wcn             64/210        35      55%
+  min-cut           partial_burial          37/205        31      84%
+  min-cut           partial_degree          44/202        37      84%
+  min-cut           partial_dist-to-site   152/205       150      99%
+  min-cut           partial_wcn             84/205        76      90%
+  pagerank          partial_burial          42/210        31      74%
+  pagerank          partial_degree          73/210        12      16%
+  pagerank          partial_dist-to-site   148/210       148     100%
+  pagerank          partial_min-cut         62/205        34      55%
+  pagerank          partial_wcn             77/210        76      99%
+  rel-cut-deficit   partial_burial          23/169         6      26%
+  rel-cut-deficit   partial_degree          27/165        22      81%
+  rel-cut-deficit   partial_dist-to-site    56/169         3       5%
+  rel-cut-deficit   partial_min-cut         34/164         4      12%
+  rel-cut-deficit   partial_wcn             33/169         4      12%
+  wcn               partial_burial          71/210        60      85%
+  wcn               partial_degree         127/210       125      98%
+  wcn               partial_dist-to-site   163/210       162      99%
+  wcn               partial_min-cut        128/205       127      99%
+
+head-to-head vs min-cut (assays where each side survives conditioning on the other)
+  heuristic            assays    min-cut only  heur only   both  neither
+  betweenness             205             109         27     20       49
+  burial(atoms)           205              16         99     16       74
+  closeness               205              84         31     29       61
+  cut-deficit             203             156          1     10       36
+  degree                  202              32         40      5      125
+  dist-to-site            205             108         20     41       36
+  hops-to-site            205             114         21     38       32
+  pagerank                205              90         24     10       81
+  rel-cut-deficit         164             130          1      3       30
+  wcn                     205              31         83     44       47
+
+min-cut == degree: median 0.800  range 0.000-1.000  n=210
+
+per-protein n: A0A140D2T1_ZIKV_Sourisseau_2019=500  A0A192B1T2_9HIV1_Haddox_2018=649  A0A1I9GEU1_NEIME_Kennouche_2019=149  A0A247D711_LISMN_Stadelmann_2021=72  A0A2Z5U3Z0_9INFA_Doud_2016=553  A0A2Z5U3Z0_9INFA_Wu_2014=541  A4_HUMAN_Seuma_2022=32  A4D664_9INFA_Soh_2019=752  A4GRB6_PSEAI_Chen_2020=252  AACC1_PSEAI_Dandage_2018=149  ACE2_HUMAN_Chan_2020=97  ADRB2_HUMAN_Jones_2020=365  AICDA_HUMAN_Gajula_2014_3cycles=10  AMFR_HUMAN_Tsuboyama_2023_4G3O=35  AMIE_PSEAE_Wrenbeck_2017=312  ANCSZ_Hobbs_2022=262  ARGR_ECOLI_Tsuboyama_2023_1AOY=57  B2L11_HUMAN_Dutta_2010_binding-Mcl-1=3  BBC1_YEAST_Tsuboyama_2023_1TG0=52  BCHB_CHLTE_Tsuboyama_2023_2KRU=39  BLAT_ECOLX_Deng_2012=224  BLAT_ECOLX_Firnberg_2014=224  BLAT_ECOLX_Jacquier_2013=224  BLAT_ECOLX_Stiffler_2015=224  BRCA1_HUMAN_Findlay_2018=316  BRCA2_HUMAN_Erwood_2022_HEK293T=51  C6KNH7_9INFA_Lee_2018=557  CALM1_HUMAN_Weile_2017=76  CAPSD_AAV2S_Sinai_2021=26  CAR11_HUMAN_Meitlis_2020_gof=131  CAR11_HUMAN_Meitlis_2020_lof=131  CAS9_STRP1_Spencer_2017_positive=1315  CASP3_HUMAN_Roychowdhury_2020=241  CASP7_HUMAN_Roychowdhury_2020=262  CATR_CHLRE_Tsuboyama_2023_2AMI=36  CBPA2_HUMAN_Tsuboyama_2023_1O6X=61  CBS_HUMAN_Sun_2020=493  CBX4_HUMAN_Tsuboyama_2023_2K28=42  CCDB_ECOLI_Adkar_2012=90  CCDB_ECOLI_Tripathi_2016=90  CCR5_HUMAN_Gill_2023=311  CD19_HUMAN_Klesmith_2019_FMC_singles=261  CP2C9_HUMAN_Amorosi_2021_abundance=481  CP2C9_HUMAN_Amorosi_2021_activity=472  CSN4_MOUSE_Tsuboyama_2023_1UFM=61  CUE1_YEAST_Tsuboyama_2023_2MYX=41  D7PM05_CLYGR_Somermeyer_2022=219  DLG4_HUMAN_Faure_2021=71  DLG4_RAT_McLaughlin_2012=70  DN7A_SACS2_Tsuboyama_2023_1JIC=47  DNJA1_HUMAN_Tsuboyama_2023_2LO1=55  DOCK1_MOUSE_Tsuboyama_2023_2M0Y=55  DYR_ECOLI_Nguyen_2023=70  DYR_ECOLI_Thompson_2019=70  ENV_HV1B9_DuenasDecamp_2016=15  ENV_HV1BR_Haddox_2016=665  ENVZ_ECOLI_Ghose_2023=53  EPHB2_HUMAN_Tsuboyama_2023_1F0M=52  ERBB2_HUMAN_Elazar_2016=23  ESTA_BACSU_Nutschel_2020=153  F7YBW8_MESOW_Aakre_2015=2  F7YBW8_MESOW_Ding_2023=7  FECA_ECOLI_Tsuboyama_2023_2D1U=59  FKBP3_HUMAN_Tsuboyama_2023_2KFV=55  GAL4_YEAST_Kitzman_2015=34  GCN4_YEAST_Staller_2018=20  GDIA_HUMAN_Silverstein_2021=434  GFP_AEQVI_Sarkisyan_2016=218  GLPA_HUMAN_Elazar_2016=8  GRB2_HUMAN_Faure_2021=41  HCP_LAMBD_Tsuboyama_2023_2L6Q=43  HECD1_HUMAN_Tsuboyama_2023_3DKM=58  HEM3_HUMAN_Loggerenberg_2023=335  HIS7_YEAST_Pokusaeva_2019=55  HMDH_HUMAN_Jiang_2019=776  HSP82_YEAST_Cote-Hammarlof_2020_growth-H2O2=112  HSP82_YEAST_Flynn_2019=634  HSP82_YEAST_Mishra_2016=163  HXK4_HUMAN_Gersing_2022_activity=365  HXK4_HUMAN_Gersing_2023_abundance=365  I6TAH8_I68A0_Doud_2015=486  IF1_ECOLI_Kelsic_2016=58  ILF3_HUMAN_Tsuboyama_2023_2L33=59  ISDH_STAAW_Tsuboyama_2023_2LHR=43  KCNE1_HUMAN_Muhammad_2023_expression=120  KCNE1_HUMAN_Muhammad_2023_function=120  KCNH2_HUMAN_Kozek_2020=4  KCNJ2_MOUSE_Coyote-Maestas_2022_function=385  KCNJ2_MOUSE_Coyote-Maestas_2022_surface=385  KKA2_KLEPN_Melnikov_2014=248  LGK_LIPST_Klesmith_2015=369  LYAM1_HUMAN_Elazar_2016=23  MAFG_MOUSE_Tsuboyama_2023_1K1V=30  MBD11_ARATH_Tsuboyama_2023_6ACV=54  MET_HUMAN_Estevam_2023=252  MK01_HUMAN_Brenan_2016=322  MLAC_ECOLI_MacRae_2023=201  MSH2_HUMAN_Jia_2020=909  MTH3_HAEAE_RockahShmuel_2015=292  MTHR_HUMAN_Weile_2021=491  MYO3_YEAST_Tsuboyama_2023_2BTT=51  NCAP_I34A1_Doud_2015=486  NKX31_HUMAN_Tsuboyama_2023_2L9R=47  NPC1_HUMAN_Erwood_2022_HEK293T=114  NPC1_HUMAN_Erwood_2022_RPE1=12  NRAM_I33A0_Jiang_2016=26  NUD15_HUMAN_Suiter_2020=135  NUSA_ECOLI_Tsuboyama_2023_1WCL=56  NUSG_MYCTU_Tsuboyama_2023_2MI6=42  OBSCN_HUMAN_Tsuboyama_2023_1V1C=51  ODP2_GEOSE_Tsuboyama_2023_1W4G=31  OPSD_HUMAN_Wan_2019=107  OTC_HUMAN_Lo_2023=260  OTU7A_HUMAN_Tsuboyama_2023_2L2D=26  OXDA_RHOTO_Vanella_2023_activity=276  OXDA_RHOTO_Vanella_2023_expression=276  P53_HUMAN_Giacomelli_2018_Null_Etoposide=369  P53_HUMAN_Giacomelli_2018_Null_Nutlin=369  P53_HUMAN_Giacomelli_2018_WT_Nutlin=369  P53_HUMAN_Kotler_2018=167  P84126_THETH_Chan_2017=67  PA_I34A1_Wu_2015=648  PABP_YEAST_Melamed_2013=63  PAI1_HUMAN_Huttinger_2021=369  PHOT_CHLRE_Chen_2023=71  PIN1_HUMAN_Tsuboyama_2023_1I6C=26  PITX2_HUMAN_Tsuboyama_2023_2L7M=39  PKN1_HUMAN_Tsuboyama_2023_1URF=60  POLG_CXB3N_Mattenberger_2021=848  POLG_DEN26_Suphatrakul_2023=786  POLG_HCVJF_Qi_2014=62  POLG_PESV_Tsuboyama_2023_2MXD=43  PPARG_HUMAN_Majithia_2016=462  PPM1D_HUMAN_Miller_2022=390  PR40A_HUMAN_Tsuboyama_2023_1UZC=49  PRKN_HUMAN_Clausen_2023=352  PSAE_PICP2_Tsuboyama_2023_1PSE=55  PTEN_HUMAN_Matreyek_2021=373  PTEN_HUMAN_Mighell_2018=392  Q2N0S5_9HIV1_Haddox_2018=657  Q53Z42_HUMAN_McShan_2019_binding-TAPBPR=180  Q53Z42_HUMAN_McShan_2019_expression=180  Q59976_STRSQ_Romero_2015=487  Q6WV12_9MAXI_Somermeyer_2022=206  Q837P4_ENTFA_Meier_2023=33  Q837P5_ENTFA_Meier_2023=37  Q8WTC7_9CNID_Somermeyer_2022=218  R1AB_SARS2_Flynn_2022=291  RAD_ANTMA_Tsuboyama_2023_2CJJ=41  RAF1_HUMAN_Zinkus-Boltz_2019=39  RASH_HUMAN_Bandaru_2017=109  RASK_HUMAN_Weng_2022_abundance=133  RASK_HUMAN_Weng_2022_binding-DARPin_K55=134  RBP1_HUMAN_Tsuboyama_2023_2KWH=36  RCD1_ARATH_Tsuboyama_2023_5OAO=45  RCRO_LAMBD_Tsuboyama_2023_1ORC=51  RD23A_HUMAN_Tsuboyama_2023_1IFY=31  RDRP_I33A0_Li_2023=746  REV_HV1H2_Fernandes_2016=110  RFAH_ECOLI_Tsuboyama_2023_2LCL=41  RL20_AQUAE_Tsuboyama_2023_1GYZ=49  RL40A_YEAST_Mavor_2016=75  RL40A_YEAST_Roscoe_2013=75  RL40A_YEAST_Roscoe_2014=75  RNC_ECOLI_Weeks_2023=201  RPC1_BP434_Tsuboyama_2023_1R69=48  RPC1_LAMBD_Li_2019_high-expression=47  RPC1_LAMBD_Li_2019_low-expression=47  RS15_GEOSE_Tsuboyama_2023_1A32=54  S22A1_HUMAN_Yee_2023_abundance=538  S22A1_HUMAN_Yee_2023_activity=538  SAV1_MOUSE_Tsuboyama_2023_2YSB=29  SBI_STAAM_Tsuboyama_2023_2JVG=45  SC6A4_HUMAN_Young_2021=532  SCIN_STAAR_Tsuboyama_2023_2QFF=57  SCN5A_HUMAN_Glazer_2019=5  SDA_BACSU_Tsuboyama_2023_1PV0=32  SERC_HUMAN_Xie_2023=290  SHOC2_HUMAN_Kwon_2022=570  SOX30_HUMAN_Tsuboyama_2023_7JJK=49  SPA_STAAU_Tsuboyama_2023_1LP1=41  SPG1_STRSG_Olson_2014=44  SPG1_STRSG_Wu_2016=3  SPG2_STRSG_Tsuboyama_2023_5UBS=45  SPIKE_SARS2_Starr_2020_binding=193  SPIKE_SARS2_Starr_2020_expression=193  SPTN1_CHICK_Tsuboyama_2023_1TUD=47  SQSTM_MOUSE_Tsuboyama_2023_2RRU=28  SR43C_ARATH_Tsuboyama_2023_2N88=35  SRBS1_HUMAN_Tsuboyama_2023_2O2W=56  SRC_HUMAN_Ahler_2019=210  SRC_HUMAN_Chakraborty_2023_binding-DAS_25uM=211  SRC_HUMAN_Nguyen_2022=210  SUMO1_HUMAN_Weile_2017=84  SYUA_HUMAN_Newberry_2020=132  TADBP_HUMAN_Bolognesi_2019=80  TAT_HV1BR_Fernandes_2016=60  TCRG1_MOUSE_Tsuboyama_2023_1E0L=22  THO1_YEAST_Tsuboyama_2023_2WQG=28  TNKS2_HUMAN_Tsuboyama_2023_5JRT=44  TPK1_HUMAN_Weile_2017=229  TPMT_HUMAN_Matreyek_2018=186  TPOR_HUMAN_Bridgford_2020=24  TRPC_SACS2_Chan_2017=67  TRPC_THEMA_Chan_2017=67  UBC9_HUMAN_Weile_2017=150  UBE4B_HUMAN_Tsuboyama_2023_3L1X=54  UBE4B_MOUSE_Starita_2013=52  UBR5_HUMAN_Tsuboyama_2023_1I2T=47  VG08_BPP22_Tsuboyama_2023_2GP8=29  VILI_CHICK_Tsuboyama_2023_1YU5=55  VKOR1_HUMAN_Chiasson_2020_abundance=136  VKOR1_HUMAN_Chiasson_2020_activity=126  VRPI_BPT7_Tsuboyama_2023_2WNM=46  YAIA_ECOLI_Tsuboyama_2023_2KVT=42  YAP1_HUMAN_Araya_2012=21  YNZC_BACSU_Tsuboyama_2023_2JVD=27

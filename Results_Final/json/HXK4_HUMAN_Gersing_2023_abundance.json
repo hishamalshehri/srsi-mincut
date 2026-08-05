@@ -1,6 +1,6 @@
 {
  "name": "HXK4_HUMAN_Gersing_2023_abundance",
- "input_hash": "e3174abfc5ea4853785d939481598e1c38b79412626972bf8296c3807188d3dd",
+ "input_hash": "9a71a300216a04bf35724431dbd9299e90bfa48f3a1b7477530a6a7af55baa39",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

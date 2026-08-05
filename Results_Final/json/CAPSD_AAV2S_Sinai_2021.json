@@ -1,6 +1,6 @@
 {
  "name": "CAPSD_AAV2S_Sinai_2021",
- "input_hash": "949e0bf3672d08b8076dc5a92dcb3f18aa1f53e0479c74d57a1da37dc31b59e5",
+ "input_hash": "0dc062ff013efb4ca87ae901d7dad703fcc157314d3819ca5cddc6e3fdef0834",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

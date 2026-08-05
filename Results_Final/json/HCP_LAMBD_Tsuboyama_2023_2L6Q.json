@@ -1,6 +1,6 @@
 {
  "name": "HCP_LAMBD_Tsuboyama_2023_2L6Q",
- "input_hash": "6afddba0cd91a0019c38a03a1f325173fb202b5bc2685e64c1fee4bb7d782356",
+ "input_hash": "aeccae55f7d9d2cfd2f30096acd5202240500358474798a54d37be386f772bb8",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

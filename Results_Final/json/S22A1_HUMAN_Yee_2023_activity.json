@@ -1,6 +1,6 @@
 {
  "name": "S22A1_HUMAN_Yee_2023_activity",
- "input_hash": "b341cf35390abf2890617e5c5fd81b501d835dd286800df644a3511bb9b46014",
+ "input_hash": "78fa2f0f1bf0a5b101be54a275b47b111a3dd9a372603e88d03d5fad28e4cec3",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

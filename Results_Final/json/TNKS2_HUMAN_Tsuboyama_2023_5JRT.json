@@ -1,6 +1,6 @@
 {
  "name": "TNKS2_HUMAN_Tsuboyama_2023_5JRT",
- "input_hash": "754280856f1a319f1aa3c5b49da15cb54f29058fbf7388222d98b57b31689060",
+ "input_hash": "1b2b6b108edfdfea593370ba77c68d48a7ababb4b42836208df5acfb77252b67",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

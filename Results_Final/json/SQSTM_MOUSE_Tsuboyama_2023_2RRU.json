@@ -1,6 +1,6 @@
 {
  "name": "SQSTM_MOUSE_Tsuboyama_2023_2RRU",
- "input_hash": "f5f94748d56f7b2f64319be6dbe7ca3144d91116fa43b07457a4979dc0515a60",
+ "input_hash": "eae4cc0503905a20219881ed4fec720581a67436077906dd1fed04bafcfb1647",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

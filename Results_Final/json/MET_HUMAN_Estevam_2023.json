@@ -1,6 +1,6 @@
 {
  "name": "MET_HUMAN_Estevam_2023",
- "input_hash": "5ed5ec69695b8bceeda185126308ddd67964ba8a4056f95afc2d2f7985a51523",
+ "input_hash": "1685da83869062a5911d3b0358ff910cf0a7b450ed1b2f635dbf0a595fba3123",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

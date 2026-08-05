@@ -1,6 +1,6 @@
 {
  "name": "GDIA_HUMAN_Silverstein_2021",
- "input_hash": "0a87a2e164e3ff6af60952ba1eab0ae350a74dc057438067bb80ae6589234c9b",
+ "input_hash": "cb8458074c6afa109b849b45c94cab993693ba8acb1ecae1c3bb60501a4122dc",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

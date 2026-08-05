@@ -1,6 +1,6 @@
 {
  "name": "ESTA_BACSU_Nutschel_2020",
- "input_hash": "8c7934ca1e7da557f4a428939dda6b37a863c8a631cbddc3a57b3759b376f5b2",
+ "input_hash": "c1f69ee8cc965f39f40273ebf1666a4f3a3360696a5364e1830e37f3d30d5566",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

@@ -1,6 +1,6 @@
 {
  "name": "PR40A_HUMAN_Tsuboyama_2023_1UZC",
- "input_hash": "8333b0d245ef2fe3c8ae3537a29980ab7d7cd4abf553082a8d32fce5d09be115",
+ "input_hash": "59168f921735dc1b7a587225faefe70c6a4dc66cd742d2e0881ba0fdace81338",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

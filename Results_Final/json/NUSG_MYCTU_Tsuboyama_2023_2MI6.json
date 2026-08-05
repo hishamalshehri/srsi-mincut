@@ -1,6 +1,6 @@
 {
  "name": "NUSG_MYCTU_Tsuboyama_2023_2MI6",
- "input_hash": "691f06b037c20de439f0e430a84ef52567da4ba20519dda2e828211119037d1a",
+ "input_hash": "932c2dad9c80192e3e18161c0de27dadee10433d62e36c45398e6348874a95c7",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

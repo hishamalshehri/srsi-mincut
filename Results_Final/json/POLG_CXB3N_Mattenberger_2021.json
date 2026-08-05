@@ -1,6 +1,6 @@
 {
  "name": "POLG_CXB3N_Mattenberger_2021",
- "input_hash": "da4edbb558ff4105a2a899c632bccac39c90625be0395c82218acf60009cf0f1",
+ "input_hash": "7e0119568b12713fd4517f35db8c017ba60ffc3215fceb9be23647773c4f8a99",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

@@ -1,6 +1,6 @@
 {
  "name": "MSH2_HUMAN_Jia_2020",
- "input_hash": "1c8ba03de4fceb8ec129161aeac279746ea997fad2b4365bfd6cef01642d2f25",
+ "input_hash": "060046970e42eb843ea39bd09964c8c901b85456f60822e073f0118aa330b55e",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

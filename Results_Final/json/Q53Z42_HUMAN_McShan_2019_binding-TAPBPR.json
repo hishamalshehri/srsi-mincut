@@ -1,6 +1,6 @@
 {
  "name": "Q53Z42_HUMAN_McShan_2019_binding-TAPBPR",
- "input_hash": "2b8f0c64a1986895298a8d22dbddd4ac38b7ea9ee5378c71c12d12380abdc4dd",
+ "input_hash": "591f3563a2f64bb30c0e2f0f1505195d82a6d1cad9c6e80eed2a69013c15279a",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

@@ -1,6 +1,6 @@
 {
  "name": "DLG4_HUMAN_Faure_2021",
- "input_hash": "93e8c9b75177d55393d42a1d87c1951602baa78757648830443d2bce6e1a3120",
+ "input_hash": "6859520cdf59fe3e87676a61999c465e0ea95bdf3ac3709e0beadf1ec85e3f3d",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

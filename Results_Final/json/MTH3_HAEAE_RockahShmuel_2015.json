@@ -1,6 +1,6 @@
 {
  "name": "MTH3_HAEAE_RockahShmuel_2015",
- "input_hash": "f93d997d1f069ee4406facf60d1fc316b3286292296751038bf0cfd1ef710839",
+ "input_hash": "4e2f05307e8e55eff1c51c23e7b02f345935260f6eb4ad8384cec8beb813995f",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

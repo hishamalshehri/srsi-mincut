@@ -1,6 +1,6 @@
 {
  "name": "B2L11_HUMAN_Dutta_2010_binding-Mcl-1",
- "input_hash": "a1c4ad0bfe2b021a7a4c9690be9e8718f4e3f1c6a75531a02b465388afe24c08",
+ "input_hash": "a1b7b2e512952ba50aaf4e518bab0febbf09609689847547b2e0ebf01edcbed7",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "status": "insufficient_overlap",
  "evaluable": false,

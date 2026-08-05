@@ -1,6 +1,6 @@
 {
  "name": "A4D664_9INFA_Soh_2019",
- "input_hash": "70c92fe45f847a0977d86f991309ef9bc67327afcec6dfa632fc1c11ef174232",
+ "input_hash": "3dabe54d0d8c87697511a3c2fffb85cdfcfc6893c0b0ffed7b220305023884d0",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {
@@ -45,10 +45,10 @@
    "heur_survives": false
   },
   "betweenness": {
-   "ref_given_heur": -0.0934338636274429,
-   "ref_floor": 0.07327296847929336,
-   "heur_given_ref": -0.17748018965097595,
-   "heur_floor": 0.06689803866492086,
+   "ref_given_heur": -0.09343115110030747,
+   "ref_floor": 0.07328339904153268,
+   "heur_given_ref": -0.17748677863867002,
+   "heur_floor": 0.06689449200362356,
    "ref_survives": true,
    "heur_survives": true
   },
@@ -212,19 +212,19 @@
   },
   "betweenness": {
    "better": "smaller",
-   "rho": -0.23590640253407902,
-   "auroc": 0.5838661913384638,
-   "auroc_floor": 0.04552705786932244,
-   "partial_degree": -0.08898063235459676,
-   "floor_degree": 0.07328693219052917,
-   "partial_burial": -0.1364847917879807,
-   "floor_burial": 0.07476095781129902,
-   "partial_wcn": -0.1264534372361475,
-   "floor_wcn": 0.07075171457036007,
-   "partial_min-cut": -0.17748018965097595,
-   "floor_min-cut": 0.06689803866492086,
-   "partial_dist-to-site": -0.20879849718675383,
-   "floor_dist-to-site": 0.07042425173841714
+   "rho": -0.23591225950409814,
+   "auroc": 0.5838709068960314,
+   "auroc_floor": 0.04552729364720082,
+   "partial_degree": -0.0889886174172147,
+   "floor_degree": 0.07328089790422565,
+   "partial_burial": -0.1364920871734194,
+   "floor_burial": 0.07475934277552004,
+   "partial_wcn": -0.12646072749337686,
+   "floor_wcn": 0.07074697932704811,
+   "partial_min-cut": -0.17748677863867002,
+   "floor_min-cut": 0.06689449200362356,
+   "partial_dist-to-site": -0.20880488163282995,
+   "floor_dist-to-site": 0.07042881214514904
   },
   "closeness": {
    "better": "smaller",

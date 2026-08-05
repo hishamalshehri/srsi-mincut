@@ -1,6 +1,6 @@
 {
  "name": "CATR_CHLRE_Tsuboyama_2023_2AMI",
- "input_hash": "af69fb0b93bc3cf4b44619066bf73d444c6876df02943b0003216d0e2cf70e3a",
+ "input_hash": "72c43ef36270d7156ab61588eabeddd6d7d0a1756b8bea0b401a6b83e8f1002c",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

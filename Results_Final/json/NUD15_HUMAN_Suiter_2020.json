@@ -1,6 +1,6 @@
 {
  "name": "NUD15_HUMAN_Suiter_2020",
- "input_hash": "e1a4dea4a594bb252e175e62c3fed35d9639b7b20d7ad76345337f7f355f2084",
+ "input_hash": "15c70754736362a7f4927f5c53ff5fbc0e1d5c78e60c78b27ef5b02f027d104a",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

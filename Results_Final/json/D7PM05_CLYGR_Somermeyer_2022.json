@@ -1,6 +1,6 @@
 {
  "name": "D7PM05_CLYGR_Somermeyer_2022",
- "input_hash": "69ce9dd85a6dab3efad3805ef3dc2d92470ab88c4de505e73003d65ec6d3ac18",
+ "input_hash": "25bf69c66fdbe90f24b51d829cd096466de7ecbd8311c153e78f978d5854cc5b",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

@@ -1,6 +1,6 @@
 {
  "name": "LGK_LIPST_Klesmith_2015",
- "input_hash": "3a4a3e9c645740cdc45833d141d3eca93bad2d0f4e97c99b95eb468fa803a8e1",
+ "input_hash": "6aa36ed670503620feeb04dce69d94914c47e41604d0ea692c634546a1433256",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {
@@ -45,10 +45,10 @@
    "heur_survives": false
   },
   "betweenness": {
-   "ref_given_heur": -0.44892127248598224,
-   "ref_floor": 0.10303728370764237,
-   "heur_given_ref": 0.045635540058697084,
-   "heur_floor": 0.10340551211910425,
+   "ref_given_heur": -0.44891643039395657,
+   "ref_floor": 0.10305760672714381,
+   "heur_given_ref": 0.04562714958430541,
+   "heur_floor": 0.10338777119657223,
    "ref_survives": true,
    "heur_survives": false
   },
@@ -210,19 +210,19 @@
   },
   "betweenness": {
    "better": "smaller",
-   "rho": -0.47157540148161337,
+   "rho": -0.47157925786086624,
    "auroc": 0.7095605423094904,
-   "auroc_floor": 0.06699100046750817,
-   "partial_degree": 0.04819538634663726,
-   "floor_degree": 0.10373342369252772,
-   "partial_burial": -0.023041057734298424,
-   "floor_burial": 0.09639912104049186,
-   "partial_wcn": -0.07384245291098306,
-   "floor_wcn": 0.10187943140118702,
-   "partial_min-cut": 0.045635540058697084,
-   "floor_min-cut": 0.10340551211910425,
-   "partial_dist-to-site": -0.37621721064956465,
-   "floor_dist-to-site": 0.10161062549786455
+   "auroc_floor": 0.06699197444288607,
+   "partial_degree": 0.04818683659936977,
+   "floor_degree": 0.10370570726490173,
+   "partial_burial": -0.02304982813731457,
+   "floor_burial": 0.09638503000115557,
+   "partial_wcn": -0.07385082970407209,
+   "floor_wcn": 0.10188924404739351,
+   "partial_min-cut": 0.04562714958430541,
+   "floor_min-cut": 0.10338777119657223,
+   "partial_dist-to-site": -0.37622194227440675,
+   "floor_dist-to-site": 0.10161189317241294
   },
   "closeness": {
    "better": "smaller",

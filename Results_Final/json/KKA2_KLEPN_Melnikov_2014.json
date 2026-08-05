@@ -1,6 +1,6 @@
 {
  "name": "KKA2_KLEPN_Melnikov_2014",
- "input_hash": "2cc556d57b1997039811f0a8e0e5b1baa0dd442890b0f168028761b94ffe2eca",
+ "input_hash": "d25b5e5e9f68fff930b3ea1684d042ada179d164e1fc5dda48bffbb00777436f",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

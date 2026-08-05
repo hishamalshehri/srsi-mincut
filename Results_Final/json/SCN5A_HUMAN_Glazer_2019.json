@@ -1,6 +1,6 @@
 {
  "name": "SCN5A_HUMAN_Glazer_2019",
- "input_hash": "ac8fd82991c1a0bb8969056b6e8075a1c5b8a32a948fbd068c1cfc90891ee403",
+ "input_hash": "62f1042eec336aa7a1fba8f97d32283dfe7da0e9e2e0bc0e7e6193442c3062ed",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "status": "insufficient_overlap",
  "evaluable": false,

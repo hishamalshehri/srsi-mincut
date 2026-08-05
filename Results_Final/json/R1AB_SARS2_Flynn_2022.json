@@ -1,6 +1,6 @@
 {
  "name": "R1AB_SARS2_Flynn_2022",
- "input_hash": "b197d12c0499c855f975c628c56119324ca0f9cfe76c06e93f2287dfa1463366",
+ "input_hash": "df84bb51dbc5245b6eb27fd40d1e16c77e9b8f09a9da648e15b86c2441a0d3cf",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

@@ -1,6 +1,6 @@
 {
  "name": "SPG2_STRSG_Tsuboyama_2023_5UBS",
- "input_hash": "053c43c77316bf9309e9634e0721704be90493683209e1a33f9be5e1574692cd",
+ "input_hash": "d8076d5afe11c8bff24280ece5bea1aee0b7fb2d92b3089f72f512c8dc232d17",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

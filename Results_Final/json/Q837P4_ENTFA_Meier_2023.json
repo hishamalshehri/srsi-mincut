@@ -1,6 +1,6 @@
 {
  "name": "Q837P4_ENTFA_Meier_2023",
- "input_hash": "aa7723f134bd8b13f8fef9008806aa028071d4bd49bdfb47b670fe3103f1030d",
+ "input_hash": "b1b431139e300f1f31bdea9a904a41917a53423543499f5d2e64f0bf271a8ab1",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

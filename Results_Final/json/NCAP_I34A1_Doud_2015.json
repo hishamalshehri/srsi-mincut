@@ -1,6 +1,6 @@
 {
  "name": "NCAP_I34A1_Doud_2015",
- "input_hash": "ad19840ee0a474ab2dcc4e8424139d8b17e8698f544fed8149f698d58ac8d581",
+ "input_hash": "2df3d8bd8ce71ea8d37d65f3a15ba817e71bebe8c91b8068043a669738f0f339",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

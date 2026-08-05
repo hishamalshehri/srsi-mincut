@@ -1,6 +1,6 @@
 {
  "name": "CP2C9_HUMAN_Amorosi_2021_abundance",
- "input_hash": "0262319f058de89410e650651b2bec44904a4799cbba04ba4b405478533fbf0a",
+ "input_hash": "cff7da312d6b01edc4057c704a0f146b05a7295fb44cb93135774f89ed36c5bf",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

@@ -1,6 +1,6 @@
 {
  "name": "HSP82_YEAST_Mishra_2016",
- "input_hash": "9d3e71e25bf705893d757a6e8625c1545b75c2dc7cbc7acd51ac4c0683e39d87",
+ "input_hash": "acd7e1d28e423e2f6e89f5d1fcddc0f8d9eceea7c853b6598a3b2131e54d17fb",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

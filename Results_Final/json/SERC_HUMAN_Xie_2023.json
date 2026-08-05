@@ -1,6 +1,6 @@
 {
  "name": "SERC_HUMAN_Xie_2023",
- "input_hash": "caad5b505bc1a93b7596001afa706baa3c958bb81fc558bdf66a8afced77c674",
+ "input_hash": "b251a52bf77437385f9d1e16cf94e9c27b8db0fcf90a564c74732977e5328d70",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {
@@ -45,10 +45,10 @@
    "heur_survives": false
   },
   "betweenness": {
-   "ref_given_heur": -0.23939639213566047,
-   "ref_floor": 0.11361074567871869,
-   "heur_given_ref": -0.03959062560402595,
-   "heur_floor": 0.11699151138520442,
+   "ref_given_heur": -0.23939667087267785,
+   "ref_floor": 0.1135832834437014,
+   "heur_given_ref": -0.039590575552376654,
+   "heur_floor": 0.11696327925550432,
    "ref_survives": true,
    "heur_survives": false
   },
@@ -210,19 +210,19 @@
   },
   "betweenness": {
    "better": "smaller",
-   "rho": -0.40584780260743997,
+   "rho": -0.4058476528370224,
    "auroc": 0.7619468467899754,
-   "auroc_floor": 0.07786440249984217,
-   "partial_degree": -0.028287622238645616,
-   "floor_degree": 0.11871808596447504,
-   "partial_burial": 0.045899722221189904,
-   "floor_burial": 0.10898348713790648,
-   "partial_wcn": -0.07111009245940858,
-   "floor_wcn": 0.11482786163841045,
-   "partial_min-cut": -0.03959062560402595,
-   "floor_min-cut": 0.11699151138520442,
-   "partial_dist-to-site": -0.2880964037078465,
-   "floor_dist-to-site": 0.12147901030149441
+   "auroc_floor": 0.07786282431664666,
+   "partial_degree": -0.028287584428672755,
+   "floor_degree": 0.11870016008165642,
+   "partial_burial": 0.0459025421520052,
+   "floor_burial": 0.10903712648063611,
+   "partial_wcn": -0.07110593779328866,
+   "floor_wcn": 0.11491533945401153,
+   "partial_min-cut": -0.039590575552376654,
+   "floor_min-cut": 0.11696327925550432,
+   "partial_dist-to-site": -0.28809155188220614,
+   "floor_dist-to-site": 0.12147244655525237
   },
   "closeness": {
    "better": "smaller",

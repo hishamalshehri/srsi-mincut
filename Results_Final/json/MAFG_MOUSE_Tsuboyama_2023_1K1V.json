@@ -1,6 +1,6 @@
 {
  "name": "MAFG_MOUSE_Tsuboyama_2023_1K1V",
- "input_hash": "67c9fcd816aea122ebcb3916084529a298470b631aff256ff3e1f7cee18e15f4",
+ "input_hash": "1fef1be3b64dc66965b0b745538ef4afc3bdff1ec6b3ef27d142c1b6f7aa3c4e",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

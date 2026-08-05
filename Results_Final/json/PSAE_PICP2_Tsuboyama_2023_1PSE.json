@@ -1,6 +1,6 @@
 {
  "name": "PSAE_PICP2_Tsuboyama_2023_1PSE",
- "input_hash": "21ca0e4152652331bf86f8938204000bb9b121eec9480dce1dce8691302d1004",
+ "input_hash": "01796dad28a201dd2f167485458540fdf6c3e5dff2881a3fcee4a63f2d12c89a",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

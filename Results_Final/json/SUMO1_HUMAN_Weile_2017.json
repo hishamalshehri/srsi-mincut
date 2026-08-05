@@ -1,6 +1,6 @@
 {
  "name": "SUMO1_HUMAN_Weile_2017",
- "input_hash": "f1e6d896b4fd05e0642f601f9b63b417847cdd2b4324210919d721debc558eca",
+ "input_hash": "6c26585918ff423a5bcd7352fe2d6d1f8e5d3bb23ea08927c998761b8243a68d",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

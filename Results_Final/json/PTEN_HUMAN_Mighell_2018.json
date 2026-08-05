@@ -1,6 +1,6 @@
 {
  "name": "PTEN_HUMAN_Mighell_2018",
- "input_hash": "a1c8199d4a64276d8bbdace3166fabf67fe36e97f44745dea47a16c5f38ccf02",
+ "input_hash": "348a5d22ae4792045cf2211d9049448f79c0d9eec56be017cc4555e284ba643d",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

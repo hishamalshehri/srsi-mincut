@@ -1,6 +1,6 @@
 {
  "name": "GRB2_HUMAN_Faure_2021",
- "input_hash": "91b55518f793d362587dcb24bb30632865fec5a96c1cc210b705e0faea869db9",
+ "input_hash": "b279b74120faa9698966397228841d726c9df6e0794c82247995ef813a1c81c5",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

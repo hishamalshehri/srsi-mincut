@@ -1,6 +1,6 @@
 {
  "name": "VKOR1_HUMAN_Chiasson_2020_activity",
- "input_hash": "5c29379990f5618dc8b0480846002d163820c9456de98658fd1adaa672293f99",
+ "input_hash": "6221306a129130454261b241de9f166088e72fc8b578dcc99565a2e399dd0e64",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

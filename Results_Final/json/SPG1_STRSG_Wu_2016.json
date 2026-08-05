@@ -1,6 +1,6 @@
 {
  "name": "SPG1_STRSG_Wu_2016",
- "input_hash": "9e31f037aca89fd2c701e7306ce88952bc2912e920ea3be43b93400b6d1dfb87",
+ "input_hash": "d72f5145553285202f675da4be406a98dc2ac24da0f86b4ce5963608d60c524a",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "status": "insufficient_overlap",
  "evaluable": false,

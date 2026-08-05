@@ -1,6 +1,6 @@
 {
  "name": "CSN4_MOUSE_Tsuboyama_2023_1UFM",
- "input_hash": "32e30290262ebf27f0983be86925d06e7fcb3f30fa4c816db8747984b5d3e0f1",
+ "input_hash": "68042aac37b89df31872cde3e1e91df4a9bb3ce0c6b033e6e7a3f18ebb669c14",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

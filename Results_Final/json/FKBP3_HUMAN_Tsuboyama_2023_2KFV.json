@@ -1,6 +1,6 @@
 {
  "name": "FKBP3_HUMAN_Tsuboyama_2023_2KFV",
- "input_hash": "bae9d21d3f9fa0d01099df78889f3dff28709c0a9f950daa9eae3825373944d4",
+ "input_hash": "1c931bde04bd8b4ef36fdd7ba9c84a82de1bc200bb739b6e8c7d760b487fca64",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

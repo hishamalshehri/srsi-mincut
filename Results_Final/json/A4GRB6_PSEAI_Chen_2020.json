@@ -1,6 +1,6 @@
 {
  "name": "A4GRB6_PSEAI_Chen_2020",
- "input_hash": "65e277d8d4735302a6456deb1d17a54d1f1cd26f74a918c913c2a74b0fa3d71d",
+ "input_hash": "ad4af3e4cef8189202a9b2986398da7027a0b322b83ad52288cb8b44f14fc0c9",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

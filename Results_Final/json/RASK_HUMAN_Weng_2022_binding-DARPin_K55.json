@@ -1,6 +1,6 @@
 {
  "name": "RASK_HUMAN_Weng_2022_binding-DARPin_K55",
- "input_hash": "9f1d15626058ff50e35743f63d647b1a3f8390066f8cd61d89ac2010657de3cb",
+ "input_hash": "d3ee67de850a817f8ee905cf70bf789258538591d9e31bf78cc306c839a2a0a8",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

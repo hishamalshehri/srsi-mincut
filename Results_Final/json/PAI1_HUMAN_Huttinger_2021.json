@@ -1,6 +1,6 @@
 {
  "name": "PAI1_HUMAN_Huttinger_2021",
- "input_hash": "937318ccaec3b1d2a9c90603007a4edc6c5d752402176c289d0bb274798ebfb9",
+ "input_hash": "42b9ddc3f4203f2c7f3a80403482cf0436c307cdf22fcc05bdce216e7e9e480b",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

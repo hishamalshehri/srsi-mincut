@@ -1,6 +1,6 @@
 {
  "name": "RD23A_HUMAN_Tsuboyama_2023_1IFY",
- "input_hash": "47f2c44e2b0fc970760b4046e038f211512663a8f4d7e406318b994302c48bed",
+ "input_hash": "6a9da9e758339bb3554274a096ca71a7a042b6f5268ee9dd2fa7c2141a0d8192",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

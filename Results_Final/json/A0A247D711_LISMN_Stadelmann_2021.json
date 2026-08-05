@@ -1,6 +1,6 @@
 {
  "name": "A0A247D711_LISMN_Stadelmann_2021",
- "input_hash": "0991af1378533caf1863439a631710175df8482fa51599e2f3f4a826dde92fea",
+ "input_hash": "ebf1e17675cefb78ea68847cdc40707ee062c6c769cec2de71f987f56dc891da",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

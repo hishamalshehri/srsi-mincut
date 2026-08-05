@@ -1,6 +1,6 @@
 {
  "name": "VILI_CHICK_Tsuboyama_2023_1YU5",
- "input_hash": "2abfeeb02639e14cfbd4fc10d2f594bc7560ddb7188fc915c9fabc74220f0b73",
+ "input_hash": "7ec26708e850f2b4d5b0afd2fda199d2463af30c393f9d5bcd00d3254de028a9",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

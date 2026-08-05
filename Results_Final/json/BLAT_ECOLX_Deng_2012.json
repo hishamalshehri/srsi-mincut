@@ -1,6 +1,6 @@
 {
  "name": "BLAT_ECOLX_Deng_2012",
- "input_hash": "aa29b2f097646e27f225cc7eb4482daacdc7f79c415b8cc26c5a9507662fa024",
+ "input_hash": "28d0fddcdc3d38801d4530e08258b06968e32eba572da5da49a68103e0afd97f",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

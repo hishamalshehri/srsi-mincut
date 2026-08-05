@@ -1,6 +1,6 @@
 {
  "name": "RPC1_BP434_Tsuboyama_2023_1R69",
- "input_hash": "2429bddb3691d02be5f7864071e4bfc801dd244d154358079db34bffd18e3bd0",
+ "input_hash": "657080b8592f0a00ff3c5fd4945a22c273074e0c9d6f11cc86da23e94a4e7f82",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {

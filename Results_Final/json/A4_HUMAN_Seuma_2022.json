@@ -1,6 +1,6 @@
 {
  "name": "A4_HUMAN_Seuma_2022",
- "input_hash": "41e795c085d115e161810f0fdf5dbb50e1ca1c4a4fffa5b422d59c9a13b0c51a",
+ "input_hash": "56253f323358d4cf7e8ca08e57a522273a7d76e4eceb12ac1dd4bb82cb28501f",
  "method_version": "retry-all-proteingym-v1|dynamic-mincut-fixed|allostery-mincut-v6-wcn-control",
  "head_to_head_ref": "min-cut",
  "head_to_head": {
