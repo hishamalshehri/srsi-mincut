@@ -1,0 +1,107 @@
+\documentclass[11pt]{article}
+
+% Encoding and typography
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+\fi
+\usepackage{newtxtext,newtxmath}
+\usepackage{microtype}
+\usepackage{setspace}
+\usepackage[letterpaper,margin=1in]{geometry}
+
+% Structure and layout
+\usepackage{titlesec}
+\usepackage{fancyhdr}
+\usepackage[section]{placeins}
+\usepackage{float}
+\usepackage{ragged2e}
+
+% Figures and tables
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage[table]{xcolor}
+\usepackage[font=small,labelfont=bf]{caption}
+
+% Citations and links
+\usepackage[round,authoryear]{natbib}
+\usepackage[hidelinks]{hyperref}
+\usepackage[nameinlink,noabbrev]{cleveref}
+\usepackage{url}
+
+\definecolor{KAUSTBlue}{HTML}{005F73}
+\definecolor{TableHeader}{HTML}{DCE8EE}
+\definecolor{TableStripe}{HTML}{F3F7F9}
+\newcolumntype{Y}{>{\centering\arraybackslash}X}
+
+\titleformat{\section}
+  {\Large\bfseries\color{KAUSTBlue}}
+  {\thesection.}{0.55em}{}
+\titleformat{\subsection}
+  {\large\bfseries}
+  {\thesubsection}{0.55em}{}
+\titlespacing*{\section}{0pt}{2.2ex plus 0.5ex}{0.9ex}
+\titlespacing*{\subsection}{0pt}{1.8ex plus 0.4ex}{0.6ex}
+
+\setstretch{1.08}
+\setlength{\parindent}{1.4em}
+\setlength{\parskip}{0pt}
+\setlength{\emergencystretch}{2em}
+\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.15}
+\urlstyle{same}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\nouppercase{\leftmark}}
+\fancyhead[R]{\small Alshehri et al.}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+
+\title{\vspace{-1.4cm}\Large\bfseries
+Redundancy or Burial? Do Minimum Vertex Cuts Add Information About
+Mutational Tolerance Beyond Node Degree in Protein Contact Networks?}
+\author{%
+  Hisham Alshehri\textsuperscript{1}\quad
+  Ahmed Bahaj\textsuperscript{1}\quad
+  Muhammad Waqas\textsuperscript{2}\\[0.5em]
+  \small\textsuperscript{1}King Abdullah University of Science and Technology (KAUST), Thuwal, Saudi Arabia\\
+  \small\textsuperscript{2}Oxford Brookes University, Oxford, United Kingdom
+}
+\date{}
+
+\hypersetup{
+  pdftitle={Redundancy or Burial? Do Minimum Vertex Cuts Add Information About Mutational Tolerance Beyond Node Degree in Protein Contact Networks?},
+  pdfauthor={Hisham Alshehri, Ahmed Bahaj, Muhammad Waqas},
+  colorlinks=true,
+  linkcolor=KAUSTBlue,
+  citecolor=KAUSTBlue,
+  urlcolor=KAUSTBlue
+}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+\input{sections/abstract}
+\end{abstract}
+
+\input{sections/introduction}
+\input{sections/related-work}
+\input{sections/methods}
+\input{sections/results}
+\input{sections/discussion}
+\input{sections/conclusion}
+
+\section*{Acknowledgements}
+The authors gratefully acknowledge the Saudi Research Science Institute (SRSI)
+and KAUST Academy for their support.
+
+\bibliographystyle{plainnat}
+\bibliography{references}
+
+\end{document}

@@ -1,0 +1,168 @@
+\section{Results}\label{results}
+
+\subsection{Panel composition and calibration}\label{panel-composition-and-calibration}
+
+The 210 eligible assays contributed 40,253 scored assay-residue observations derived from 624,841 single substitutions (Table~\ref{tab:panel-composition}). Of these observations, 38,815 were connected to the assigned target and 1,438 were disconnected. Graphs contained a median of 243.5 residues and 890.5 contacts. The target shell, consisting of target residues and their direct neighbours for which \(\kappa\) is undefined, removed a median of 11.2\% of graph nodes per assay.
+
+\begin{table}[tbp]
+\centering
+\caption{Panel composition.}
+\label{tab:panel-composition}
+\small
+\rowcolors{2}{TableStripe}{white}
+\begin{tabularx}{0.82\linewidth}{@{}X Y@{}}
+\toprule
+\rowcolor{TableHeader}\textbf{Quantity} & \textbf{Value} \\
+\midrule
+Assays resolved & 217 \\
+Assays eligible for inference & 210 \\
+Distinct structural units & 179 \\
+Scored assay-residue observations & 40,253 \\
+Connected observations & 38,815 \\
+Disconnected observations & 1,438 \\
+Underlying single substitutions & 624,841 \\
+Eligible assays with UniProt targets & 83 \\
+Eligible assays with centroid targets & 127 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+The random controls crossed their assay-specific 95th-percentile thresholds at rates between 5.07\% and 5.52\% (Table~\ref{tab:random-calibration}), close to the nominal 5\%. The permutation floors therefore showed no systematic inflation or conservatism large enough to alter their interpretation.
+
+\begin{table}[tbp]
+\centering
+\caption{Random-control calibration.}
+\label{tab:random-calibration}
+\small
+\rowcolors{2}{TableStripe}{white}
+\begin{tabularx}{0.86\linewidth}{@{}X Y Y@{}}
+\toprule
+\rowcolor{TableHeader}\textbf{Test} & \textbf{Crossings} & \textbf{Rate} \\
+\midrule
+AUROC & 229/4,200 & 5.45\% \\
+Partial given burial & 219/4,200 & 5.21\% \\
+Partial given degree & 214/4,200 & 5.10\% \\
+Partial given distance & 232/4,200 & 5.52\% \\
+Partial given minimum cut & 208/4,100 & 5.07\% \\
+Partial given WCN & 214/4,200 & 5.10\% \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Minimum cut is highly redundant with degree}\label{minimum-cut-is-highly-redundant-with-degree}
+
+Across assays, the median fraction of scored residues satisfying \(\kappa\) = degree was 0.799 (IQR 0.663-0.893). Pooled across all 40,253 observations, 70.0\% satisfied exact equality. The median deficit among non-identical residues was two, and 41.5\% differed by only one. Equality remained similar when restricted to connected residues: the median per-assay fraction was 0.805 and the pooled fraction was 71.8\%.
+
+Rank agreement was even stronger. Among the 205 assays with nonconstant \(\kappa\), the median Spearman correlation between \(\kappa\) and degree was 0.983 (IQR 0.940-0.993); 170 assays had a correlation of at least 0.90. Because all main tests depend on ranks, this near-collinearity directly limits how much independent information \(\kappa\) can contribute.
+
+The redundancy weakened in specific graph regions. Among connected residues, equality declined from 0.839 at two hops from the target to 0.486 at eight or more hops. It also declined with increasing degree, from 0.848 at degree three to 0.441 at degree 14 or above. Disconnected residues formed a distinct category: their equality fraction was 0.202 because \(\kappa\) = 0 while many retained nonzero degree. These patterns show that downstream bottlenecks occur more often for distant and highly connected residues, although such departures from degree need not predict mutational effects.
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=0.78\linewidth]{figures/figure-3-cut-degree-agreement.png}
+\caption{Minimum-cut/degree agreement across eligible assays. (a) Distribution of the per-assay fraction of scored residues satisfying \(\kappa = \mathrm{degree}\) (\(n = 210\)). (b) Distribution of the Spearman correlation between \(\kappa\) and degree (\(n = 205\)); five assays with constant \(\kappa\) have undefined correlations. Dashed lines mark the medians.}
+\label{fig:cut-degree-agreement}
+\end{figure}
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=0.78\linewidth]{figures/figure-4-cut-degree-departures.png}
+\caption{Locations where minimum cut departs from degree. (a) Equality fraction by finite graph distance to the assigned target, with disconnected residues shown separately. (b) Equality fraction by node degree among residues connected to the target. Labels give the equality fraction and number of scored residues; dashed lines mark pooled equality of 0.70.}
+\label{fig:cut-degree-departures}
+\end{figure}
+
+\subsection{Marginal predictive performance}\label{marginal-predictive-performance}
+
+Burial, WCN, minimum cut and degree were the strongest marginal structural measures (Table~\ref{tab:marginal-association}). Their median absolute Spearman correlations were 0.491, 0.486, 0.465 and 0.453, respectively. Minimum cut and degree had nearly identical assay-level performance: over 205 assays with both correlations defined, the median paired difference in \(|\rho|\) was -0.0002, and the Wilcoxon signed-rank test gave p = 0.275. Burial outperformed both degree and minimum cut, and WCN outperformed degree.
+
+The ordering was unchanged at the variant level: burial 0.338, WCN 0.317, minimum cut 0.315 and degree 0.305. Position-level aggregation increased correlations because substitution-specific variation was averaged, but it did not create a different ranking of the measures.
+
+\begin{table}[tbp]
+\centering
+\caption{Marginal association with position-level mutational tolerance.}
+\label{tab:marginal-association}
+\footnotesize
+\rowcolors{2}{TableStripe}{white}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{0.19\textwidth} Y Y Y >{\centering\arraybackslash}p{0.21\textwidth}@{}}
+\toprule
+\rowcolor{TableHeader}\textbf{Measure} & \textbf{Median signed \(\rho\)} & \textbf{Median absolute \(\rho\)} & \textbf{Median AUROC} & \textbf{Beyond magnitude floor} \\
+\midrule
+Burial & -0.491 & 0.491 & 0.770 & 167/210 (79.5\%) \\
+WCN & -0.486 & 0.486 & 0.774 & 163/210 (77.6\%) \\
+Minimum cut & -0.465 & 0.465 & 0.726 & 158/210 (75.2\%) \\
+Degree & -0.453 & 0.453 & 0.733 & 160/210 (76.2\%) \\
+Closeness & -0.393 & 0.397 & 0.711 & 146/210 (69.5\%) \\
+PageRank & -0.373 & 0.373 & 0.702 & 154/210 (73.3\%) \\
+Betweenness & -0.331 & 0.331 & 0.684 & 146/210 (69.5\%) \\
+Distance to target & +0.286 & 0.292 & 0.343 & 120/210 (57.1\%) \\
+Hops to target & +0.268 & 0.275 & 0.378 & 105/209 (50.2\%) \\
+Cut-deficit & -0.080 & 0.187 & 0.518 & 73/210 (34.8\%) \\
+Relative cut-deficit & -0.059 & 0.164 & 0.511 & 71/210 (33.8\%) \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Both deficit measures pointed opposite to their specified direction. Cut-deficit exceeded its magnitude threshold in 73 assays but in the specified positive-fitness direction in only 17; relative cut-deficit did so in 24 of 71 magnitude crossings. A larger degree-cut gap therefore did not identify more tolerant residues in this panel.
+
+\subsection{Conditional analyses}\label{conditional-analyses}
+
+Minimum cut retained limited signal after degree was controlled (Table~\ref{tab:conditional-results}). It exceeded the magnitude-based partial-correlation threshold in 44 of 201 assays (21.9\%), while degree given minimum cut exceeded its threshold in 54 assays (26.9\%). In a direct head-to-head classification, minimum cut alone survived in 24 assays, degree alone in 34, both in 20 and neither in 123; an exact McNemar test gave p = 0.237. The specified-direction comparison also showed no consistent advantage (p = 0.410).
+
+Packing measures were more robust. Burial given degree survived in 53.3\% of assays and WCN given degree in 60.5\%. Conversely, minimum cut given burial survived in 18.0\%, whereas burial given minimum cut survived in 56.6\%. Structure-weighted summaries closely matched these assay-level proportions.
+
+\begin{table}[tbp]
+\centering
+\caption{Selected conditional results.}
+\label{tab:conditional-results}
+\small
+\rowcolors{2}{TableStripe}{white}
+\begin{tabularx}{0.95\linewidth}{@{}X Y Y@{}}
+\toprule
+\rowcolor{TableHeader}\textbf{Heuristic given control} & \textbf{Beyond magnitude floor} & \textbf{Structure-weighted} \\
+\midrule
+Minimum cut given degree & 44/201 (21.9\%) & 21.7\% \\
+Degree given minimum cut & 54/201 (26.9\%) & 26.7\% \\
+Burial given degree & 112/210 (53.3\%) & 50.5\% \\
+WCN given degree & 127/210 (60.5\%) & 59.0\% \\
+Minimum cut given burial & 37/205 (18.0\%) & 17.9\% \\
+Burial given minimum cut & 116/205 (56.6\%) & 53.9\% \\
+Minimum cut given WCN & 84/205 (41.0\%) & 38.9\% \\
+WCN given minimum cut & 128/205 (62.4\%) & 60.9\% \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+The joint model gave the same conclusion. A baseline containing degree, burial, WCN and distance to the target had median \(R^2\) = 0.346. Adding minimum cut increased \(R^2\) by a median of 0.0055 (IQR 0.0008-0.0163), equivalent to a median 1.83\% increase relative to baseline \(R^2\). The increase exceeded its Freedman-Lane threshold in 40 of 201 assays (19.9\%).
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=0.72\linewidth]{figures/figure-5-conditional-survival.png}
+\caption{Head-to-head conditional survival of minimum cut and degree. The 201 assays with a defined reciprocal partial-correlation comparison are classified as minimum cut only, degree only, both or neither under (a) magnitude-based thresholds and (b) specified-direction thresholds. Exact McNemar tests show no consistent conditional advantage for either measure.}
+\label{fig:conditional-survival}
+\end{figure}
+
+\subsection{Target provenance}\label{target-provenance}
+
+Minimum cut showed no detectable improvement when the assigned target was a mapped UniProt site rather than a centroid control (Table~\ref{tab:target-provenance}). Minimum cut given degree survived in 26.9\% of UniProt-target assays and 18.7\% of centroid-target assays, but the confidence interval included both a small centroid advantage and a substantial annotated-target advantage. The nested \(\Delta R^2\) result was nearly identical between strata.
+
+Distance-based measures were more sensitive to target provenance. Distance given degree survived in 56.6\% of UniProt-target assays and 23.6\% of centroid-target assays. Hops given degree survived in 49.4\% and 28.6\%, respectively. Burial and WCN also differed between strata despite not depending on target identity, showing that the groups differed in protein and assay composition and should not be interpreted as a causal paired comparison.
+
+\begin{table}[tbp]
+\centering
+\caption{Conditional survival by target provenance.}
+\label{tab:target-provenance}
+\footnotesize
+\rowcolors{2}{TableStripe}{white}
+\begin{tabularx}{\textwidth}{@{}X Y Y Y@{}}
+\toprule
+\rowcolor{TableHeader}\textbf{Analysis} & \textbf{UniProt target} & \textbf{Centroid target} & \textbf{Fisher \(p\)} \\
+\midrule
+Minimum cut given degree & 21/78 (26.9\%) & 23/123 (18.7\%) & 0.220 \\
+Nested \(\Delta R^2\) & 15/78 (19.2\%) & 25/123 (20.3\%) & 1.00 \\
+Distance given degree & 47/83 (56.6\%) & 30/127 (23.6\%) & \(2.1 \times 10^{-6}\) \\
+Hops given degree & 41/83 (49.4\%) & 36/126 (28.6\%) & 0.0033 \\
+Burial given degree & 53/83 (63.9\%) & 59/127 (46.5\%) & 0.016 \\
+WCN given degree & 58/83 (69.9\%) & 69/127 (54.3\%) & 0.030 \\
+\bottomrule
+\end{tabularx}
+\end{table}

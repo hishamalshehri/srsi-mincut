@@ -1,0 +1,60 @@
+\section{Methods}\label{methods}
+
+\subsection{Study panel and structural mapping}\label{study-panel-and-structural-mapping}
+
+All 217 ProteinGym v1.3 substitution assays entered the pipeline. Resolution and analysis were performed with one Python program and a compiled C++ maximum-flow program. Each assay was first resolved to a structure, residue mapping and assigned target; these decisions were written to a frozen JSON manifest before graph construction or statistical analysis. A SHA-256 fingerprint over the manifest, analysis parameters, method version and min-cut binary controlled cache reuse.
+
+ProteinGym-provided AlphaFold2 models were used \citep{notin2023, jumper2021}. ProteinGym generates predicted structures for DMS target sequences when experimentally solved structures are unavailable. Of the 217 assays, 205 resolved directly to the archive entry and 12 required sequence-based archive rescue. No experimental structure entered this run. Assay positions were mapped to structure residues by global sequence alignment with free terminal gaps. Mapped positions were retained only when the structure residue agreed with the assay wild-type letter. Resolution required sequence identity and wild-type agreement of at least 0.90 and mapping of at least half of the assayed positions.
+
+All assays resolved, but inferential statistics required at least ten scored residues after structural mapping and min-cut evaluation. Seven assays fell below this limit, leaving 210 eligible assays. These assays represented 179 distinct structural analysis units because several assays shared a protein model.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.72\linewidth,height=0.52\textheight,keepaspectratio]{figures/figure-1-workflow.png}
+\caption{Computational workflow and provenance controls.}
+\label{fig:workflow}
+\end{figure}
+\FloatBarrier
+
+\subsection{Target definition and contact graph}\label{target-definition-and-contact-graph}
+
+Each assay required a target set T. Curated UniProt features labelled \textbf{Active site} or \textbf{Binding site} were used when they mapped to the structure \citep{uniprot2025}. This produced annotated targets for 83 eligible assays. When no annotation mapped, the residue nearest the C\(\alpha\) centroid of the assayed positions was used as a single-residue structural control, producing 127 eligible centroid-target assays. The centroid target was not interpreted as a biological site.
+
+Each residue with a C\(\alpha\) atom formed one graph node. Two residues were joined when their minimum heavy-atom distance was at most 4.5 \,\AA and their sequence positions differed by at least two. Minimum heavy-atom distance was used instead of C\(\alpha\) distance so that side-chain contacts determined degree. Immediate backbone neighbours were excluded because they occur independently of tertiary packing.
+
+\subsection{Minimum vertex cut and comparison measures}\label{minimum-vertex-cut-and-comparison-measures}
+
+Minimum vertex cuts were calculated through the standard reduction to maximum flow \citep{eventarjan1975}. Each residue i was split into an in-node and out-node connected by a unit-capacity arc. Each undirected contact was represented by two infinite-capacity directed arcs, and the target residues were contracted into a super-node whose out-node served as the sink. The source was taken after its split arc so that the source itself was not counted in its separator. Site members and direct target neighbours have no finite separator under this definition; they were encoded as undefined and excluded from statistics.
+
+Two derived measures were evaluated. \textbf{Cut-deficit} was defined as degree - \(\kappa\), and \textbf{relative cut-deficit} as (degree - \(\kappa\))/degree. The relative measure was undefined at degree zero. The specified directional hypothesis was that larger deficits would predict higher fitness because fewer local contacts would contribute independent routes to the target.
+
+The comparison panel also included degree, atom-density burial, weighted contact number (WCN), minimum physical distance to the target, shortest-path hops to the target, betweenness, closeness and PageRank. Burial counted protein heavy atoms within 10 \,\AA of the residue centroid. An adapted WCN was calculated as the sum of \(1/d^2\) over all other residues, with d defined here as the distance between residue heavy-atom centroids; this follows the inverse-square weighting of \citet{lin2008}. Hops was undefined outside the target-containing graph component. Twenty independent uniform random vectors per assay calibrated the permutation thresholds.
+
+\begin{figure}[H]
+\centering
+\makebox[\linewidth][c]{%
+\begin{minipage}[t]{0.31\linewidth}
+  \centering
+  \includegraphics[width=\linewidth,height=0.22\textheight,keepaspectratio]{figures/figure-2a-contact-graph.png}
+\end{minipage}\hspace{0.04\linewidth}%
+\begin{minipage}[t]{0.43\linewidth}
+  \centering
+  \includegraphics[width=\linewidth,height=0.22\textheight,keepaspectratio]{figures/figure-2b-node-splitting.png}
+\end{minipage}}
+
+\vspace{0.8em}
+\includegraphics[width=0.72\linewidth,height=0.20\textheight,keepaspectratio]{figures/figure-2c-flow-network.png}
+\caption{Node-splitting reduction of a minimum vertex-cut problem to maximum flow.}
+\label{fig:node-splitting}
+\end{figure}
+\FloatBarrier
+
+\subsection{Mutational outcomes and statistical analysis}\label{mutational-outcomes-and-statistical-analysis}
+
+Only single substitutions were used. ProteinGym scores were collapsed to one position-level value by taking the mean score of all substitutions observed at that residue. A binary damaging label was also defined within each assay as a collapsed score at or below the assay's 25th percentile. Because ties were retained together, the realised damaging fraction could exceed 25\%.
+
+For each heuristic, Spearman's \(\rho\) measured association with the continuous position-level score, and AUROC measured discrimination of the damaging label. The AUROC null permuted the heuristic rank vector, preserving its tie structure. Pairwise rank partial correlations were evaluated with Freedman-Lane outcome-residual permutations \citep{freedmanlane1983} while leaving the heuristic and control fixed. Five controls were used: degree, burial, WCN, minimum cut and physical distance to the target.
+
+A joint rank-linear model included degree, burial, WCN and target distance. Minimum cut was then added, and the change in \(R^2\) was compared with a Freedman-Lane null generated by permuting residuals from the baseline outcome model while holding the predictor design fixed. All empirical thresholds were the 95th percentiles of 1,000 permutations. Each analysis was also summarised after equal weighting of structural units to check whether proteins represented by multiple assays dominated the assay-level proportions.
+
+Analyses used Python 3.11.9, NumPy 1.26.4, SciPy 1.17.1 \citep{virtanen2020}, NetworkX 3.6.1 \citep{hagberg2008} and Biopython 1.87 \citep{cock2009}. The C++ binary was compiled with g++ 14.2.0 under MinGW-W64.

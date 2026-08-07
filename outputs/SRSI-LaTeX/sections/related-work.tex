@@ -1,0 +1,21 @@
+\section{Related Work}\label{related-work}
+
+\subsection{Centrality in residue contact networks}\label{centrality-in-residue-contact-networks}
+
+Residue contact networks have long been used to identify structurally and functionally important positions. \citet{amitai2004} reported that active-site, ligand-binding and evolutionarily conserved residues tend to have high closeness centrality. \citet{delsol2006a} identified centrally conserved residues whose removal lengthened characteristic paths through protein networks and found agreement with experimentally implicated signalling positions across seven protein families. A companion study of 46 enzyme and non-enzyme families reported that 80\% of high-centrality positions were active-site residues or direct neighbours of those sites \citep{delsol2006b}.
+
+These findings show that graph topology can highlight functional regions, but their outcomes were curated annotations rather than continuous mutational measurements. They also did not isolate topology from simpler structural variables. Degree, closeness and other centralities are correlated with packing, and buried residues are often mutation-sensitive because they stabilise the fold. The present study therefore treats degree and packing as necessary comparators rather than as optional baselines.
+
+\subsection{Propagation and allosteric-network methods}\label{propagation-and-allosteric-network-methods}
+
+Propagation methods aim to represent how a perturbation travels through a protein rather than only how centrally a residue is positioned. \citet{amor2016} calculated bond-to-bond propensities on atomistic, energy-weighted graphs and evaluated the method on caspase-1, CheY, h-Ras and a broader allosteric-protein panel. In their comparison with coarse residue-level networks, performance varied with both the protein and the contact cutoff.
+
+\citet{wang2020} introduced Ohm, a structure-based network approach for mapping allosteric communication, and evaluated it on a dataset of 20 proteins experimentally identified to be allosterically regulated; for CheY, the Ohm prediction correlated well with NMR CHESCA studies. Such studies establish that network-based communication measures can recover known allosteric regions. Their panels and outcomes, however, differ from the present question: they compare predictions with allosteric annotations or experiments, whereas this study asks whether a specific graph quantity predicts broad assay-specific mutational tolerance after structural confounders are controlled.
+
+\subsection{Cut-based methods, packing and mutational benchmarks}\label{cut-based-methods-packing-and-mutational-benchmarks}
+
+Among the cut-based protein-network studies reviewed here, the closest methodological precedent is \citet{tuncbag2010}, who constructed minimum-cut trees on energy-weighted protein-interface networks to identify binding hot spots. That method uses edge cuts, produces a cut-tree representation and focuses on protein-protein interfaces. The present analysis instead assigns each residue a source-to-target \textbf{vertex} cut and evaluates it across the fold. These differences prevent the earlier result from establishing whether \(\kappa(s,T)\) provides independent per-residue information.
+
+Packing is a particularly strong alternative explanation for mutational intolerance. \citet{tsishyn2025} showed across ProteinGym that solvent accessibility contributes substantially to variant-effect prediction, especially in stability and binding assays. The present study does not calculate solvent-accessible surface area directly, but it includes atom-density burial and weighted contact number as packing proxies. Their inclusion tests whether minimum cut captures anything beyond the dense local environments that already make mutations damaging.
+
+Deep mutational scanning supplies a large outcome panel but also broadens the interpretation \citep{fowler2014}. ProteinGym classifies its substitution assays into activity, binding, expression, organismal fitness and stability categories \citep{notin2023}, and the biological cause of a damaging substitution can differ among assays. Consequently, this study tests association with assay-specific mutational tolerance, not direct transmission of an allosteric signal.
